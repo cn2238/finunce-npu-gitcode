@@ -1,0 +1,19 @@
+{
+  "model": "ya9919/sharp-421m-compat",
+  "revision": "efeafff28ec6c9ece32b995cfee8ba1522ad5622",
+  "compatibility": "passed",
+  "configuration_compatibility": "compatible_metadata_only",
+  "benchmark_reused": true,
+  "profiling_reused": true,
+  "correctness": "5/5 choices; all finite",
+  "max_probability_abs_diff": 0.0043,
+  "artifacts": [
+    "download_manifest.json",
+    "compatibility_check.json",
+    "correctness_cpu.json",
+    "correctness_npu.json",
+    "correctness_comparison.json",
+    "profiling_reuse.json",
+    "compatibility_report.md"
+  ]
+}

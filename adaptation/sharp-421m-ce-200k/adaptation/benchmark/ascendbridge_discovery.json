@@ -1,0 +1,34 @@
+{
+  "id": "ya9919/sharp-421m-ce-200k",
+  "revision": "cac34f4da673f83ffd146ff30df605b27637a6f4",
+  "source": "huggingface via hf-mirror.com",
+  "tags": [
+    "laya",
+    "safetensors",
+    "s2-mas",
+    "financial-qa",
+    "decision-head",
+    "en",
+    "base_model:ya9919/sharp-421m-sft-200k",
+    "base_model:finetune:ya9919/sharp-421m-sft-200k",
+    "license:other",
+    "region:us"
+  ],
+  "siblings": [
+    ".gitattributes",
+    "LICENSE",
+    "README.md",
+    "encoder/config.json",
+    "model.safetensors",
+    "qa_examples.json",
+    "release_metadata.json",
+    "rl_agent_config.json",
+    "tokenizer/tokenizer.json",
+    "tokenizer/tokenizer_config.json"
+  ],
+  "model_type": "Custom",
+  "dependencies": [
+    "transformers>=4.36.0",
+    "accelerate>=0.26.0"
+  ]
+}

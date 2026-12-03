@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "load_ms": 7376.063940115273,
+  "profile_elapsed_ms": 1624.179560225457,
+  "output": {
+    "logits": [
+      0.13082551956176758,
+      2.112879991531372
+    ],
+    "probabilities": [
+      0.12109999358654022,
+      0.8788999319076538
+    ],
+    "prediction": "2"
+  },
+  "max_tokens": 169,
+  "profile_dir": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-4b-lora-50k/adaptation/benchmark/profiling/l1_profile",
+  "visible_devices": "0,1",
+  "parameter_devices": [
+    "meta",
+    "npu:0",
+    "npu:1"
+  ],
+  "head_device": "npu:1",
+  "backbone_dtypes": [
+    "torch.bfloat16",
+    "torch.float32"
+  ],
+  "config": {
+    "level": "L1",
+    "sync_devices": [
+      "npu:0",
+      "npu:1"
+    ],
+    "activities": [
+      "CPU",
+      "NPU"
+    ],
+    "record_shapes": true,
+    "profile_memory": false,
+    "warmup_requests": 3,
+    "profiling_requests": 1,
+    "mha_fastpath": false
+  }
+}

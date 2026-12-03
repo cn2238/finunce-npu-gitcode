@@ -1,0 +1,42 @@
+{
+  "model": "ya9919/sharp-421m-sft-200k",
+  "device_requested": "npu:0",
+  "device_resolved": "npu:0",
+  "precision": "BF16 autocast",
+  "mha_fastpath_enabled": false,
+  "compile": false,
+  "fast": false,
+  "model_loading_time_ms": 10038.636200129986,
+  "parameter_devices": [
+    "npu:0"
+  ],
+  "parameter_dtype": "torch.float32",
+  "agent_dtype": "torch.float32",
+  "output": {
+    "model": "laya-rl-agent",
+    "answers": {
+      "decision01": {
+        "type": "choice",
+        "choice": "1",
+        "probabilities": {
+          "1": 0.3508,
+          "2": 0.3318,
+          "3": 0.3174
+        },
+        "confidence": 0.0008,
+        "answer_confidence": 0.3508,
+        "action": {
+          "act_probability": 1.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 81,
+      "output_tokens": 0,
+      "state_tokens": 32,
+      "state_tokens_dropped": 0,
+      "truncated": false,
+      "truncated_questions": []
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "reference_model": "models/sharp-421m",
+  "compat_model": "models/sharp-421m-compat",
+  "reference_revision": "recorded local SHARP-421M snapshot; source repository revision is in its report",
+  "compat_revision": "efeafff28ec6c9ece32b995cfee8ba1522ad5622",
+  "compat_model_sha256": "5b8cda43c63beaccf014e12845f6205d74e78695abfe60839ef41491b2fdebe9",
+  "files": [
+    {
+      "file": "encoder/config.json",
+      "reference_sha256": "5c887ce4335a901d15b8024f5ead2d0744eb18439da011511df5ae8f7cbf862a",
+      "compat_sha256": "5c887ce4335a901d15b8024f5ead2d0744eb18439da011511df5ae8f7cbf862a",
+      "byte_identical": true,
+      "size_reference": 2117,
+      "size_compat": 2117
+    },
+    {
+      "file": "example_request.json",
+      "reference_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+      "compat_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+      "byte_identical": true,
+      "size_reference": 520,
+      "size_compat": 520
+    },
+    {
+      "file": "requirements.txt",
+      "reference_sha256": "9a521a8831b95741b302acda9f803137766ab1aaef48ec83aaf6f47920a81d0b",
+      "compat_sha256": "9a521a8831b95741b302acda9f803137766ab1aaef48ec83aaf6f47920a81d0b",
+      "byte_identical": true,
+      "size_reference": 121,
+      "size_compat": 121
+    },
+    {
+      "file": "model.safetensors",
+      "reference_sha256": "5b8cda43c63beaccf014e12845f6205d74e78695abfe60839ef41491b2fdebe9",
+      "compat_sha256": "5b8cda43c63beaccf014e12845f6205d74e78695abfe60839ef41491b2fdebe9",
+      "byte_identical": true,
+      "size_reference": 842609220,
+      "size_compat": 842609220
+    }
+  ],
+  "tensor_schema_identical": true,
+  "tensor_schema_reference": {
+    "count": 206,
+    "parameters": 421293830
+  },
+  "tensor_value_diff": {
+    "max_abs": 0.0,
+    "sum_abs": 0.0,
+    "elements": 421293830,
+    "differing_elements": 0
+  },
+  "rl_agent_config_differences": [
+    {
+      "key": "model_name",
+      "reference": "fin-laya-6-rounds",
+      "compat": "fin-laya"
+    }
+  ],
+  "configuration_compatibility": "compatible_metadata_only",
+  "benchmark_reused": true,
+  "profiling_reused": true
+}

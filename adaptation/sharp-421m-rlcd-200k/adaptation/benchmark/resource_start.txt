@@ -1,0 +1,240 @@
++------------------------------------------------------------------------------------------------+
+| npu-smi 25.5.2                   Version: 25.5.2                                               |
++---------------------------+---------------+----------------------------------------------------+
+| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|
+| Chip  Phy-ID              | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |
++===========================+===============+====================================================+
+| 0     Ascend910           | OK            | 171.2       40                0    / 0             |
+| 0     0                   | 0000:9D:00.0  | 0           0    / 0          60206/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 0     Ascend910           | OK            | -           40                0    / 0             |
+| 1     1                   | 0000:9F:00.0  | 0           0    / 0          59945/ 65536         |
++===========================+===============+====================================================+
+| 1     Ascend910           | OK            | 175.2       40                0    / 0             |
+| 0     2                   | 0000:99:00.0  | 0           0    / 0          60225/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 1     Ascend910           | OK            | -           41                0    / 0             |
+| 1     3                   | 0000:9B:00.0  | 0           0    / 0          59934/ 65536         |
++===========================+===============+====================================================+
+| 2     Ascend910           | OK            | 163.3       44                0    / 0             |
+| 0     4                   | 0000:95:00.0  | 0           0    / 0          60213/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 2     Ascend910           | OK            | -           41                0    / 0             |
+| 1     5                   | 0000:97:00.0  | 0           0    / 0          59941/ 65536         |
++===========================+===============+====================================================+
+| 3     Ascend910           | OK            | 162.6       41                0    / 0             |
+| 0     6                   | 0000:91:00.0  | 0           0    / 0          60214/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 3     Ascend910           | OK            | -           42                0    / 0             |
+| 1     7                   | 0000:93:00.0  | 0           0    / 0          59938/ 65536         |
++===========================+===============+====================================================+
+| 4     Ascend910           | OK            | 171.8       41                0    / 0             |
+| 0     8                   | 0000:8D:00.0  | 0           0    / 0          60141/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 4     Ascend910           | OK            | -           40                0    / 0             |
+| 1     9                   | 0000:8F:00.0  | 0           0    / 0          59848/ 65536         |
++===========================+===============+====================================================+
+| 5     Ascend910           | OK            | 174.7       39                0    / 0             |
+| 0     10                  | 0000:89:00.0  | 0           0    / 0          60139/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 5     Ascend910           | OK            | -           40                0    / 0             |
+| 1     11                  | 0000:8B:00.0  | 0           0    / 0          59850/ 65536         |
++===========================+===============+====================================================+
+| 6     Ascend910           | OK            | 165.7       41                0    / 0             |
+| 0     12                  | 0000:85:00.0  | 0           0    / 0          60138/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 6     Ascend910           | OK            | -           43                0    / 0             |
+| 1     13                  | 0000:87:00.0  | 0           0    / 0          59850/ 65536         |
++===========================+===============+====================================================+
+| 7     Ascend910           | OK            | 160.8       41                0    / 0             |
+| 0     14                  | 0000:81:00.0  | 0           0    / 0          60128/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 7     Ascend910           | OK            | -           42                0    / 0             |
+| 1     15                  | 0000:83:00.0  | 0           0    / 0          59861/ 65536         |
++===========================+===============+====================================================+
++---------------------------+---------------+----------------------------------------------------+
+| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |
++===========================+===============+====================================================+
+| No running processes found in NPU 0                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 1                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 2                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 3                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 4                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 5                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 6                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 7                                                            |
++===========================+===============+====================================================+
+USER         PID    PPID     ELAPSED %CPU %MEM CMD
+naie           1       0 36-19:01:47  0.0  0.0 bash /home/naie/notebook_bin/launch_entry.sh --NotebookApp.token=
+naie         486       1 36-19:01:44  0.7  0.0 /home/naie/jpt_python/bin/python /home/naie/jpt_python/lib/python3.12/site-packages/naie/file_synchronization/log_synchronizer.py --src=/home/naie/logs --dest=s3://mm-acc-1787216046038-2002/1787216306000301971/4ba29b9f9e5732ed33761840f4ba6c53/workspace/notebook/a97cf77c-a322-4750-8861-f9b018b8510f/log --watch --interval=5
+naie        1551       1 36-19:01:34  2.2  0.0 /home/naie/jpt_python/bin/python /home/naie/jpt_python/lib/python3.12/site-packages/naie/file_synchronization/file_system_watcher.py /home/work/user-job-dir/app --log /home/naie/logs/sync/code_sync.log --record
+naie        1597       1 36-19:01:34  0.1  0.0 java --add-opens java.base/javax.crypto.spec=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED -Xms128M -Xmx512M -jar /home/naie/sshd/naie_sshd_1.0_SNAPSHOT.jar -p 2222 -h 172.16.23.204 -o /home/naie/sshd_config -k /home/naie/.ssh/authorized_keys
+naie        1849       1 36-19:01:29  0.0  0.0 sh /home/naie/notebook_bin/health_check_sync.sh
+naie        1850       1 36-19:01:29  0.0  0.0 bash /home/naie/notebook_bin/launch_entry.sh --NotebookApp.token=
+naie        1881       1 36-19:01:29  0.1  0.0 /home/naie/jpt_python/bin/python3 /home/naie/jpt_python/bin/jupyter-lab --NotebookApp.token=
+naie        1883       1 36-19:01:29  0.0  0.0 /home/naie/code-server/usr/lib/code-server/lib/node /home/naie/code-server/usr/lib/code-server --auth=none
+naie        2083    1883 36-19:01:28  0.0  0.0 /home/naie/code-server/usr/lib/code-server/lib/node /home/naie/code-server/usr/lib/code-server/out/node/entry
+naie       12789    1881 36-19:00:18  0.0  0.0 /usr/bin/sh -l
+root       67191       0 36-17:46:17  0.0  0.0 bash
+naie       92058   12789 36-17:13:55  0.0  0.0 kerminal -a never
+naie       92682    1881 36-17:13:23  0.0  0.0 /usr/bin/sh -l
+naie      142454    1881 36-16:33:33  0.0  0.0 /usr/bin/sh -l
+naie      146273    1881 36-16:29:16  0.0  0.0 /usr/bin/sh -l
+naie      155752    1881 36-16:18:48  0.0  0.0 /usr/bin/sh -l
+naie      237855    1881 36-15:48:09  0.0  0.0 /usr/bin/sh -l
+naie      298821    1881 36-15:15:30  0.0  0.0 /usr/bin/sh -l
+naie      315676    1881 36-15:09:44  0.0  0.0 /usr/bin/sh -l
+naie      319442    1881 36-15:07:30  0.0  0.0 /usr/bin/sh -l
+naie      341050       1 10-18:43:04  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+naie      343722  341050 10-18:41:43  0.0  0.0 kerminal -a never
+root      375744       1 10-18:08:06  2.4  0.0 tmux new -s data1
+root      375745  375744 10-18:08:06  0.0  0.0 -bash
+root      376627  375744 10-18:07:29  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      376632  376627 10-18:07:29  0.2  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      397355  375744 10-17:49:30  0.0  0.0 -bash
+root      398464  375744 10-17:48:36  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      398469  398464 10-17:48:36  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      410593  375744 10-17:41:09  0.0  0.0 -bash
+root      411272  375744 10-17:40:59  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      411277  411272 10-17:40:59  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      450207  375744 10-17:28:25  0.0  0.0 -bash
+root      450697  375744 10-17:28:15  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      450702  450697 10-17:28:15  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      461393  375744 10-17:26:02  0.0  0.0 -bash
+root      462225  375744 10-17:25:53  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      462230  462225 10-17:25:53  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      468810  375744 10-17:24:41  0.0  0.0 -bash
+root      470415  375744 10-17:24:31  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      470420  470415 10-17:24:31  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      476987  375744 10-17:23:32  0.0  0.0 -bash
+root      478921  375744 10-17:23:20  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      478926  478921 10-17:23:20  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      485381  375744 10-17:22:20  0.0  0.0 -bash
+root      486182  375744 10-17:22:13  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      486188  486182 10-17:22:13  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      492804  375744 10-17:21:19  0.0  0.0 -bash
+root      493804  375744 10-17:21:10  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      493810  493804 10-17:21:10  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      500329  375744 10-17:20:08  0.0  0.0 -bash
+root      501597  375744 10-17:19:57  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      501602  501597 10-17:19:57  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      509247  375744 10-17:19:01  0.0  0.0 -bash
+root      511361  375744 10-17:18:49  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      511368  511361 10-17:18:49  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      517836  375744 10-17:17:57  0.0  0.0 -bash
+root      518977  375744 10-17:17:48  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      518989  518977 10-17:17:48  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      529643  375744 10-17:16:44  0.0  0.0 -bash
+root      530636  375744 10-17:16:36  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start
+root      530646  530636 10-17:16:36  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal
+naie      716808 1055352  7-20:10:00  0.0  0.0 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex-code-mode-host
+naie      765918    1881 31-02:05:11  0.0  0.0 /usr/bin/sh -l
+naie      813871 1910686 22-02:05:06  0.0  0.0 tail -f /tmp/cc-proxy.812754.log
+naie     1055352       1 13-23:09:18  0.2  0.0 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server --listen unix:// --analytics-default-enabled --managed-daemon
+naie     1055768       1 13-23:09:18  0.0  0.0 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server daemon pid-update-loop
+naie     1910686    1881 30-16:47:21  0.0  0.0 /usr/bin/sh -l
+naie     1955859  315676 27-02:18:36  0.0  0.0 tmux a -t data
+root     2048188       1 10-02:41:13  0.0  0.0 su - root
+root     2048214 2048188 10-02:41:08  0.0  0.0 -bash
+naie     2138721 2150375 10-00:54:09  0.0  0.0 bash --noprofile --norc
+naie     2139498       1 10-00:53:48  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2140222 2139498 10-00:52:56  0.0  0.0 su - root
+root     2140416 2140222 10-00:52:51  0.0  0.0 -bash
+root     2140833 2140416 10-00:52:31  0.0  0.0 tmux -u attach-session -d -t =km_data7
+naie     2143917       1 10-00:49:31  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2144021 2143917 10-00:49:24  0.0  0.0 su - root
+root     2144059 2144021 10-00:49:19  0.0  0.0 -bash
+root     2144893 2144059 10-00:48:48  0.0  0.0 tmux -u attach-session -d -t =km_data8
+root     2145299       1 10-00:48:37  0.0  0.0 su - root
+root     2145339 2145299 10-00:48:32  0.0  0.0 -bash
+naie     2146725       1 10-00:47:46  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2147730 2146725 10-00:47:08  0.0  0.0 su - root
+root     2148037 2147730 10-00:47:03  0.0  0.0 -bash
+root     2148778 2148037 10-00:46:41  0.0  0.0 tmux -u attach-session -d -t =km_data9
+naie     2149569       1 10-00:46:08  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2149840 2149569 10-00:46:01  0.0  0.0 su - root
+root     2150340 2149840 10-00:45:52  0.0  0.0 -bash
+naie     2150375       1 30-15:51:46  0.0  0.0 tmux new -s data
+naie     2150378 2150375 30-15:51:46  0.0  0.0 -bash
+naie     2151496       1 10-00:45:30  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2151786 2151496 10-00:45:19  0.0  0.0 su - root
+root     2152143 2151786 10-00:45:12  0.0  0.0 -bash
+root     2153581 2152143 10-00:44:26  0.0  0.0 tmux -u attach-session -d -t =km_data11
+naie     2153722       1 10-00:44:15  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2153975 2153722 10-00:44:08  0.0  0.0 su - root
+root     2154019 2153975 10-00:44:02  0.0  0.0 -bash
+root     2154559 2154019 10-00:43:49  0.0  0.0 tmux -u attach-session -d -t =km_data12
+naie     2154716       1 10-00:43:42  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2154821 2154716 10-00:43:37  0.0  0.0 su - root
+root     2154870 2154821 10-00:43:32  0.0  0.0 -bash
+root     2155648 2154870 10-00:43:11  0.0  0.0 tmux -u attach-session -d -t =km_data13
+naie     2156173       1 10-00:42:53  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2156283 2156173 10-00:42:48  0.0  0.0 su - root
+root     2156505 2156283 10-00:42:40  0.0  0.0 -bash
+root     2157288 2156505 10-00:42:19  0.0  0.0 tmux -u attach-session -d -t =km_data14
+naie     2157458       1 10-00:42:04  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2157718 2157458 10-00:41:59  0.0  0.0 su - root
+root     2157986 2157718 10-00:41:49  0.0  0.0 -bash
+root     2158431 2157986 10-00:41:35  0.0  0.0 tmux -u attach-session -d -t =km_data15
+root     2161345 2150340 10-00:39:56  0.0  0.0 tmux -u attach-session -d -t =km_data10
+naie     2166902       1 10-00:37:35  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2167537 2166902 10-00:37:18  0.0  0.0 su - root
+root     2167596 2167537 10-00:37:12  0.0  0.0 -bash
+root     2168159 2167596 10-00:36:58  0.0  0.0 tmux -u attach-session -d -t =km_data4
+naie     2169294       1 10-00:36:27  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2170111 2169294 10-00:36:12  0.0  0.0 su - root
+root     2170405 2170111 10-00:36:04  0.0  0.0 -bash
+root     2171392 2170405 10-00:35:48  0.0  0.0 tmux -u attach-session -d -t =km_data6
+naie     2177822       1 10-00:33:52  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2178317 2177822 10-00:33:43  0.0  0.0 su - root
+root     2178530 2178317 10-00:33:38  0.0  0.0 -bash
+root     2180062 2178530 10-00:33:24  0.0  0.0 tmux -u attach-session -d -t =km_data1
+naie     2180448       1 10-00:33:15  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2180958 2180448 10-00:33:08  0.0  0.0 su - root
+root     2181242 2180958 10-00:33:03  0.0  0.0 -bash
+root     2182509 2181242 10-00:32:46  0.0  0.0 tmux -u attach-session -d -t =km_data2
+naie     2537566       1  2-23:18:01  0.0  0.0 sh /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/bin/cursor-server --start-server --host 127.0.0.1 --port 0 --connection-token-file /tmp/cursor-remote-code.token.872dc2016dfe690b3bb081ac949e98ee --telemetry-level off --enable-remote-auto-shutdown --accept-server-license-terms
+naie     2537578 2537566  2-23:18:01  0.2  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/server-main.js --start-server --host 127.0.0.1 --port 0 --connection-token-file /tmp/cursor-remote-code.token.872dc2016dfe690b3bb081ac949e98ee --telemetry-level off --enable-remote-auto-shutdown --accept-server-license-terms
+naie     2537654 2537578  2-23:18:00  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=fileWatcher
+naie     2537748 2537578  2-23:18:00  7.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node --dns-result-order=ipv4first --inspect-port=0 --experimental-network-inspection /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+naie     2537760 2537578  2-23:17:59  0.1  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=ptyHost --logsPath /home/naie/.cursor-server/data/logs/20261027T120737
+naie     2537772 2537760  2-23:17:59  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+naie     2537994 2537748  2-23:17:59  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/extensions/markdown-language-features/dist/serverWorkerMain --node-ipc --clientProcessId=2537748
+naie     2549933  319442 36-02:34:12  0.0  0.0 tail -f /tmp/cc-proxy.2545936.log
+naie     2565480 2537772  2-22:45:34  0.0  0.0 node /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.local/node/bin/codex --dangerously-bypass-approvals-and-sandbox
+naie     2565491 2565480  2-22:45:34  0.7  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.local/node/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/bin/codex --dangerously-bypass-approvals-and-sandbox
+naie     2574010 2537748  2-22:37:03  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=2537748
+naie     2575877 2537760  2-22:35:30  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+naie     2582880 2537760  2-22:30:05  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     2582974 2582880  2-22:29:56  0.0  0.0 su - root
+root     2582999 2582974  2-22:29:51  0.0  0.0 -bash
+naie     2904820    1881 35-23:06:05  0.0  0.0 /usr/bin/sh -l
+naie     2915269    1881 35-22:53:23  0.0  0.0 /usr/bin/sh -l
+naie     2915534 2915269 35-22:53:21  0.0  0.0 tail -f /home/work/user-job-dir/app/slai/user-fenfenhzong/trail-data/auto_next_batch.log
+naie     2916375    1881 35-22:52:01  0.0  0.0 /usr/bin/sh -l
+naie     2948989    1597       27:56  0.0  0.0 bash
+naie     2976962 1055352       01:16  0.0  0.0 /bin/bash -c cp models/sharp-421m-rlcd-50k/adaptation/benchmark/temperature_check.py models/sharp-421m-rlcd-200k/adaptation/benchmark/temperature_check.py; .venvs/sharp-laya-npu/bin/python - <<'PY' from pathlib import Path p=Path('models/sharp-421m-rlcd-200k/adaptation/benchmark/temperature_check.py'); s=p.read_text().replace('sharp-421m-rlcd-50k','sharp-421m-rlcd-200k').replace('0b0a3a9ed8ecea6388f2f879ec9013739888c7df','77bea118927a359325b12d9da20deb339a628900'); p.write_text(s) PY export PYTHONPATH=$PWD/src/laya; .venvs/sharp-laya-npu/bin/python models/sharp-421m-rlcd-200k/adaptation/benchmark/build_manifest.py; .venvs/sharp-laya-npu/bin/python models/sharp-421m-rlcd-200k/adaptation/benchmark/temperature_check.py 2>&1 | tee models/sharp-421m-rlcd-200k/adaptation/benchmark/temperature_check.log; npu-smi info > models/sharp-421m-rlcd-200k/adaptation/benchmark/resource_start.txt; ps -eo user,pid,ppid,etime,%cpu,%mem,cmd >> models/sharp-421m-rlcd-200k/adaptation/benchmark/resource_start.txt; df -h . >> models/sharp-421m-rlcd-200k/adaptation/benchmark/resource_start.txt
+naie     2978863 2948989       00:04  0.0  0.0 sleep 10
+naie     2979038    1849       00:01  0.0  0.0 sleep 20
+naie     2979041    1850       00:00  100  0.0 /home/naie/jpt_python/bin/python -c  import os import moxing as mox src = '/tmp/workspace_disk_usage.log' dest = 's3://mm-acc-1787216046038-2002/1787216306000301971/4ba29b9f9e5732ed33761840f4ba6c53/workspace/notebook/a97cf77c-a322-4750-8861-f9b018b8510f/workspace_disk_usage.log' if mox.file.exists(src):     mox.file.copy(src, dest) 
+naie     2979042 2976962       00:00  0.0  0.0 ps -eo user,pid,ppid,etime,%cpu,%mem,cmd
+root     3890646       1  9-19:47:28  0.0  0.0 /host-model/corlorlight_models/userdata/lizibo/vpn/mihomo -d /host-model/corlorlight_models/userdata/lizibo/vpn/config
+root     3894684       1  9-19:47:02  0.0  0.0 /host-model/corlorlight_models/userdata/lizibo/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server --listen unix:// --analytics-default-enabled --managed-daemon
+root     3895302       1  9-19:47:01  0.0  0.0 /host-model/corlorlight_models/userdata/lizibo/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server daemon pid-update-loop
+naie     3935248       1  4-00:29:20  0.0  0.0 kerminal -a never
+naie     3937263    1881 31-17:01:46  0.0  0.0 /usr/bin/sh -l
+naie     3971745    1881 31-16:18:34  0.0  0.0 /usr/bin/sh -l
+naie     3973804    1881 31-16:16:13  0.0  0.0 /usr/bin/sh -l
+naie     3973923 3973804 31-16:16:09  1.1  0.0 kerminal
+naie     3974598    1881 31-16:15:31  0.0  0.0 /usr/bin/sh -l
+naie     3974868 3974598 31-16:15:24  0.0  0.0 kerminal -a never
+naie     4142748       1  1-12:03:18  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/multiplex-server/e0e6952a313d583840d50b387ab40c7bba7e66b79d95be1f22b3e7fc0706ae74.js 693cbee1-3b2b-4410-8629-fe721cc77d1b 0
+Filesystem      Size  Used Avail Use% Mounted on
+/model         1000T  422T  579T  43% /home/work/user-job-dir/app/slai/user-fenfenhzong

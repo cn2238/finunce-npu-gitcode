@@ -1,0 +1,186 @@
+{
+  "tag": "probe",
+  "device_spec": "cpu",
+  "resolved_input_device": "cpu",
+  "visible_devices": null,
+  "warmup_requested": 1,
+  "warmup_completed": 1,
+  "formal_requested": 2,
+  "formal_completed": 2,
+  "model_loading_ms": 7859.421079978347,
+  "stage_stats": {
+    "preprocess_ms": {
+      "count": 2,
+      "mean_ms": 3.4207049757242203,
+      "std_ms": 0.24261569927492957,
+      "p50_ms": 3.4207049757242203,
+      "p95_ms": 3.5751046612858772,
+      "min_ms": 3.2491497695446014,
+      "max_ms": 3.592260181903839,
+      "total_ms": 6.8414099514484406,
+      "throughput_req_per_s": 292.3374003594927
+    },
+    "forward_ms": {
+      "count": 2,
+      "mean_ms": 75111.40136001632,
+      "std_ms": 466.6079139635227,
+      "p50_ms": 75111.40136001632,
+      "p95_ms": 75408.34881812334,
+      "min_ms": 74781.4597398974,
+      "max_ms": 75441.34298013523,
+      "total_ms": 150222.80272003263,
+      "throughput_req_per_s": 0.013313558020398287
+    },
+    "postprocess_ms": {
+      "count": 2,
+      "mean_ms": 0.29753008857369423,
+      "std_ms": 0.06789659731752634,
+      "p50_ms": 0.29753008857369423,
+      "p95_ms": 0.34073921851813793,
+      "min_ms": 0.249519944190979,
+      "max_ms": 0.34554023295640945,
+      "total_ms": 0.5950601771473885,
+      "throughput_req_per_s": 3361.0046123194475
+    },
+    "e2e_ms": {
+      "count": 2,
+      "mean_ms": 75115.14603486285,
+      "std_ms": 466.78232157392785,
+      "p50_ms": 75115.14603486285,
+      "p95_ms": 75412.20448529348,
+      "min_ms": 74785.08108993992,
+      "max_ms": 75445.21097978577,
+      "total_ms": 150230.2920697257,
+      "throughput_req_per_s": 0.013312894306773692
+    }
+  },
+  "raw_records": [
+    {
+      "preprocess_ms": 3.2491497695446014,
+      "forward_ms": 74781.4597398974,
+      "postprocess_ms": 0.34554023295640945,
+      "e2e_ms": 74785.08108993992,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.27245575189590454,
+          2.075752019882202
+        ],
+        "probabilities": [
+          0.14145028591156006,
+          0.8585497736930847
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 0
+    },
+    {
+      "preprocess_ms": 3.592260181903839,
+      "forward_ms": 75441.34298013523,
+      "postprocess_ms": 0.249519944190979,
+      "e2e_ms": 75445.21097978577,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.27245575189590454,
+          2.075752019882202
+        ],
+        "probabilities": [
+          0.14145028591156006,
+          0.8585497736930847
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 1
+    }
+  ],
+  "warmup_records": [
+    {
+      "preprocess_ms": 1.853950321674347,
+      "forward_ms": 82762.99177994952,
+      "postprocess_ms": 0.43056998401880264,
+      "e2e_ms": 82765.31431963667,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.27245575189590454,
+          2.075752019882202
+        ],
+        "probabilities": [
+          0.14145028591156006,
+          0.8585497736930847
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      }
+    }
+  ],
+  "errors": [],
+  "config": {
+    "row_batch_size": 1,
+    "candidate_batch_size": 2,
+    "candidate_count": 2,
+    "max_length": 2048,
+    "qid": "synthetic_active_credit_card",
+    "request_source": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-4b/example_request.json",
+    "mha_fastpath": false,
+    "mode": "Eager",
+    "attention_implementation": "sdpa",
+    "backbone_dtype": "torch.bfloat16",
+    "head_dtype": "torch.float32",
+    "torch_num_threads": 4,
+    "torch_num_interop_threads": 4,
+    "sync_devices": [
+      "cpu"
+    ]
+  },
+  "parameter_devices": [
+    "cpu"
+  ],
+  "head_device": "cpu",
+  "backbone_dtypes": [
+    "torch.bfloat16",
+    "torch.float32"
+  ],
+  "head_dtype": "torch.float32",
+  "output_last": {
+    "qid": "synthetic_active_credit_card",
+    "candidate_ids": [
+      "1",
+      "2"
+    ],
+    "logits": [
+      0.27245575189590454,
+      2.075752019882202
+    ],
+    "probabilities": [
+      0.14145028591156006,
+      0.8585497736930847
+    ],
+    "prediction_index": 1,
+    "prediction": "2"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "consumer_credit_bounded_shard_v1",
+  "state": "finalized",
+  "shard_name": "cc001397",
+  "households": 1000,
+  "model_alias": "fin-laya-mlx-rlcd-2",
+  "persona_revision": "consumer-credit-2m-20261013",
+  "tasks_directory": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/tasks",
+  "task_files": [
+    "cc001397_0001.jsonl",
+    "cc001397_0002.jsonl"
+  ],
+  "seed": 20261013,
+  "logical_decisions": 2000,
+  "monthly_ledger_retained": false,
+  "archive_validation_passed": false,
+  "archive_storage_complete": true,
+  "archive_validation_policy": "compression_complete_and_written_record_count"
+}

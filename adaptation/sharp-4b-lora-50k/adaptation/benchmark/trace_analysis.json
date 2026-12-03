@@ -1,0 +1,146 @@
+{
+  "total_events": 512119,
+  "cpu_op_types": 79,
+  "npu_op_types": 131,
+  "d2h_count": 0,
+  "h2d_count": 0,
+  "fallback_ops": [],
+  "suspected_fallback_ops": [],
+  "fallback_evidence": {},
+  "compute_on_npu": [
+    "add",
+    "all",
+    "argmax",
+    "as_strided",
+    "cat",
+    "chunk",
+    "clamp_min",
+    "constant_pad_nd",
+    "convolution",
+    "copy",
+    "cos",
+    "cumsum",
+    "div",
+    "embedding",
+    "empty_like",
+    "empty_strided",
+    "eq",
+    "exp",
+    "expand_as",
+    "fill",
+    "index",
+    "lift_fresh",
+    "linalg_solve_triangular",
+    "linalg_vector_norm",
+    "local_scalar_dense",
+    "masked_fill",
+    "matmul",
+    "max",
+    "mean",
+    "mul",
+    "neg",
+    "pad",
+    "pow",
+    "repeat_interleave",
+    "reshape_alias",
+    "resolve_conj",
+    "resolve_neg",
+    "result_type",
+    "rsqrt",
+    "set",
+    "sigmoid",
+    "silu",
+    "sin",
+    "softmax",
+    "softplus",
+    "split",
+    "split_with_sizes",
+    "sub",
+    "sum",
+    "t",
+    "to_copy",
+    "triu",
+    "type_as",
+    "unsafe_view",
+    "zero",
+    "zeros_like"
+  ],
+  "dispatch_on_cpu": [
+    "conv1d",
+    "linear",
+    "scaled_dot_product_attention"
+  ],
+  "lightweight_on_cpu": [
+    "alias",
+    "arange",
+    "clone",
+    "contiguous",
+    "detach",
+    "empty",
+    "expand",
+    "is_nonzero",
+    "item",
+    "narrow",
+    "ones",
+    "reshape",
+    "select",
+    "slice",
+    "squeeze",
+    "to",
+    "transpose",
+    "unsqueeze",
+    "view",
+    "zeros"
+  ],
+  "has_fallback": false,
+  "fallback_confidence": "none",
+  "fallback_applicable": false,
+  "has_data_transfer": false,
+  "npu_ops": 11095,
+  "cpu_ops": 18220,
+  "fallback_ratio": 0.0,
+  "fallback_invocations": 0,
+  "top_cpu_ops": [
+    [
+      "to",
+      2858
+    ],
+    [
+      "as_strided",
+      2000
+    ],
+    [
+      "copy",
+      1411
+    ],
+    [
+      "to_copy",
+      1247
+    ],
+    [
+      "empty_strided",
+      1199
+    ],
+    [
+      "transpose",
+      897
+    ],
+    [
+      "matmul",
+      889
+    ],
+    [
+      "mul",
+      845
+    ],
+    [
+      "add",
+      635
+    ],
+    [
+      "t",
+      553
+    ]
+  ],
+  "_file": "models/sharp-4b-lora-50k/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_2047929_20261028191138351_ascend_pt/ASCEND_PROFILER_OUTPUT/trace_view.json"
+}

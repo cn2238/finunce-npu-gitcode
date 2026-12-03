@@ -1,0 +1,166 @@
+{
+  "model_id": "ya9919/sharp-421m-3rounds-mlx",
+  "revision": "39ab3086ddf9069bc0cc1e06c767bb9cfa18870f",
+  "source": "https://hf-mirror.com/ya9919/sharp-421m-3rounds-mlx",
+  "files": {
+    "model.safetensors": {
+      "bytes": 842609215,
+      "sha256": "c1ec4644c3ad6bf938a6ce88d05113045592bc911b03f28ff4e98b50650f5c0f"
+    },
+    "mlx_config.json": {
+      "bytes": 72,
+      "sha256": "55d79748b8238de5ad8e92aa6b8b75bb55e031d956cf6f3839ea5d33421bd6be"
+    },
+    "rl_agent_config.json": {
+      "bytes": 508,
+      "sha256": "75aa11982779e307013758dcf50ee36a4b20f2dc89e69ed0daf2e9ad8f41fd46"
+    },
+    "encoder/config.json": {
+      "bytes": 2083,
+      "sha256": "bf3ab80598fdccf414855a2ce80f22859e4492d06ca8a62ddd1cfb63972f8979"
+    },
+    "tokenizer/tokenizer.json": {
+      "bytes": 3583228,
+      "sha256": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30"
+    },
+    "tokenizer/tokenizer_config.json": {
+      "bytes": 308,
+      "sha256": "50044de60daaa73df97d262e15a40d4faf0160e7d742df64b377877a1320dd12"
+    },
+    "README.md": {
+      "bytes": 5076,
+      "sha256": "7e773242be47d9ab04ea409a4a327f106b75b65a54b9c29b6188798ac90a3584"
+    },
+    "qa_examples.json": {
+      "bytes": 1918,
+      "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29"
+    },
+    "example_request.json": {
+      "bytes": 520,
+      "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f"
+    },
+    "requirements.txt": {
+      "bytes": 176,
+      "sha256": "4a395ba87825e66437b9b36e460acff0c06616a9257b830506589507e6e6c528"
+    }
+  },
+  "mlx_config": {
+    "format": "laya-mlx",
+    "format_version": 1,
+    "dtype": "float16"
+  },
+  "configuration": {
+    "encoder": "answerdotai/ModernBERT-large",
+    "head_layers": 2,
+    "max_len": 512,
+    "head_max_len": 256,
+    "max_prefixes": 6,
+    "act_costs": {
+      "escalate": 0.5
+    },
+    "cost_wrong_act": 3.0,
+    "amp_dtype": "bf16",
+    "model_name": "fin-laya-mlx-3-rounds",
+    "temperature": [
+      2.1785290241241455,
+      1.0,
+      1.0
+    ],
+    "temperature_by_options": {
+      "choice:3-5": 3.858499526977539,
+      "choice:2": 1.4353909492492676,
+      "choice:6-10": 2.69903826713562,
+      "choice:11+": 1.1909008026123047
+    }
+  },
+  "encoder_config": {
+    "architectures": [
+      "ModernBertForMaskedLM"
+    ],
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 50281,
+    "classifier_activation": "gelu",
+    "classifier_bias": false,
+    "classifier_dropout": 0.0,
+    "classifier_pooling": "mean",
+    "cls_token_id": 50281,
+    "decoder_bias": true,
+    "deterministic_flash_attn": false,
+    "dtype": "float32",
+    "embedding_dropout": 0.0,
+    "eos_token_id": 50282,
+    "global_attn_every_n_layers": 3,
+    "gradient_checkpointing": false,
+    "hidden_activation": "gelu",
+    "hidden_size": 1024,
+    "initializer_cutoff_factor": 2.0,
+    "initializer_range": 0.02,
+    "intermediate_size": 2624,
+    "layer_norm_eps": 1e-05,
+    "layer_types": [
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention"
+    ],
+    "local_attention": 128,
+    "max_position_embeddings": 8192,
+    "mlp_bias": false,
+    "mlp_dropout": 0.0,
+    "model_type": "modernbert",
+    "norm_bias": false,
+    "norm_eps": 1e-05,
+    "num_attention_heads": 16,
+    "num_hidden_layers": 28,
+    "pad_token_id": 50283,
+    "position_embedding_type": "absolute",
+    "repad_logits_with_grad": false,
+    "rope_parameters": {
+      "full_attention": {
+        "rope_theta": 160000.0,
+        "rope_type": "default"
+      },
+      "sliding_attention": {
+        "rope_theta": 10000.0,
+        "rope_type": "default"
+      }
+    },
+    "sep_token_id": 50282,
+    "sparse_pred_ignore_index": -100,
+    "sparse_prediction": false,
+    "tie_word_embeddings": true,
+    "transformers_version": "5.0.0",
+    "vocab_size": 50368
+  },
+  "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+  "training_identity": {
+    "rounds": 3,
+    "model_name": "fin-laya-mlx-3-rounds",
+    "not_native_or_six_rounds": true
+  }
+}

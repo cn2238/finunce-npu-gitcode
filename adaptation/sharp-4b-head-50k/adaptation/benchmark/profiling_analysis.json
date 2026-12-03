@@ -1,0 +1,234 @@
+{
+  "source_dir": "models/sharp-4b-head-50k/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_843136_20261027210120074_ascend_pt/ASCEND_PROFILER_OUTPUT",
+  "detected_files": [
+    "api_statistic.csv",
+    "step_trace_time.csv",
+    "op_statistic.csv",
+    "kernel_details.csv",
+    "trace_view.json",
+    "analysis.db"
+  ],
+  "missing_inputs": [],
+  "step_summary": {
+    "step_count": 2,
+    "total_time_ms": 1896.947,
+    "avg_time_ms": 948.4735,
+    "compute_time_ms": 1009.7405,
+    "communication_time_ms": 0.0
+  },
+  "api_summary": {
+    "row_count": 74,
+    "total_api_calls": 25520,
+    "top_by_total_time": [
+      {
+        "name": "launch",
+        "count": 5423,
+        "total_time_ms": 497.4557,
+        "avg_time_ms": 0.0917
+      },
+      {
+        "name": "aclrtLaunchKernelWithHostArgs",
+        "count": 5407,
+        "total_time_ms": 486.0655,
+        "avg_time_ms": 0.0899
+      },
+      {
+        "name": "aclrtSynchronizeStream",
+        "count": 5,
+        "total_time_ms": 337.2487,
+        "avg_time_ms": 67.4497
+      },
+      {
+        "name": "aclnnMatmul",
+        "count": 585,
+        "total_time_ms": 297.556,
+        "avg_time_ms": 0.5086
+      },
+      {
+        "name": "aclrtSetDevice",
+        "count": 5948,
+        "total_time_ms": 116.5974,
+        "avg_time_ms": 0.0196
+      },
+      {
+        "name": "aclnnInplaceCopy",
+        "count": 678,
+        "total_time_ms": 49.2536,
+        "avg_time_ms": 0.0726
+      },
+      {
+        "name": "aclnnMul",
+        "count": 667,
+        "total_time_ms": 47.8657,
+        "avg_time_ms": 0.0718
+      },
+      {
+        "name": "aclnnCat",
+        "count": 35,
+        "total_time_ms": 36.8241,
+        "avg_time_ms": 1.0521
+      },
+      {
+        "name": "aclnnAdd",
+        "count": 248,
+        "total_time_ms": 29.4324,
+        "avg_time_ms": 0.1187
+      },
+      {
+        "name": "aclnnFlashAttentionScore",
+        "count": 8,
+        "total_time_ms": 27.5251,
+        "avg_time_ms": 3.4406
+      }
+    ]
+  },
+  "op_summary": {
+    "row_count": 87,
+    "total_api_calls": 5423,
+    "top_by_total_time": [
+      {
+        "name": "MatrixTriangularSolve",
+        "count": 24,
+        "total_time_ms": 470.0537,
+        "avg_time_ms": 19.5856
+      },
+      {
+        "name": "MatrixTriangularSolve",
+        "count": 24,
+        "total_time_ms": 468.0267,
+        "avg_time_ms": 19.5011
+      },
+      {
+        "name": "MatMulV2",
+        "count": 125,
+        "total_time_ms": 7.9848,
+        "avg_time_ms": 0.0639
+      },
+      {
+        "name": "MatMulV2",
+        "count": 124,
+        "total_time_ms": 7.8623,
+        "avg_time_ms": 0.0634
+      },
+      {
+        "name": "Mul",
+        "count": 371,
+        "total_time_ms": 4.733,
+        "avg_time_ms": 0.0128
+      },
+      {
+        "name": "Mul",
+        "count": 370,
+        "total_time_ms": 4.6918,
+        "avg_time_ms": 0.0127
+      },
+      {
+        "name": "TransData",
+        "count": 48,
+        "total_time_ms": 2.9459,
+        "avg_time_ms": 0.0614
+      },
+      {
+        "name": "TransData",
+        "count": 48,
+        "total_time_ms": 2.9185,
+        "avg_time_ms": 0.0608
+      },
+      {
+        "name": "Transpose",
+        "count": 156,
+        "total_time_ms": 2.8893,
+        "avg_time_ms": 0.0185
+      },
+      {
+        "name": "Transpose",
+        "count": 156,
+        "total_time_ms": 2.8583,
+        "avg_time_ms": 0.0183
+      }
+    ]
+  },
+  "kernel_summary": {
+    "row_count": 5423,
+    "top_by_total_time": [
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7888
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7686
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7264
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7081
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7076
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7026
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.6726
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.6656
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.6312
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.6288
+      }
+    ]
+  },
+  "cluster_db": {
+    "db_path": "models/sharp-4b-head-50k/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_843136_20261027210120074_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db",
+    "tables": [
+      "StepTraceTime"
+    ],
+    "npu_op_summary": {
+      "row_count": 0,
+      "total_calls": 0,
+      "top_by_total_time": []
+    },
+    "warnings": [
+      "Could not find operator table in analysis.db. Tables: StepTraceTime"
+    ]
+  },
+  "warnings": [
+    "Could not find operator table in analysis.db. Tables: StepTraceTime"
+  ],
+  "_source_dir": "models/sharp-4b-head-50k/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_843136_20261027210120074_ascend_pt/ASCEND_PROFILER_OUTPUT"
+}

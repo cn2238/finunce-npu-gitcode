@@ -1,0 +1,4379 @@
+{
+  "model": "ya9919/sharp-421m-sft-50k",
+  "model_revision": "1e48f26b23b1142b316cc378e0b8254c7de7d341",
+  "model_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-sft-50k",
+  "request_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-sft-50k/example_request.json",
+  "device_requested": "cpu",
+  "precision": "BF16",
+  "mode": "Eager",
+  "compile": false,
+  "fast": false,
+  "mha_fastpath_enabled": false,
+  "cpu_threads": 4,
+  "warmup_count": 10,
+  "repeats_requested": 100,
+  "formal": [
+    {
+      "ok": true,
+      "e2e_ms": 9311.759740114212,
+      "preprocess_ms": 1.8839403055608273,
+      "forward_ms": 9299.024819862098,
+      "postprocess_ms": 1.1133300140500069,
+      "unattributed_ms": 9.7376499325037,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9366.522210184485,
+      "preprocess_ms": 3.001440316438675,
+      "forward_ms": 9355.539340060204,
+      "postprocess_ms": 0.3878702409565449,
+      "unattributed_ms": 7.593559566885233,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9624.404979869723,
+      "preprocess_ms": 5.399149842560291,
+      "forward_ms": 9610.359449870884,
+      "postprocess_ms": 0.38379011675715446,
+      "unattributed_ms": 8.262590039521456,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9438.066099770367,
+      "preprocess_ms": 2.0235497504472733,
+      "forward_ms": 9422.256659716368,
+      "postprocess_ms": 0.392179936170578,
+      "unattributed_ms": 13.393710367381573,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9691.809270065278,
+      "preprocess_ms": 6.203480064868927,
+      "forward_ms": 9670.017280150205,
+      "postprocess_ms": 1.6052396968007088,
+      "unattributed_ms": 13.983270153403282,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9363.23862010613,
+      "preprocess_ms": 2.258980181068182,
+      "forward_ms": 9344.375410117209,
+      "postprocess_ms": 0.41346997022628784,
+      "unattributed_ms": 16.19075983762741,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9484.036199748516,
+      "preprocess_ms": 1.969160046428442,
+      "forward_ms": 9459.09186033532,
+      "postprocess_ms": 0.43107010424137115,
+      "unattributed_ms": 22.544109262526035,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9498.173359781504,
+      "preprocess_ms": 6.547549739480019,
+      "forward_ms": 9473.38037006557,
+      "postprocess_ms": 0.35485997796058655,
+      "unattributed_ms": 17.890579998493195,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9364.536140114069,
+      "preprocess_ms": 1.6764001920819283,
+      "forward_ms": 9348.422040231526,
+      "postprocess_ms": 1.7068497836589813,
+      "unattributed_ms": 12.730849906802177,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9660.495859570801,
+      "preprocess_ms": 2.921760082244873,
+      "forward_ms": 9634.637109935284,
+      "postprocess_ms": 0.38169976323843,
+      "unattributed_ms": 22.555289790034294,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9754.028370138258,
+      "preprocess_ms": 1.9876300357282162,
+      "forward_ms": 9741.795479785651,
+      "postprocess_ms": 0.37739984691143036,
+      "unattributed_ms": 9.867860469967127,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9412.924209609628,
+      "preprocess_ms": 2.022949978709221,
+      "forward_ms": 9399.77699983865,
+      "postprocess_ms": 0.38277963176369667,
+      "unattributed_ms": 10.74148016050458,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9389.151140116155,
+      "preprocess_ms": 1.9677798263728619,
+      "forward_ms": 9377.206850331277,
+      "postprocess_ms": 0.4040999338030815,
+      "unattributed_ms": 9.572410024702549,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9879.973969887942,
+      "preprocess_ms": 2.1393997594714165,
+      "forward_ms": 9866.709949914366,
+      "postprocess_ms": 0.9134300053119659,
+      "unattributed_ms": 10.211190208792686,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9508.683480322361,
+      "preprocess_ms": 1.961899921298027,
+      "forward_ms": 9496.683540288359,
+      "postprocess_ms": 0.35801995545625687,
+      "unattributed_ms": 9.680020157247782,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9572.335000149906,
+      "preprocess_ms": 1.8506599590182304,
+      "forward_ms": 9558.95960982889,
+      "postprocess_ms": 0.3727697767317295,
+      "unattributed_ms": 11.151960585266352,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9841.464229859412,
+      "preprocess_ms": 3.0119502916932106,
+      "forward_ms": 9829.016719944775,
+      "postprocess_ms": 0.4567899741232395,
+      "unattributed_ms": 8.978769648820162,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9606.253140140325,
+      "preprocess_ms": 3.0833599157631397,
+      "forward_ms": 9579.827889800072,
+      "postprocess_ms": 0.4902197979390621,
+      "unattributed_ms": 22.851670626550913,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9411.742909811437,
+      "preprocess_ms": 5.0133997574448586,
+      "forward_ms": 9394.071130082011,
+      "postprocess_ms": 0.4369402304291725,
+      "unattributed_ms": 12.221439741551876,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9187.183200381696,
+      "preprocess_ms": 2.1110600791871548,
+      "forward_ms": 9173.368799965829,
+      "postprocess_ms": 1.3755499385297298,
+      "unattributed_ms": 10.327790398150682,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9352.515080012381,
+      "preprocess_ms": 2.2258502431213856,
+      "forward_ms": 9340.205640066415,
+      "postprocess_ms": 0.39779022336006165,
+      "unattributed_ms": 9.685799479484558,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9400.342899840325,
+      "preprocess_ms": 3.6439700052142143,
+      "forward_ms": 9386.304009705782,
+      "postprocess_ms": 0.44839968904852867,
+      "unattributed_ms": 9.946520440280437,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9495.978760067374,
+      "preprocess_ms": 1.9130799919366837,
+      "forward_ms": 9483.550189994276,
+      "postprocess_ms": 0.4381202161312103,
+      "unattributed_ms": 10.07736986503005,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9514.104450121522,
+      "preprocess_ms": 3.2836897298693657,
+      "forward_ms": 9491.976960096508,
+      "postprocess_ms": 0.38586976006627083,
+      "unattributed_ms": 18.45793053507805,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9472.353880293667,
+      "preprocess_ms": 1.9784197211265564,
+      "forward_ms": 9450.751809868962,
+      "postprocess_ms": 1.7482400871813297,
+      "unattributed_ms": 17.875410616397858,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9453.341050073504,
+      "preprocess_ms": 2.496160101145506,
+      "forward_ms": 9433.52909013629,
+      "postprocess_ms": 0.34699030220508575,
+      "unattributed_ms": 16.96880953386426,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9510.218210052699,
+      "preprocess_ms": 1.9703400321304798,
+      "forward_ms": 9491.563110146672,
+      "postprocess_ms": 0.42915018275380135,
+      "unattributed_ms": 16.255609691143036,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9661.078460048884,
+      "preprocess_ms": 6.126809865236282,
+      "forward_ms": 9619.889379944652,
+      "postprocess_ms": 0.4147300496697426,
+      "unattributed_ms": 34.64754018932581,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9688.769879750907,
+      "preprocess_ms": 2.8311600908637047,
+      "forward_ms": 9663.695190101862,
+      "postprocess_ms": 0.41182991117239,
+      "unattributed_ms": 21.831699647009373,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9677.980969659984,
+      "preprocess_ms": 2.198639791458845,
+      "forward_ms": 9662.152899894863,
+      "postprocess_ms": 1.6170698218047619,
+      "unattributed_ms": 12.012360151857138,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9327.502109576017,
+      "preprocess_ms": 9.544400032609701,
+      "forward_ms": 9303.448099642992,
+      "postprocess_ms": 0.4054098390042782,
+      "unattributed_ms": 14.104200061410666,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9610.7069500722,
+      "preprocess_ms": 2.0165001042187214,
+      "forward_ms": 9591.502350289375,
+      "postprocess_ms": 0.38305018097162247,
+      "unattributed_ms": 16.805049497634172,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9491.356449667364,
+      "preprocess_ms": 1.8597296439111233,
+      "forward_ms": 9471.359270159155,
+      "postprocess_ms": 0.39379997178912163,
+      "unattributed_ms": 17.743649892508984,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9435.484560206532,
+      "preprocess_ms": 2.1605100482702255,
+      "forward_ms": 9417.820559814572,
+      "postprocess_ms": 1.1949297040700912,
+      "unattributed_ms": 14.308560639619827,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9542.849300429225,
+      "preprocess_ms": 3.809820394963026,
+      "forward_ms": 9525.955559685826,
+      "postprocess_ms": 0.7013599388301373,
+      "unattributed_ms": 12.382560409605503,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9652.282719966024,
+      "preprocess_ms": 2.008839976042509,
+      "forward_ms": 9634.66774020344,
+      "postprocess_ms": 0.4499601200222969,
+      "unattributed_ms": 15.156179666519165,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9611.59393005073,
+      "preprocess_ms": 3.7902197800576687,
+      "forward_ms": 9582.4491600506,
+      "postprocess_ms": 0.3936602734029293,
+      "unattributed_ms": 24.96088994666934,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9578.083539847285,
+      "preprocess_ms": 2.103900071233511,
+      "forward_ms": 9564.985039643943,
+      "postprocess_ms": 0.45224977657198906,
+      "unattributed_ms": 10.542350355535746,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9509.990579914302,
+      "preprocess_ms": 3.3191097900271416,
+      "forward_ms": 9496.154990047216,
+      "postprocess_ms": 0.34605013206601143,
+      "unattributed_ms": 10.170429944992065,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9622.40379024297,
+      "preprocess_ms": 7.6200999319553375,
+      "forward_ms": 9604.946549981833,
+      "postprocess_ms": 0.36665983498096466,
+      "unattributed_ms": 9.470480494201183,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9552.766140084714,
+      "preprocess_ms": 2.0911800675094128,
+      "forward_ms": 9540.25050997734,
+      "postprocess_ms": 0.37956004962325096,
+      "unattributed_ms": 10.044889990240335,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9588.666629977524,
+      "preprocess_ms": 2.09903996437788,
+      "forward_ms": 9573.600420262665,
+      "postprocess_ms": 1.5664701350033283,
+      "unattributed_ms": 11.400699615478516,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9391.009469982237,
+      "preprocess_ms": 6.0440897941589355,
+      "forward_ms": 9373.343990184367,
+      "postprocess_ms": 0.35889027640223503,
+      "unattributed_ms": 11.26249972730875,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9310.460479930043,
+      "preprocess_ms": 3.1865499913692474,
+      "forward_ms": 9291.198510210961,
+      "postprocess_ms": 0.33952994272112846,
+      "unattributed_ms": 15.735889784991741,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9501.075289677829,
+      "preprocess_ms": 2.0951502956449986,
+      "forward_ms": 9488.027660176158,
+      "postprocess_ms": 0.8204299956560135,
+      "unattributed_ms": 10.132049210369587,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9610.193490050733,
+      "preprocess_ms": 5.79288974404335,
+      "forward_ms": 9591.539330314845,
+      "postprocess_ms": 0.5444600246846676,
+      "unattributed_ms": 12.316809967160225,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9523.018909618258,
+      "preprocess_ms": 1.9967900589108467,
+      "forward_ms": 9509.979829657823,
+      "postprocess_ms": 0.4249904304742813,
+      "unattributed_ms": 10.6172994710505,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9964.908790308982,
+      "preprocess_ms": 2.5765099562704563,
+      "forward_ms": 9944.950620178133,
+      "postprocess_ms": 0.41215959936380386,
+      "unattributed_ms": 16.969500575214624,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9620.35817001015,
+      "preprocess_ms": 2.311110030859709,
+      "forward_ms": 9609.037740156054,
+      "postprocess_ms": 0.3398698754608631,
+      "unattributed_ms": 8.66944994777441,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9581.339430063963,
+      "preprocess_ms": 2.9167099855840206,
+      "forward_ms": 9564.74475003779,
+      "postprocess_ms": 1.6772500239312649,
+      "unattributed_ms": 12.000720016658306,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9598.751859739423,
+      "preprocess_ms": 5.316080059856176,
+      "forward_ms": 9581.369649618864,
+      "postprocess_ms": 0.4390203393995762,
+      "unattributed_ms": 11.627109721302986,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9652.462650090456,
+      "preprocess_ms": 3.3158496953547,
+      "forward_ms": 9602.111069951206,
+      "postprocess_ms": 0.5371598526835442,
+      "unattributed_ms": 46.49857059121132,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9891.50660019368,
+      "preprocess_ms": 2.850569784641266,
+      "forward_ms": 9877.624920103699,
+      "postprocess_ms": 0.3578299656510353,
+      "unattributed_ms": 10.673280339688063,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9578.234950080514,
+      "preprocess_ms": 1.934099942445755,
+      "forward_ms": 9565.628439653665,
+      "postprocess_ms": 0.3824499435722828,
+      "unattributed_ms": 10.289960540831089,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9784.053519833833,
+      "preprocess_ms": 2.085090149194002,
+      "forward_ms": 9770.061159972101,
+      "postprocess_ms": 0.3856499679386616,
+      "unattributed_ms": 11.521619744598866,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9562.27390980348,
+      "preprocess_ms": 3.6851498298346996,
+      "forward_ms": 9548.836720176041,
+      "postprocess_ms": 0.3603696823120117,
+      "unattributed_ms": 9.391670115292072,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9547.36628010869,
+      "preprocess_ms": 3.0199899338185787,
+      "forward_ms": 9521.088529843837,
+      "postprocess_ms": 3.284269943833351,
+      "unattributed_ms": 19.97349038720131,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9436.985939741135,
+      "preprocess_ms": 2.235140185803175,
+      "forward_ms": 9422.635999973863,
+      "postprocess_ms": 0.40039001032710075,
+      "unattributed_ms": 11.714409571141005,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9422.340299934149,
+      "preprocess_ms": 5.9802597388625145,
+      "forward_ms": 9405.600090045482,
+      "postprocess_ms": 0.40270015597343445,
+      "unattributed_ms": 10.35724999383092,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9472.041340079159,
+      "preprocess_ms": 2.979069948196411,
+      "forward_ms": 9459.193079732358,
+      "postprocess_ms": 0.3854399546980858,
+      "unattributed_ms": 9.483750443905592,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9596.355929970741,
+      "preprocess_ms": 5.362070165574551,
+      "forward_ms": 9571.038200054318,
+      "postprocess_ms": 1.475000288337469,
+      "unattributed_ms": 18.48065946251154,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9438.831510022283,
+      "preprocess_ms": 2.1273097954690456,
+      "forward_ms": 9418.782060034573,
+      "postprocess_ms": 0.35568978637456894,
+      "unattributed_ms": 17.566450405865908,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9452.492170035839,
+      "preprocess_ms": 2.100170124322176,
+      "forward_ms": 9433.893729932606,
+      "postprocess_ms": 1.3785799965262413,
+      "unattributed_ms": 15.119689982384443,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9445.010339841247,
+      "preprocess_ms": 5.045860074460506,
+      "forward_ms": 9427.133420016617,
+      "postprocess_ms": 0.37943990901112556,
+      "unattributed_ms": 12.45161984115839,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9593.385730404407,
+      "preprocess_ms": 1.960810273885727,
+      "forward_ms": 9580.83486976102,
+      "postprocess_ms": 0.40251994505524635,
+      "unattributed_ms": 10.187530424445868,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9635.205229744315,
+      "preprocess_ms": 2.200629562139511,
+      "forward_ms": 9623.027780093253,
+      "postprocess_ms": 0.36378996446728706,
+      "unattributed_ms": 9.61303012445569,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9526.270150206983,
+      "preprocess_ms": 2.7122702449560165,
+      "forward_ms": 9513.462519738823,
+      "postprocess_ms": 0.3680698573589325,
+      "unattributed_ms": 9.727290365844965,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9653.815629892051,
+      "preprocess_ms": 1.81958032771945,
+      "forward_ms": 9638.80976010114,
+      "postprocess_ms": 0.39452966302633286,
+      "unattributed_ms": 12.791759800165892,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9235.63280981034,
+      "preprocess_ms": 3.1900000758469105,
+      "forward_ms": 9220.258289948106,
+      "postprocess_ms": 0.39556995034217834,
+      "unattributed_ms": 11.788949836045504,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9607.232439797372,
+      "preprocess_ms": 7.639539893716574,
+      "forward_ms": 9575.954569969326,
+      "postprocess_ms": 0.37861987948417664,
+      "unattributed_ms": 23.259710054844618,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9472.391549963504,
+      "preprocess_ms": 2.0674699917435646,
+      "forward_ms": 9435.238559730351,
+      "postprocess_ms": 0.4301099106669426,
+      "unattributed_ms": 34.6554103307426,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9217.153070028871,
+      "preprocess_ms": 2.144759986549616,
+      "forward_ms": 9178.193259984255,
+      "postprocess_ms": 0.7806099019944668,
+      "unattributed_ms": 36.03444015607238,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9599.362149834633,
+      "preprocess_ms": 2.4044299498200417,
+      "forward_ms": 9579.321800265461,
+      "postprocess_ms": 0.37221983075141907,
+      "unattributed_ms": 17.263699788600206,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9617.254639975727,
+      "preprocess_ms": 2.463679760694504,
+      "forward_ms": 9598.652369808406,
+      "postprocess_ms": 0.34186989068984985,
+      "unattributed_ms": 15.796720515936613,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9340.41259996593,
+      "preprocess_ms": 2.2301101125776768,
+      "forward_ms": 9321.902319788933,
+      "postprocess_ms": 0.3670100122690201,
+      "unattributed_ms": 15.913160052150488,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9391.721720341593,
+      "preprocess_ms": 6.010630168020725,
+      "forward_ms": 9365.887929685414,
+      "postprocess_ms": 0.37739984691143036,
+      "unattributed_ms": 19.445760641247034,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9449.480680283159,
+      "preprocess_ms": 1.9383300095796585,
+      "forward_ms": 9424.565159715712,
+      "postprocess_ms": 2.0400299690663815,
+      "unattributed_ms": 20.937160588800907,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9438.504660036415,
+      "preprocess_ms": 6.424549967050552,
+      "forward_ms": 9415.714400354773,
+      "postprocess_ms": 0.5490798503160477,
+      "unattributed_ms": 15.816629864275455,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9509.99734038487,
+      "preprocess_ms": 2.764509990811348,
+      "forward_ms": 9488.472870085388,
+      "postprocess_ms": 0.3871498629450798,
+      "unattributed_ms": 18.372810445725918,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9767.593280412257,
+      "preprocess_ms": 2.0178300328552723,
+      "forward_ms": 9754.254400264472,
+      "postprocess_ms": 0.5937102250754833,
+      "unattributed_ms": 10.727339889854193,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9286.991769913584,
+      "preprocess_ms": 3.942409995943308,
+      "forward_ms": 9262.154130265117,
+      "postprocess_ms": 0.41793985292315483,
+      "unattributed_ms": 20.47728979960084,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9306.877020280808,
+      "preprocess_ms": 2.1438701078295708,
+      "forward_ms": 9289.100300054997,
+      "postprocess_ms": 1.342690084129572,
+      "unattributed_ms": 14.290160033851862,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9449.065590277314,
+      "preprocess_ms": 1.9662100821733475,
+      "forward_ms": 9435.18117023632,
+      "postprocess_ms": 0.3411700017750263,
+      "unattributed_ms": 11.577039957046509,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9469.486149959266,
+      "preprocess_ms": 2.171429805457592,
+      "forward_ms": 9455.323589965701,
+      "postprocess_ms": 0.4095099866390228,
+      "unattributed_ms": 11.581620201468468,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9428.692070301622,
+      "preprocess_ms": 2.1153301931917667,
+      "forward_ms": 9392.50286994502,
+      "postprocess_ms": 0.5220500752329826,
+      "unattributed_ms": 33.55182008817792,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9554.447559639812,
+      "preprocess_ms": 2.308039925992489,
+      "forward_ms": 9539.990690071136,
+      "postprocess_ms": 0.3629499115049839,
+      "unattributed_ms": 11.785879731178284,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9824.120370205492,
+      "preprocess_ms": 1.8756999634206295,
+      "forward_ms": 9808.314849622548,
+      "postprocess_ms": 0.42360974475741386,
+      "unattributed_ms": 13.506210874766111,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9385.564439930022,
+      "preprocess_ms": 3.470399882644415,
+      "forward_ms": 9370.865460019559,
+      "postprocess_ms": 0.35860994830727577,
+      "unattributed_ms": 10.869970079511404,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9498.639639932662,
+      "preprocess_ms": 1.7951899208128452,
+      "forward_ms": 9477.726890239865,
+      "postprocess_ms": 0.3690696321427822,
+      "unattributed_ms": 18.748490139842033,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 11320.230490062386,
+      "preprocess_ms": 3.0313702300190926,
+      "forward_ms": 11303.57947992161,
+      "postprocess_ms": 0.42366981506347656,
+      "unattributed_ms": 13.195970095694065,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9430.237909778953,
+      "preprocess_ms": 7.9941400326788425,
+      "forward_ms": 9411.914669908583,
+      "postprocess_ms": 0.5261399783194065,
+      "unattributed_ms": 9.802959859371185,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9568.074000068009,
+      "preprocess_ms": 2.942349761724472,
+      "forward_ms": 9552.503180224448,
+      "postprocess_ms": 0.36364980041980743,
+      "unattributed_ms": 12.264820281416178,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9884.364259894937,
+      "preprocess_ms": 2.3548100143671036,
+      "forward_ms": 9868.647189810872,
+      "postprocess_ms": 0.37160981446504593,
+      "unattributed_ms": 12.99065025523305,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9621.818919666111,
+      "preprocess_ms": 2.2750203497707844,
+      "forward_ms": 9608.585960231721,
+      "postprocess_ms": 0.4534302279353142,
+      "unattributed_ms": 10.50450885668397,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9524.745349772274,
+      "preprocess_ms": 2.373269759118557,
+      "forward_ms": 9512.766170315444,
+      "postprocess_ms": 0.5150996148586273,
+      "unattributed_ms": 9.09081008285284,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9512.66975980252,
+      "preprocess_ms": 2.9998598620295525,
+      "forward_ms": 9467.926380224526,
+      "postprocess_ms": 0.3840201534330845,
+      "unattributed_ms": 41.35949956253171,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9582.29593001306,
+      "preprocess_ms": 2.522299997508526,
+      "forward_ms": 9570.054610259831,
+      "postprocess_ms": 0.36889035254716873,
+      "unattributed_ms": 9.350129403173923,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9549.389079678804,
+      "preprocess_ms": 2.991930115967989,
+      "forward_ms": 9535.529499873519,
+      "postprocess_ms": 0.3468496724963188,
+      "unattributed_ms": 10.52080001682043,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9698.230269830674,
+      "preprocess_ms": 2.0273802801966667,
+      "forward_ms": 9681.884429883212,
+      "postprocess_ms": 0.4341001622378826,
+      "unattributed_ms": 13.884359505027533,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9466.764259617776,
+      "preprocess_ms": 6.378510035574436,
+      "forward_ms": 9448.12266016379,
+      "postprocess_ms": 0.3738398663699627,
+      "unattributed_ms": 11.889249552041292,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    }
+  ],
+  "warmup": [
+    {
+      "ok": true,
+      "e2e_ms": 10282.64075005427,
+      "preprocess_ms": 3.157820086926222,
+      "forward_ms": 10266.08226960525,
+      "postprocess_ms": 0.6186198443174362,
+      "unattributed_ms": 12.782040517777205,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9697.226999793202,
+      "preprocess_ms": 2.15085968375206,
+      "forward_ms": 9681.86003016308,
+      "postprocess_ms": 0.6144801154732704,
+      "unattributed_ms": 12.601629830896854,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9780.74628021568,
+      "preprocess_ms": 1.8955902196466923,
+      "forward_ms": 9769.31879017502,
+      "postprocess_ms": 0.39986008778214455,
+      "unattributed_ms": 9.132039733231068,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9292.100029997528,
+      "preprocess_ms": 2.0721498876810074,
+      "forward_ms": 9281.032470054924,
+      "postprocess_ms": 0.4224502481520176,
+      "unattributed_ms": 8.572959806770086,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9493.23638016358,
+      "preprocess_ms": 2.113710157573223,
+      "forward_ms": 9475.435520056635,
+      "postprocess_ms": 0.4549403674900532,
+      "unattributed_ms": 15.232209581881762,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9580.125629901886,
+      "preprocess_ms": 2.098069991916418,
+      "forward_ms": 9567.982240114361,
+      "postprocess_ms": 0.45715970918536186,
+      "unattributed_ms": 9.588160086423159,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9747.914330102503,
+      "preprocess_ms": 7.2724903002381325,
+      "forward_ms": 9730.172130279243,
+      "postprocess_ms": 0.9245201945304871,
+      "unattributed_ms": 9.545189328491688,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9670.186890289187,
+      "preprocess_ms": 2.148049883544445,
+      "forward_ms": 9659.319290425628,
+      "postprocess_ms": 0.38512004539370537,
+      "unattributed_ms": 8.334429934620857,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9322.694030124694,
+      "preprocess_ms": 1.8035797402262688,
+      "forward_ms": 9309.116390068084,
+      "postprocess_ms": 0.8476800285279751,
+      "unattributed_ms": 10.926380287855864,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    },
+    {
+      "ok": true,
+      "e2e_ms": 9459.153400268406,
+      "preprocess_ms": 2.525600139051676,
+      "forward_ms": 9447.292489930987,
+      "postprocess_ms": 0.38953032344579697,
+      "unattributed_ms": 8.945779874920845,
+      "forward_calls": 1,
+      "finite": true,
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3603,
+              "2": 0.3439,
+              "3": 0.2957
+            },
+            "confidence": 0.0031,
+            "answer_confidence": 0.3603,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "output_sha256": "0d6e30ee4161e4ce671c3a8388398d53bfa9dcc8fc9c799ae5f8c9f99c0d6906"
+    }
+  ],
+  "errors": [],
+  "start_time": 1793246738.4244318,
+  "resource_start": {
+    "smi": null,
+    "processes": "USER         PID     ELAPSED %CPU %MEM CMD\nnaie           1 35-19:41:47  0.0  0.0 bash /home/naie/notebook_bin/launch_entry.sh --NotebookApp.token=\nnaie         486 35-19:41:44  0.7  0.0 /home/naie/jpt_python/bin/python /home/naie/jpt_python/lib/python3.12/site-packages/naie/file_synchronization/log_synchronizer.py --src=/home/naie/logs --dest=s3://mm-acc-1787216046038-2002/1787216306000301971/4ba29b9f9e5732ed33761840f4ba6c53/workspace/notebook/a97cf77c-a322-4750-8861-f9b018b8510f/log --watch --interval=5\nnaie        1551 35-19:41:34  2.3  0.0 /home/naie/jpt_python/bin/python /home/naie/jpt_python/lib/python3.12/site-packages/naie/file_synchronization/file_system_watcher.py /home/work/user-job-dir/app --log /home/naie/logs/sync/code_sync.log --record\nnaie        1597 35-19:41:33  0.1  0.0 java --add-opens java.base/javax.crypto.spec=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED -Xms128M -Xmx512M -jar /home/naie/sshd/naie_sshd_1.0_SNAPSHOT.jar -p 2222 -h 172.16.23.204 -o /home/naie/sshd_config -k /home/naie/.ssh/authorized_keys\nnaie        1849 35-19:41:28  0.0  0.0 sh /home/naie/notebook_bin/health_check_sync.sh\nnaie        1850 35-19:41:28  0.0  0.0 bash /home/naie/notebook_bin/launch_entry.sh --NotebookApp.token=\nnaie        1881 35-19:41:28  0.1  0.0 /home/naie/jpt_python/bin/python3 /home/naie/jpt_python/bin/jupyter-lab --NotebookApp.token=\nnaie        1883 35-19:41:28  0.0  0.0 /home/naie/code-server/usr/lib/code-server/lib/node /home/naie/code-server/usr/lib/code-server --auth=none\nnaie        2083 35-19:41:28  0.0  0.0 /home/naie/code-server/usr/lib/code-server/lib/node /home/naie/code-server/usr/lib/code-server/out/node/entry\nnaie       12789 35-19:40:17  0.0  0.0 /usr/bin/sh -l\nroot       67191 35-18:26:17  0.0  0.0 bash\nnaie       92058 35-17:53:55  0.0  0.0 kerminal -a never\nnaie       92682 35-17:53:22  0.0  0.0 /usr/bin/sh -l\nnaie      142454 35-17:13:33  0.0  0.0 /usr/bin/sh -l\nnaie      146273 35-17:09:16  0.0  0.0 /usr/bin/sh -l\nnaie      155752 35-16:58:48  0.0  0.0 /usr/bin/sh -l\nnaie      237855 35-16:28:09  0.0  0.0 /usr/bin/sh -l\nnaie      298821 35-15:55:30  0.0  0.0 /usr/bin/sh -l\nnaie      315676 35-15:49:43  0.0  0.0 /usr/bin/sh -l\nnaie      319442 35-15:47:30  0.0  0.0 /usr/bin/sh -l\nnaie      341050  9-19:23:04  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nnaie      343722  9-19:21:43  0.0  0.0 kerminal -a never\nroot      375744  9-18:48:06  2.4  0.0 tmux new -s data1\nroot      375745  9-18:48:06  0.0  0.0 -bash\nroot      376627  9-18:47:29  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      376632  9-18:47:29  0.2  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      397355  9-18:29:29  0.0  0.0 -bash\nroot      398464  9-18:28:36  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      398469  9-18:28:36  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      410593  9-18:21:09  0.0  0.0 -bash\nroot      411272  9-18:20:59  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      411277  9-18:20:59  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      450207  9-18:08:25  0.0  0.0 -bash\nroot      450697  9-18:08:15  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      450702  9-18:08:15  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      461393  9-18:06:02  0.0  0.0 -bash\nroot      462225  9-18:05:53  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      462230  9-18:05:53  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      468810  9-18:04:41  0.0  0.0 -bash\nroot      470415  9-18:04:31  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      470420  9-18:04:31  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      476987  9-18:03:32  0.0  0.0 -bash\nroot      478921  9-18:03:20  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      478926  9-18:03:20  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      485381  9-18:02:20  0.0  0.0 -bash\nroot      486182  9-18:02:12  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      486188  9-18:02:12  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      492804  9-18:01:18  0.0  0.0 -bash\nroot      493804  9-18:01:09  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      493810  9-18:01:09  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      500329  9-18:00:07  0.0  0.0 -bash\nroot      501597  9-17:59:57  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      501602  9-17:59:57  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      509247  9-17:59:01  0.0  0.0 -bash\nroot      511361  9-17:58:49  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      511368  9-17:58:49  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      517836  9-17:57:57  0.0  0.0 -bash\nroot      518977  9-17:57:48  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      518989  9-17:57:48  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      529643  9-17:56:44  0.0  0.0 -bash\nroot      530636  9-17:56:36  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      530646  9-17:56:36  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nnaie      626112       00:10  0.0  0.0 sleep 30\nnaie      626113       00:10  0.0  0.0 sleep 20\nnaie      626115       00:09  0.0  0.0 sleep 10\nnaie      626124       00:05  0.0  0.0 /bin/bash -c set -o pipefail export PYTHONPATH=/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/src/laya ./.venvs/sharp-laya-npu/bin/python models/sharp-421m-sft-50k/adaptation/benchmark/benchmark.py --device cpu --precision bf16 --warmup 10 --repeats 100 --cpu-threads 4 --output models/sharp-421m-sft-50k/adaptation/benchmark/cpu.json --progress models/sharp-421m-sft-50k/adaptation/benchmark/cpu_progress.json 2>&1 | tee models/sharp-421m-sft-50k/adaptation/benchmark/cpu_run.log\nnaie      626125       00:05  190  0.0 ./.venvs/sharp-laya-npu/bin/python models/sharp-421m-sft-50k/adaptation/benchmark/benchmark.py --device cpu --precision bf16 --warmup 10 --repeats 100 --cpu-threads 4 --output models/sharp-421m-sft-50k/adaptation/benchmark/cpu.json --progress models/sharp-421m-sft-50k/adaptation/benchmark/cpu_progress.json\nnaie      626126       00:05  0.0  0.0 tee models/sharp-421m-sft-50k/adaptation/benchmark/cpu_run.log\nnaie      626205       00:00  0.0  0.0 ps -eo user,pid,etime,%cpu,%mem,cmd\nnaie      716808  6-20:50:00  0.0  0.0 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex-code-mode-host\nnaie      765918 30-02:45:11  0.0  0.0 /usr/bin/sh -l\nnaie      813871 21-02:45:06  0.0  0.0 tail -f /tmp/cc-proxy.812754.log\nnaie     1055352 12-23:49:18  0.2  0.0 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server --listen unix:// --analytics-default-enabled --managed-daemon\nnaie     1055768 12-23:49:18  0.0  0.0 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server daemon pid-update-loop\nnaie     1910686 29-17:27:21  0.0  0.0 /usr/bin/sh -l\nnaie     1955859 26-02:58:36  0.0  0.0 tmux a -t data\nroot     2048188  9-03:21:13  0.0  0.0 su - root\nroot     2048214  9-03:21:08  0.0  0.0 -bash\nnaie     2138721  9-01:34:09  0.0  0.0 bash --noprofile --norc\nnaie     2139498  9-01:33:48  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2140222  9-01:32:56  0.0  0.0 su - root\nroot     2140416  9-01:32:51  0.0  0.0 -bash\nroot     2140833  9-01:32:31  0.0  0.0 tmux -u attach-session -d -t =km_data7\nnaie     2143917  9-01:29:31  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2144021  9-01:29:23  0.0  0.0 su - root\nroot     2144059  9-01:29:19  0.0  0.0 -bash\nroot     2144893  9-01:28:48  0.0  0.0 tmux -u attach-session -d -t =km_data8\nroot     2145299  9-01:28:37  0.0  0.0 su - root\nroot     2145339  9-01:28:32  0.0  0.0 -bash\nnaie     2146725  9-01:27:46  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2147730  9-01:27:08  0.0  0.0 su - root\nroot     2148037  9-01:27:03  0.0  0.0 -bash\nroot     2148778  9-01:26:40  0.0  0.0 tmux -u attach-session -d -t =km_data9\nnaie     2149569  9-01:26:08  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2149840  9-01:26:01  0.0  0.0 su - root\nroot     2150340  9-01:25:52  0.0  0.0 -bash\nnaie     2150375 29-16:31:46  0.0  0.0 tmux new -s data\nnaie     2150378 29-16:31:46  0.0  0.0 -bash\nnaie     2151496  9-01:25:30  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2151786  9-01:25:19  0.0  0.0 su - root\nroot     2152143  9-01:25:12  0.0  0.0 -bash\nroot     2153581  9-01:24:26  0.0  0.0 tmux -u attach-session -d -t =km_data11\nnaie     2153722  9-01:24:14  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2153975  9-01:24:08  0.0  0.0 su - root\nroot     2154019  9-01:24:02  0.0  0.0 -bash\nroot     2154559  9-01:23:49  0.0  0.0 tmux -u attach-session -d -t =km_data12\nnaie     2154716  9-01:23:42  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2154821  9-01:23:37  0.0  0.0 su - root\nroot     2154870  9-01:23:32  0.0  0.0 -bash\nroot     2155648  9-01:23:11  0.0  0.0 tmux -u attach-session -d -t =km_data13\nnaie     2156173  9-01:22:53  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2156283  9-01:22:47  0.0  0.0 su - root\nroot     2156505  9-01:22:40  0.0  0.0 -bash\nroot     2157288  9-01:22:18  0.0  0.0 tmux -u attach-session -d -t =km_data14\nnaie     2157458  9-01:22:04  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2157718  9-01:21:58  0.0  0.0 su - root\nroot     2157986  9-01:21:49  0.0  0.0 -bash\nroot     2158431  9-01:21:35  0.0  0.0 tmux -u attach-session -d -t =km_data15\nroot     2161345  9-01:19:56  0.0  0.0 tmux -u attach-session -d -t =km_data10\nnaie     2166902  9-01:17:35  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2167537  9-01:17:17  0.0  0.0 su - root\nroot     2167596  9-01:17:12  0.0  0.0 -bash\nroot     2168159  9-01:16:58  0.0  0.0 tmux -u attach-session -d -t =km_data4\nnaie     2169294  9-01:16:27  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2170111  9-01:16:11  0.0  0.0 su - root\nroot     2170405  9-01:16:04  0.0  0.0 -bash\nroot     2171392  9-01:15:48  0.0  0.0 tmux -u attach-session -d -t =km_data6\nnaie     2177822  9-01:13:51  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2178317  9-01:13:43  0.0  0.0 su - root\nroot     2178530  9-01:13:38  0.0  0.0 -bash\nroot     2180062  9-01:13:24  0.0  0.0 tmux -u attach-session -d -t =km_data1\nnaie     2180448  9-01:13:15  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2180958  9-01:13:08  0.0  0.0 su - root\nroot     2181242  9-01:13:03  0.0  0.0 -bash\nroot     2182509  9-01:12:46  0.0  0.0 tmux -u attach-session -d -t =km_data2\nnaie     2537566  1-23:58:01  0.0  0.0 sh /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/bin/cursor-server --start-server --host 127.0.0.1 --port 0 --connection-token-file /tmp/cursor-remote-code.token.872dc2016dfe690b3bb081ac949e98ee --telemetry-level off --enable-remote-auto-shutdown --accept-server-license-terms\nnaie     2537578  1-23:58:01  0.3  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/server-main.js --start-server --host 127.0.0.1 --port 0 --connection-token-file /tmp/cursor-remote-code.token.872dc2016dfe690b3bb081ac949e98ee --telemetry-level off --enable-remote-auto-shutdown --accept-server-license-terms\nnaie     2537654  1-23:58:00  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=fileWatcher\nnaie     2537748  1-23:58:00  7.3  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node --dns-result-order=ipv4first --inspect-port=0 --experimental-network-inspection /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false\nnaie     2537760  1-23:57:59  0.2  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=ptyHost --logsPath /home/naie/.cursor-server/data/logs/20261027T120737\nnaie     2537772  1-23:57:59  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nnaie     2537994  1-23:57:58  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/extensions/markdown-language-features/dist/serverWorkerMain --node-ipc --clientProcessId=2537748\nnaie     2549933 35-03:14:12  0.0  0.0 tail -f /tmp/cc-proxy.2545936.log\nnaie     2565480  1-23:25:33  0.0  0.0 node /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.local/node/bin/codex --dangerously-bypass-approvals-and-sandbox\nnaie     2565491  1-23:25:33  0.9  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.local/node/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/bin/codex --dangerously-bypass-approvals-and-sandbox\nnaie     2574010  1-23:17:02  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=2537748\nnaie     2575877  1-23:15:30  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nnaie     2582880  1-23:10:05  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2582974  1-23:09:56  0.0  0.0 su - root\nroot     2582999  1-23:09:50  0.0  0.0 -bash\nnaie     2904820 34-23:46:04  0.0  0.0 /usr/bin/sh -l\nnaie     2915269 34-23:33:23  0.0  0.0 /usr/bin/sh -l\nnaie     2915534 34-23:33:21  0.0  0.0 tail -f /home/work/user-job-dir/app/slai/user-fenfenhzong/trail-data/auto_next_batch.log\nnaie     2916375 34-23:32:01  0.0  0.0 /usr/bin/sh -l\nnaie     3279299    08:16:16  0.0  0.0 bash\nroot     3890646  8-20:27:28  0.0  0.0 /host-model/corlorlight_models/userdata/lizibo/vpn/mihomo -d /host-model/corlorlight_models/userdata/lizibo/vpn/config\nroot     3894684  8-20:27:02  0.0  0.0 /host-model/corlorlight_models/userdata/lizibo/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server --listen unix:// --analytics-default-enabled --managed-daemon\nroot     3895302  8-20:27:01  0.0  0.0 /host-model/corlorlight_models/userdata/lizibo/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server daemon pid-update-loop\nnaie     3935248  3-01:09:20  0.0  0.0 kerminal -a never\nnaie     3937263 30-17:41:46  0.0  0.0 /usr/bin/sh -l\nnaie     3971745 30-16:58:34  0.0  0.0 /usr/bin/sh -l\nnaie     3973804 30-16:56:13  0.0  0.0 /usr/bin/sh -l\nnaie     3973923 30-16:56:09  1.1  0.0 kerminal\nnaie     3974598 30-16:55:31  0.0  0.0 /usr/bin/sh -l\nnaie     3974868 30-16:55:24  0.0  0.0 kerminal -a never\nnaie     4142748    12:43:18  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/multiplex-server/e0e6952a313d583840d50b387ab40c7bba7e66b79d95be1f22b3e7fc0706ae74.js 693cbee1-3b2b-4410-8629-fe721cc77d1b 0\n",
+    "disk": {
+      "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu",
+      "total_bytes": 1099511627776000,
+      "used_bytes": 461963766984704,
+      "free_bytes": 637547860791296
+    }
+  },
+  "model_loading_time_ms": 3154.0934601798654,
+  "device_resolved": "cpu",
+  "parameter_devices": [
+    "cpu"
+  ],
+  "parameter_dtype": "torch.float32",
+  "agent_dtype": "torch.float32",
+  "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+  "formal_completed": 100,
+  "e2e_ms_stats": {
+    "mean": 9549.163423185237,
+    "std": 232.43467860332717,
+    "p50": 9518.56167986989,
+    "p95": 9843.389716860838,
+    "min": 9187.183200381696,
+    "max": 11320.230490062386
+  },
+  "preprocess_ms_stats": {
+    "mean": 3.147521293722093,
+    "std": 1.6677566468446097,
+    "p50": 2.3640398867428303,
+    "p95": 6.430699955672026,
+    "min": 1.6764001920819283,
+    "max": 9.544400032609701
+  },
+  "forward_ms_stats": {
+    "mean": 9530.503243803978,
+    "std": 233.02534786394844,
+    "p50": 9503.33168497309,
+    "p95": 9830.901381443255,
+    "min": 9173.368799965829,
+    "max": 11303.57947992161
+  },
+  "postprocess_ms_stats": {
+    "mean": 0.5950246611610055,
+    "std": 0.4783817967600087,
+    "p50": 0.4026100505143404,
+    "p95": 1.6200788319110868,
+    "min": 0.33952994272112846,
+    "max": 3.284269943833351
+  },
+  "unattributed_ms_stats": {
+    "mean": 14.917633426375687,
+    "std": 7.107206383902526,
+    "p50": 12.290815124288201,
+    "p95": 33.606606093235314,
+    "min": 7.593559566885233,
+    "max": 46.49857059121132
+  },
+  "throughput_requests_per_s": 0.10472121542836034,
+  "forward_throughput_requests_per_s": 0.10492625356904688,
+  "outputs_finite": true,
+  "outputs_identical": true,
+  "choice_sequence": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "resource_end": {
+    "smi": null,
+    "runtime_mem": null,
+    "processes": "USER         PID     ELAPSED %CPU %MEM CMD\nnaie           1 35-19:59:22  0.0  0.0 bash /home/naie/notebook_bin/launch_entry.sh --NotebookApp.token=\nnaie         486 35-19:59:19  0.7  0.0 /home/naie/jpt_python/bin/python /home/naie/jpt_python/lib/python3.12/site-packages/naie/file_synchronization/log_synchronizer.py --src=/home/naie/logs --dest=s3://mm-acc-1787216046038-2002/1787216306000301971/4ba29b9f9e5732ed33761840f4ba6c53/workspace/notebook/a97cf77c-a322-4750-8861-f9b018b8510f/log --watch --interval=5\nnaie        1551 35-19:59:08  2.3  0.0 /home/naie/jpt_python/bin/python /home/naie/jpt_python/lib/python3.12/site-packages/naie/file_synchronization/file_system_watcher.py /home/work/user-job-dir/app --log /home/naie/logs/sync/code_sync.log --record\nnaie        1597 35-19:59:08  0.1  0.0 java --add-opens java.base/javax.crypto.spec=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED -Xms128M -Xmx512M -jar /home/naie/sshd/naie_sshd_1.0_SNAPSHOT.jar -p 2222 -h 172.16.23.204 -o /home/naie/sshd_config -k /home/naie/.ssh/authorized_keys\nnaie        1849 35-19:59:03  0.0  0.0 sh /home/naie/notebook_bin/health_check_sync.sh\nnaie        1850 35-19:59:03  0.0  0.0 bash /home/naie/notebook_bin/launch_entry.sh --NotebookApp.token=\nnaie        1881 35-19:59:03  0.1  0.0 /home/naie/jpt_python/bin/python3 /home/naie/jpt_python/bin/jupyter-lab --NotebookApp.token=\nnaie        1883 35-19:59:03  0.0  0.0 /home/naie/code-server/usr/lib/code-server/lib/node /home/naie/code-server/usr/lib/code-server --auth=none\nnaie        2083 35-19:59:03  0.0  0.0 /home/naie/code-server/usr/lib/code-server/lib/node /home/naie/code-server/usr/lib/code-server/out/node/entry\nnaie       12789 35-19:57:52  0.0  0.0 /usr/bin/sh -l\nroot       67191 35-18:43:52  0.0  0.0 bash\nnaie       92058 35-18:11:30  0.0  0.0 kerminal -a never\nnaie       92682 35-18:10:57  0.0  0.0 /usr/bin/sh -l\nnaie      142454 35-17:31:08  0.0  0.0 /usr/bin/sh -l\nnaie      146273 35-17:26:51  0.0  0.0 /usr/bin/sh -l\nnaie      155752 35-17:16:23  0.0  0.0 /usr/bin/sh -l\nnaie      237855 35-16:45:44  0.0  0.0 /usr/bin/sh -l\nnaie      298821 35-16:13:05  0.0  0.0 /usr/bin/sh -l\nnaie      315676 35-16:07:18  0.0  0.0 /usr/bin/sh -l\nnaie      319442 35-16:05:05  0.0  0.0 /usr/bin/sh -l\nnaie      341050  9-19:40:39  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nnaie      343722  9-19:39:18  0.0  0.0 kerminal -a never\nroot      375744  9-19:05:40  2.4  0.0 tmux new -s data1\nroot      375745  9-19:05:40  0.0  0.0 -bash\nroot      376627  9-19:05:04  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      376632  9-19:05:04  0.2  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      397355  9-18:47:04  0.0  0.0 -bash\nroot      398464  9-18:46:11  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      398469  9-18:46:11  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      410593  9-18:38:44  0.0  0.0 -bash\nroot      411272  9-18:38:33  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      411277  9-18:38:33  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      450207  9-18:26:00  0.0  0.0 -bash\nroot      450697  9-18:25:50  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      450702  9-18:25:50  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      461393  9-18:23:37  0.0  0.0 -bash\nroot      462225  9-18:23:28  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      462230  9-18:23:28  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      468810  9-18:22:16  0.0  0.0 -bash\nroot      470415  9-18:22:06  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      470420  9-18:22:06  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      476987  9-18:21:07  0.0  0.0 -bash\nroot      478921  9-18:20:55  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      478926  9-18:20:55  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      485381  9-18:19:55  0.0  0.0 -bash\nroot      486182  9-18:19:47  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      486188  9-18:19:47  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      492804  9-18:18:53  0.0  0.0 -bash\nroot      493804  9-18:18:44  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      493810  9-18:18:44  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      500329  9-18:17:42  0.0  0.0 -bash\nroot      501597  9-18:17:32  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      501602  9-18:17:32  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      509247  9-18:16:36  0.0  0.0 -bash\nroot      511361  9-18:16:24  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      511368  9-18:16:24  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      517836  9-18:15:32  0.0  0.0 -bash\nroot      518977  9-18:15:23  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      518989  9-18:15:23  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      529643  9-18:14:19  0.0  0.0 -bash\nroot      530636  9-18:14:11  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      530646  9-18:14:11  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nnaie      626124       17:40  0.0  0.0 /bin/bash -c set -o pipefail export PYTHONPATH=/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/src/laya ./.venvs/sharp-laya-npu/bin/python models/sharp-421m-sft-50k/adaptation/benchmark/benchmark.py --device cpu --precision bf16 --warmup 10 --repeats 100 --cpu-threads 4 --output models/sharp-421m-sft-50k/adaptation/benchmark/cpu.json --progress models/sharp-421m-sft-50k/adaptation/benchmark/cpu_progress.json 2>&1 | tee models/sharp-421m-sft-50k/adaptation/benchmark/cpu_run.log\nnaie      626125       17:40  772  0.1 ./.venvs/sharp-laya-npu/bin/python models/sharp-421m-sft-50k/adaptation/benchmark/benchmark.py --device cpu --precision bf16 --warmup 10 --repeats 100 --cpu-threads 4 --output models/sharp-421m-sft-50k/adaptation/benchmark/cpu.json --progress models/sharp-421m-sft-50k/adaptation/benchmark/cpu_progress.json\nnaie      626126       17:40  0.0  0.0 tee models/sharp-421m-sft-50k/adaptation/benchmark/cpu_run.log\nnaie      716808  6-21:07:35  0.0  0.0 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex-code-mode-host\nnaie      765918 30-03:02:46  0.0  0.0 /usr/bin/sh -l\nnaie      781938       00:27  0.0  0.0 sleep 30\nnaie      813871 21-03:02:41  0.0  0.0 tail -f /tmp/cc-proxy.812754.log\nnaie      922384       00:10  0.0  0.0 sleep 20\nnaie      978135       00:04  0.0  0.0 sleep 10\nnaie     1011218       00:00  0.0  0.0 ps -eo user,pid,etime,%cpu,%mem,cmd\nnaie     1055352 13-00:06:53  0.2  0.0 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server --listen unix:// --analytics-default-enabled --managed-daemon\nnaie     1055768 13-00:06:53  0.0  0.0 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server daemon pid-update-loop\nnaie     1910686 29-17:44:55  0.0  0.0 /usr/bin/sh -l\nnaie     1955859 26-03:16:11  0.0  0.0 tmux a -t data\nroot     2048188  9-03:38:48  0.0  0.0 su - root\nroot     2048214  9-03:38:43  0.0  0.0 -bash\nnaie     2138721  9-01:51:44  0.0  0.0 bash --noprofile --norc\nnaie     2139498  9-01:51:23  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2140222  9-01:50:31  0.0  0.0 su - root\nroot     2140416  9-01:50:25  0.0  0.0 -bash\nroot     2140833  9-01:50:06  0.0  0.0 tmux -u attach-session -d -t =km_data7\nnaie     2143917  9-01:47:06  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2144021  9-01:46:58  0.0  0.0 su - root\nroot     2144059  9-01:46:53  0.0  0.0 -bash\nroot     2144893  9-01:46:23  0.0  0.0 tmux -u attach-session -d -t =km_data8\nroot     2145299  9-01:46:12  0.0  0.0 su - root\nroot     2145339  9-01:46:07  0.0  0.0 -bash\nnaie     2146725  9-01:45:21  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2147730  9-01:44:43  0.0  0.0 su - root\nroot     2148037  9-01:44:38  0.0  0.0 -bash\nroot     2148778  9-01:44:15  0.0  0.0 tmux -u attach-session -d -t =km_data9\nnaie     2149569  9-01:43:43  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2149840  9-01:43:36  0.0  0.0 su - root\nroot     2150340  9-01:43:27  0.0  0.0 -bash\nnaie     2150375 29-16:49:21  0.0  0.0 tmux new -s data\nnaie     2150378 29-16:49:21  0.0  0.0 -bash\nnaie     2151496  9-01:43:05  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2151786  9-01:42:54  0.0  0.0 su - root\nroot     2152143  9-01:42:47  0.0  0.0 -bash\nroot     2153581  9-01:42:01  0.0  0.0 tmux -u attach-session -d -t =km_data11\nnaie     2153722  9-01:41:49  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2153975  9-01:41:42  0.0  0.0 su - root\nroot     2154019  9-01:41:37  0.0  0.0 -bash\nroot     2154559  9-01:41:24  0.0  0.0 tmux -u attach-session -d -t =km_data12\nnaie     2154716  9-01:41:17  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2154821  9-01:41:12  0.0  0.0 su - root\nroot     2154870  9-01:41:07  0.0  0.0 -bash\nroot     2155648  9-01:40:46  0.0  0.0 tmux -u attach-session -d -t =km_data13\nnaie     2156173  9-01:40:27  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2156283  9-01:40:22  0.0  0.0 su - root\nroot     2156505  9-01:40:15  0.0  0.0 -bash\nroot     2157288  9-01:39:53  0.0  0.0 tmux -u attach-session -d -t =km_data14\nnaie     2157458  9-01:39:39  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2157718  9-01:39:33  0.0  0.0 su - root\nroot     2157986  9-01:39:24  0.0  0.0 -bash\nroot     2158431  9-01:39:10  0.0  0.0 tmux -u attach-session -d -t =km_data15\nroot     2161345  9-01:37:31  0.0  0.0 tmux -u attach-session -d -t =km_data10\nnaie     2166902  9-01:35:10  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2167537  9-01:34:52  0.0  0.0 su - root\nroot     2167596  9-01:34:46  0.0  0.0 -bash\nroot     2168159  9-01:34:33  0.0  0.0 tmux -u attach-session -d -t =km_data4\nnaie     2169294  9-01:34:01  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2170111  9-01:33:46  0.0  0.0 su - root\nroot     2170405  9-01:33:38  0.0  0.0 -bash\nroot     2171392  9-01:33:23  0.0  0.0 tmux -u attach-session -d -t =km_data6\nnaie     2177822  9-01:31:26  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2178317  9-01:31:18  0.0  0.0 su - root\nroot     2178530  9-01:31:13  0.0  0.0 -bash\nroot     2180062  9-01:30:59  0.0  0.0 tmux -u attach-session -d -t =km_data1\nnaie     2180448  9-01:30:50  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2180958  9-01:30:43  0.0  0.0 su - root\nroot     2181242  9-01:30:38  0.0  0.0 -bash\nroot     2182509  9-01:30:21  0.0  0.0 tmux -u attach-session -d -t =km_data2\nnaie     2537566  2-00:15:35  0.0  0.0 sh /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/bin/cursor-server --start-server --host 127.0.0.1 --port 0 --connection-token-file /tmp/cursor-remote-code.token.872dc2016dfe690b3bb081ac949e98ee --telemetry-level off --enable-remote-auto-shutdown --accept-server-license-terms\nnaie     2537578  2-00:15:35  0.3  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/server-main.js --start-server --host 127.0.0.1 --port 0 --connection-token-file /tmp/cursor-remote-code.token.872dc2016dfe690b3bb081ac949e98ee --telemetry-level off --enable-remote-auto-shutdown --accept-server-license-terms\nnaie     2537654  2-00:15:35  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=fileWatcher\nnaie     2537748  2-00:15:35  7.3  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node --dns-result-order=ipv4first --inspect-port=0 --experimental-network-inspection /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false\nnaie     2537760  2-00:15:34  0.2  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=ptyHost --logsPath /home/naie/.cursor-server/data/logs/20261027T120737\nnaie     2537772  2-00:15:34  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nnaie     2537994  2-00:15:33  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/extensions/markdown-language-features/dist/serverWorkerMain --node-ipc --clientProcessId=2537748\nnaie     2549933 35-03:31:47  0.0  0.0 tail -f /tmp/cc-proxy.2545936.log\nnaie     2565480  1-23:43:08  0.0  0.0 node /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.local/node/bin/codex --dangerously-bypass-approvals-and-sandbox\nnaie     2565491  1-23:43:08  0.9  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.local/node/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/bin/codex --dangerously-bypass-approvals-and-sandbox\nnaie     2574010  1-23:34:37  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=2537748\nnaie     2575877  1-23:33:05  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nnaie     2582880  1-23:27:40  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2582974  1-23:27:31  0.0  0.0 su - root\nroot     2582999  1-23:27:25  0.0  0.0 -bash\nnaie     2904820 35-00:03:39  0.0  0.0 /usr/bin/sh -l\nnaie     2915269 34-23:50:58  0.0  0.0 /usr/bin/sh -l\nnaie     2915534 34-23:50:56  0.0  0.0 tail -f /home/work/user-job-dir/app/slai/user-fenfenhzong/trail-data/auto_next_batch.log\nnaie     2916375 34-23:49:36  0.0  0.0 /usr/bin/sh -l\nnaie     3279299    08:33:51  0.0  0.0 bash\nroot     3890646  8-20:45:03  0.0  0.0 /host-model/corlorlight_models/userdata/lizibo/vpn/mihomo -d /host-model/corlorlight_models/userdata/lizibo/vpn/config\nroot     3894684  8-20:44:37  0.0  0.0 /host-model/corlorlight_models/userdata/lizibo/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server --listen unix:// --analytics-default-enabled --managed-daemon\nroot     3895302  8-20:44:36  0.0  0.0 /host-model/corlorlight_models/userdata/lizibo/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server daemon pid-update-loop\nnaie     3935248  3-01:26:55  0.0  0.0 kerminal -a never\nnaie     3937263 30-17:59:21  0.0  0.0 /usr/bin/sh -l\nnaie     3971745 30-17:16:09  0.0  0.0 /usr/bin/sh -l\nnaie     3973804 30-17:13:48  0.0  0.0 /usr/bin/sh -l\nnaie     3973923 30-17:13:44  1.1  0.0 kerminal\nnaie     3974598 30-17:13:06  0.0  0.0 /usr/bin/sh -l\nnaie     3974868 30-17:12:59  0.0  0.0 kerminal -a never\nnaie     4142748    13:00:53  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/multiplex-server/e0e6952a313d583840d50b387ab40c7bba7e66b79d95be1f22b3e7fc0706ae74.js 693cbee1-3b2b-4410-8629-fe721cc77d1b 0\n",
+    "disk": {
+      "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu",
+      "total_bytes": 1099511627776000,
+      "used_bytes": 461901747400704,
+      "free_bytes": 637609880375296
+    }
+  },
+  "npu_monitor": [],
+  "end_time": 1793247793.3480058
+}

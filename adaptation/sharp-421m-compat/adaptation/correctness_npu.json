@@ -1,0 +1,237 @@
+{
+  "model": "ya9919/sharp-421m-compat",
+  "revision": "efeafff28ec6c9ece32b995cfee8ba1522ad5622",
+  "device": "npu:0",
+  "precision": "BF16 autocast",
+  "fast": false,
+  "compile": false,
+  "mha_fastpath": false,
+  "load_ms": 3240.2127599343657,
+  "parameter_devices": [
+    "npu:0"
+  ],
+  "parameter_dtype": "torch.float32",
+  "requests": [
+    {
+      "index": 0,
+      "choice": "3",
+      "probabilities": {
+        "1": 0.2512,
+        "2": 0.3361,
+        "3": 0.4126
+      },
+      "finite": true,
+      "elapsed_ms": 499.4556102901697,
+      "output_sha256": "93d7df51b8e2c0420e6a6cc1356671f598652763d92366e8349c94767bb92d8b",
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "3",
+            "probabilities": {
+              "1": 0.2512,
+              "2": 0.3361,
+              "3": 0.4126
+            },
+            "confidence": 0.018,
+            "answer_confidence": 0.4126,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "index": 1,
+      "choice": "C",
+      "probabilities": {
+        "A": 0.1817,
+        "B": 0.3467,
+        "C": 0.4716
+      },
+      "finite": true,
+      "elapsed_ms": 41.00224981084466,
+      "output_sha256": "09eb0c86bcb5a59cec97d9375ad1388bc6ac610fdedfe592c723080ca3e608a4",
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "C",
+            "probabilities": {
+              "A": 0.1817,
+              "B": 0.3467,
+              "C": 0.4716
+            },
+            "confidence": 0.061,
+            "answer_confidence": 0.4716,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 91,
+          "output_tokens": 0,
+          "state_tokens": 40,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "index": 2,
+      "choice": "1",
+      "probabilities": {
+        "1": 0.4028,
+        "2": 0.2226,
+        "3": 0.2259,
+        "4": 0.1488
+      },
+      "finite": true,
+      "elapsed_ms": 40.5827802605927,
+      "output_sha256": "f59895e69df5a509ac914fe552b65574dfc87681deb68e03974a2e30f43fd22f",
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.4028,
+              "2": 0.2226,
+              "3": 0.2259,
+              "4": 0.1488
+            },
+            "confidence": 0.0477,
+            "answer_confidence": 0.4028,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 70,
+          "output_tokens": 0,
+          "state_tokens": 24,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "index": 3,
+      "choice": "1",
+      "probabilities": {
+        "1": 0.5775,
+        "2": 0.1954,
+        "3": 0.2271
+      },
+      "finite": true,
+      "elapsed_ms": 40.23286979645491,
+      "output_sha256": "8c5f0302c1136fadb042c99eeeb0e6bfbc2af6b2dd44d4e02aef6a8af3b8c2b4",
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.5775,
+              "2": 0.1954,
+              "3": 0.2271
+            },
+            "confidence": 0.1146,
+            "answer_confidence": 0.5775,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 66,
+          "output_tokens": 0,
+          "state_tokens": 38,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "index": 4,
+      "choice": "1",
+      "probabilities": {
+        "1": 0.239,
+        "2": 0.1167,
+        "3": 0.1006,
+        "4": 0.0744,
+        "5": 0.077,
+        "6": 0.12,
+        "7": 0.1441,
+        "8": 0.0587,
+        "9": 0.0331,
+        "10": 0.0249,
+        "11": 0.0115
+      },
+      "finite": true,
+      "elapsed_ms": 72.74129008874297,
+      "output_sha256": "c7297d7a8e9c741a62b7c315bf48a7de59d55e7cc2946c70eb6405989b9f499b",
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.239,
+              "2": 0.1167,
+              "3": 0.1006,
+              "4": 0.0744,
+              "5": 0.077,
+              "6": 0.12,
+              "7": 0.1441,
+              "8": 0.0587,
+              "9": 0.0331,
+              "10": 0.0249,
+              "11": 0.0115
+            },
+            "confidence": 0.0948,
+            "answer_confidence": 0.239,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 152,
+          "output_tokens": 0,
+          "state_tokens": 29,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    }
+  ],
+  "all_finite": true,
+  "output_hashes": [
+    "93d7df51b8e2c0420e6a6cc1356671f598652763d92366e8349c94767bb92d8b",
+    "09eb0c86bcb5a59cec97d9375ad1388bc6ac610fdedfe592c723080ca3e608a4",
+    "f59895e69df5a509ac914fe552b65574dfc87681deb68e03974a2e30f43fd22f",
+    "8c5f0302c1136fadb042c99eeeb0e6bfbc2af6b2dd44d4e02aef6a8af3b8c2b4",
+    "c7297d7a8e9c741a62b7c315bf48a7de59d55e7cc2946c70eb6405989b9f499b"
+  ]
+}

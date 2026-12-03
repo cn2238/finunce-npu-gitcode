@@ -1,0 +1,594 @@
+{
+  "source_dir": "models/sharp-4b-head-200k/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1721721_20261028135028284_ascend_pt/ASCEND_PROFILER_OUTPUT",
+  "detected_files": [
+    "api_statistic.csv",
+    "step_trace_time.csv",
+    "op_statistic.csv",
+    "kernel_details.csv",
+    "trace_view.json",
+    "analysis.db"
+  ],
+  "missing_inputs": [],
+  "step_summary": {
+    "step_count": 2,
+    "total_time_ms": 1971.9692,
+    "avg_time_ms": 985.9846,
+    "compute_time_ms": 1014.7991,
+    "communication_time_ms": 0.0
+  },
+  "api_summary": {
+    "row_count": 74,
+    "total_api_calls": 25529,
+    "top_by_total_time": [
+      {
+        "name": "launch",
+        "count": 5423,
+        "total_time_ms": 505.907,
+        "avg_time_ms": 0.0933
+      },
+      {
+        "name": "aclrtLaunchKernelWithHostArgs",
+        "count": 5407,
+        "total_time_ms": 494.9243,
+        "avg_time_ms": 0.0915
+      },
+      {
+        "name": "aclrtSynchronizeStream",
+        "count": 5,
+        "total_time_ms": 339.6305,
+        "avg_time_ms": 67.9261
+      },
+      {
+        "name": "aclnnMatmul",
+        "count": 585,
+        "total_time_ms": 306.1687,
+        "avg_time_ms": 0.5234
+      },
+      {
+        "name": "aclrtSetDevice",
+        "count": 5954,
+        "total_time_ms": 113.3364,
+        "avg_time_ms": 0.019
+      },
+      {
+        "name": "aclnnInplaceCopy",
+        "count": 678,
+        "total_time_ms": 49.7348,
+        "avg_time_ms": 0.0734
+      },
+      {
+        "name": "aclnnMul",
+        "count": 667,
+        "total_time_ms": 48.6261,
+        "avg_time_ms": 0.0729
+      },
+      {
+        "name": "aclnnFlashAttentionScore",
+        "count": 8,
+        "total_time_ms": 39.8195,
+        "avg_time_ms": 4.9774
+      },
+      {
+        "name": "aclnnAdd",
+        "count": 248,
+        "total_time_ms": 29.0928,
+        "avg_time_ms": 0.1173
+      },
+      {
+        "name": "aclnnCat",
+        "count": 35,
+        "total_time_ms": 23.6406,
+        "avg_time_ms": 0.6754
+      },
+      {
+        "name": "aclnnTriangularSolve",
+        "count": 48,
+        "total_time_ms": 9.9253,
+        "avg_time_ms": 0.2068
+      },
+      {
+        "name": "aclrtStreamWaitEvent",
+        "count": 108,
+        "total_time_ms": 5.2558,
+        "avg_time_ms": 0.0487
+      },
+      {
+        "name": "aclnnAdds",
+        "count": 235,
+        "total_time_ms": 3.0497,
+        "avg_time_ms": 0.013
+      },
+      {
+        "name": "aclnnConstantPadNd",
+        "count": 120,
+        "total_time_ms": 3.004,
+        "avg_time_ms": 0.025
+      },
+      {
+        "name": "aclnnSub",
+        "count": 120,
+        "total_time_ms": 2.4696,
+        "avg_time_ms": 0.0206
+      },
+      {
+        "name": "aclnnTriangularSolveGetWorkspaceSize",
+        "count": 48,
+        "total_time_ms": 2.3886,
+        "avg_time_ms": 0.0498
+      },
+      {
+        "name": "aclnnExp",
+        "count": 144,
+        "total_time_ms": 1.9934,
+        "avg_time_ms": 0.0138
+      },
+      {
+        "name": "aclnnRepeatInterleaveIntWithDim",
+        "count": 48,
+        "total_time_ms": 1.9618,
+        "avg_time_ms": 0.0409
+      },
+      {
+        "name": "aclnnMean",
+        "count": 105,
+        "total_time_ms": 1.9407,
+        "avg_time_ms": 0.0185
+      },
+      {
+        "name": "aclnnConvolution",
+        "count": 24,
+        "total_time_ms": 1.9392,
+        "avg_time_ms": 0.0808
+      },
+      {
+        "name": "aclnnRsqrt",
+        "count": 153,
+        "total_time_ms": 1.849,
+        "avg_time_ms": 0.0121
+      },
+      {
+        "name": "aclrtGetStreamAttribute",
+        "count": 3750,
+        "total_time_ms": 1.7898,
+        "avg_time_ms": 0.0005
+      },
+      {
+        "name": "aclopCompileAndExecute",
+        "count": 16,
+        "total_time_ms": 1.5307,
+        "avg_time_ms": 0.0957
+      },
+      {
+        "name": "aclnnSilu",
+        "count": 80,
+        "total_time_ms": 1.3953,
+        "avg_time_ms": 0.0174
+      },
+      {
+        "name": "aclnnPowTensorScalar",
+        "count": 105,
+        "total_time_ms": 1.368,
+        "avg_time_ms": 0.013
+      },
+      {
+        "name": "aclnnReduceSum",
+        "count": 50,
+        "total_time_ms": 0.9794,
+        "avg_time_ms": 0.0196
+      },
+      {
+        "name": "aclnnNeg",
+        "count": 40,
+        "total_time_ms": 0.9415,
+        "avg_time_ms": 0.0235
+      },
+      {
+        "name": "aclrtRecordEvent",
+        "count": 108,
+        "total_time_ms": 0.7958,
+        "avg_time_ms": 0.0074
+      },
+      {
+        "name": "OnesLike_Tiling",
+        "count": 48,
+        "total_time_ms": 0.7574,
+        "avg_time_ms": 0.0158
+      },
+      {
+        "name": "aclnnInplaceZero",
+        "count": 48,
+        "total_time_ms": 0.6285,
+        "avg_time_ms": 0.0131
+      }
+    ]
+  },
+  "op_summary": {
+    "row_count": 87,
+    "total_api_calls": 5423,
+    "top_by_total_time": [
+      {
+        "name": "MatrixTriangularSolve",
+        "count": 24,
+        "total_time_ms": 474.0464,
+        "avg_time_ms": 19.7519
+      },
+      {
+        "name": "MatrixTriangularSolve",
+        "count": 24,
+        "total_time_ms": 469.4449,
+        "avg_time_ms": 19.5602
+      },
+      {
+        "name": "MatMulV2",
+        "count": 125,
+        "total_time_ms": 8.0007,
+        "avg_time_ms": 0.064
+      },
+      {
+        "name": "MatMulV2",
+        "count": 124,
+        "total_time_ms": 7.8968,
+        "avg_time_ms": 0.0637
+      },
+      {
+        "name": "Mul",
+        "count": 371,
+        "total_time_ms": 4.6955,
+        "avg_time_ms": 0.0127
+      },
+      {
+        "name": "Mul",
+        "count": 370,
+        "total_time_ms": 4.6866,
+        "avg_time_ms": 0.0127
+      },
+      {
+        "name": "TransData",
+        "count": 48,
+        "total_time_ms": 2.9706,
+        "avg_time_ms": 0.0619
+      },
+      {
+        "name": "TransData",
+        "count": 48,
+        "total_time_ms": 2.9488,
+        "avg_time_ms": 0.0614
+      },
+      {
+        "name": "Transpose",
+        "count": 156,
+        "total_time_ms": 2.9242,
+        "avg_time_ms": 0.0187
+      },
+      {
+        "name": "Transpose",
+        "count": 156,
+        "total_time_ms": 2.8756,
+        "avg_time_ms": 0.0184
+      },
+      {
+        "name": "Slice",
+        "count": 252,
+        "total_time_ms": 1.9545,
+        "avg_time_ms": 0.0078
+      },
+      {
+        "name": "Slice",
+        "count": 252,
+        "total_time_ms": 1.9354,
+        "avg_time_ms": 0.0077
+      },
+      {
+        "name": "Add",
+        "count": 265,
+        "total_time_ms": 1.6927,
+        "avg_time_ms": 0.0064
+      },
+      {
+        "name": "Add",
+        "count": 266,
+        "total_time_ms": 1.5617,
+        "avg_time_ms": 0.0059
+      },
+      {
+        "name": "Cast",
+        "count": 258,
+        "total_time_ms": 1.4976,
+        "avg_time_ms": 0.0058
+      },
+      {
+        "name": "BatchMatMulV2",
+        "count": 168,
+        "total_time_ms": 1.4799,
+        "avg_time_ms": 0.0088
+      },
+      {
+        "name": "BatchMatMulV2",
+        "count": 168,
+        "total_time_ms": 1.4599,
+        "avg_time_ms": 0.0087
+      },
+      {
+        "name": "Cast",
+        "count": 259,
+        "total_time_ms": 1.4407,
+        "avg_time_ms": 0.0056
+      },
+      {
+        "name": "MemSet",
+        "count": 120,
+        "total_time_ms": 1.1872,
+        "avg_time_ms": 0.0099
+      },
+      {
+        "name": "MemSet",
+        "count": 120,
+        "total_time_ms": 1.1101,
+        "avg_time_ms": 0.0093
+      },
+      {
+        "name": "Pows",
+        "count": 53,
+        "total_time_ms": 0.9963,
+        "avg_time_ms": 0.0188
+      },
+      {
+        "name": "ReduceMean",
+        "count": 53,
+        "total_time_ms": 0.9115,
+        "avg_time_ms": 0.0172
+      },
+      {
+        "name": "Pows",
+        "count": 52,
+        "total_time_ms": 0.9016,
+        "avg_time_ms": 0.0173
+      },
+      {
+        "name": "PadV3",
+        "count": 60,
+        "total_time_ms": 0.8588,
+        "avg_time_ms": 0.0143
+      },
+      {
+        "name": "ReduceMean",
+        "count": 52,
+        "total_time_ms": 0.8554,
+        "avg_time_ms": 0.0164
+      },
+      {
+        "name": "PadV3",
+        "count": 60,
+        "total_time_ms": 0.851,
+        "avg_time_ms": 0.0142
+      },
+      {
+        "name": "Sub",
+        "count": 85,
+        "total_time_ms": 0.8425,
+        "avg_time_ms": 0.0099
+      },
+      {
+        "name": "Sub",
+        "count": 84,
+        "total_time_ms": 0.8108,
+        "avg_time_ms": 0.0097
+      },
+      {
+        "name": "ViewCopy",
+        "count": 4,
+        "total_time_ms": 0.7664,
+        "avg_time_ms": 0.1916
+      },
+      {
+        "name": "StridedSlice",
+        "count": 62,
+        "total_time_ms": 0.6165,
+        "avg_time_ms": 0.0099
+      }
+    ]
+  },
+  "kernel_summary": {
+    "row_count": 5423,
+    "top_by_total_time": [
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.8785
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.8692
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.8539
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.8469
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.8182
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.8097
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7938
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7908
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7802
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7786
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7767
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7732
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7655
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7449
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7319
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7183
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7178
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7153
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.709
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.7016
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.6843
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.6749
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.671
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.6636
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.6612
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.6596
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.6406
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.6365
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.603
+      },
+      {
+        "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+        "step": "0",
+        "input_shape": "\"2,32,3,64,64;2,32,3,64,128\"",
+        "total_time_ms": 19.5837
+      }
+    ]
+  },
+  "cluster_db": {
+    "db_path": "models/sharp-4b-head-200k/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1721721_20261028135028284_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db",
+    "tables": [
+      "StepTraceTime"
+    ],
+    "npu_op_summary": {
+      "row_count": 0,
+      "total_calls": 0,
+      "top_by_total_time": []
+    },
+    "warnings": [
+      "Could not find operator table in analysis.db. Tables: StepTraceTime"
+    ]
+  },
+  "warnings": [
+    "Could not find operator table in analysis.db. Tables: StepTraceTime"
+  ],
+  "_source_dir": "models/sharp-4b-head-200k/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1721721_20261028135028284_ascend_pt/ASCEND_PROFILER_OUTPUT"
+}

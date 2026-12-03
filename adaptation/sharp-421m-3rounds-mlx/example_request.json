@@ -1,0 +1,19 @@
+{
+  "state": {
+    "Household": "Independent synthetic example",
+    "Monthly income": 8000,
+    "Available cash": 15000,
+    "Monthly essential spending": 4000
+  },
+  "questions": {
+    "decision01": {
+      "type": "choice",
+      "instructions": "Choose the spending plan most suitable for this synthetic household.",
+      "criteria": {
+        "1": "Spend 1000 now and retain the remaining cash",
+        "2": "Spend 2000 now and retain the remaining cash",
+        "3": "Postpone the purchase"
+      }
+    }
+  }
+}

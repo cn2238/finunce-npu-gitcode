@@ -1,0 +1,2770 @@
+{
+  "source": "models/sharp-322m-mlx/model.safetensors",
+  "converted": "models/sharp-322m-mlx/adaptation/converted_checkpoint/model.safetensors",
+  "native_reference": "models/sharp-322m/model.safetensors",
+  "source_sha256": "235133fdc72ebc952f54fe223e6a574da324cce15132f14d435b6b8368399260",
+  "converted_sha256": "debc8cf9a8743fbfe82e724528cd2df1c3478a02b97ee9126af2d578a29aa06d",
+  "native_reference_sha256": "71961318b75c108cf03e243a7d24df28f938e36d1e4f042ea124c357ef52ba53",
+  "tensor_count": 170,
+  "all_shapes_match": true,
+  "all_dtypes_match": true,
+  "all_values_preserved": true,
+  "max_converted_abs_diff": 0,
+  "mismatches": [],
+  "tensors": [
+    {
+      "source_key": "act_head.layers.0.bias",
+      "converted_key": "act_head.0.bias",
+      "shape": [
+        256
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        256
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "act_head.layers.0.weight",
+      "converted_key": "act_head.0.weight",
+      "shape": [
+        256,
+        772
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        256,
+        772
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "act_head.layers.2.bias",
+      "converted_key": "act_head.2.bias",
+      "shape": [
+        2
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "act_head.layers.2.weight",
+      "converted_key": "act_head.2.weight",
+      "shape": [
+        2,
+        256
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2,
+        256
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.embeddings.norm.weight",
+      "converted_key": "encoder.embeddings.norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.embeddings.tok_embeddings.weight",
+      "converted_key": "encoder.embeddings.tok_embeddings.weight",
+      "shape": [
+        256000,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        256000,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.final_norm.weight",
+      "converted_key": "encoder.final_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.0.attn.Wo.weight",
+      "converted_key": "encoder.layers.0.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.0.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.0.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.0.mlp.Wi.weight",
+      "converted_key": "encoder.layers.0.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.0.mlp.Wo.weight",
+      "converted_key": "encoder.layers.0.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.0.mlp_norm.weight",
+      "converted_key": "encoder.layers.0.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.1.attn.Wo.weight",
+      "converted_key": "encoder.layers.1.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.1.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.1.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.1.attn_norm.weight",
+      "converted_key": "encoder.layers.1.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.1.mlp.Wi.weight",
+      "converted_key": "encoder.layers.1.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.1.mlp.Wo.weight",
+      "converted_key": "encoder.layers.1.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.1.mlp_norm.weight",
+      "converted_key": "encoder.layers.1.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.10.attn.Wo.weight",
+      "converted_key": "encoder.layers.10.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.10.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.10.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.10.attn_norm.weight",
+      "converted_key": "encoder.layers.10.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.10.mlp.Wi.weight",
+      "converted_key": "encoder.layers.10.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.10.mlp.Wo.weight",
+      "converted_key": "encoder.layers.10.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.10.mlp_norm.weight",
+      "converted_key": "encoder.layers.10.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.11.attn.Wo.weight",
+      "converted_key": "encoder.layers.11.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.11.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.11.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.11.attn_norm.weight",
+      "converted_key": "encoder.layers.11.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.11.mlp.Wi.weight",
+      "converted_key": "encoder.layers.11.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.11.mlp.Wo.weight",
+      "converted_key": "encoder.layers.11.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.11.mlp_norm.weight",
+      "converted_key": "encoder.layers.11.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.12.attn.Wo.weight",
+      "converted_key": "encoder.layers.12.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.12.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.12.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.12.attn_norm.weight",
+      "converted_key": "encoder.layers.12.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.12.mlp.Wi.weight",
+      "converted_key": "encoder.layers.12.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.12.mlp.Wo.weight",
+      "converted_key": "encoder.layers.12.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.12.mlp_norm.weight",
+      "converted_key": "encoder.layers.12.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.13.attn.Wo.weight",
+      "converted_key": "encoder.layers.13.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.13.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.13.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.13.attn_norm.weight",
+      "converted_key": "encoder.layers.13.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.13.mlp.Wi.weight",
+      "converted_key": "encoder.layers.13.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.13.mlp.Wo.weight",
+      "converted_key": "encoder.layers.13.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.13.mlp_norm.weight",
+      "converted_key": "encoder.layers.13.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.14.attn.Wo.weight",
+      "converted_key": "encoder.layers.14.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.14.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.14.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.14.attn_norm.weight",
+      "converted_key": "encoder.layers.14.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.14.mlp.Wi.weight",
+      "converted_key": "encoder.layers.14.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.14.mlp.Wo.weight",
+      "converted_key": "encoder.layers.14.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.14.mlp_norm.weight",
+      "converted_key": "encoder.layers.14.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.15.attn.Wo.weight",
+      "converted_key": "encoder.layers.15.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.15.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.15.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.15.attn_norm.weight",
+      "converted_key": "encoder.layers.15.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.15.mlp.Wi.weight",
+      "converted_key": "encoder.layers.15.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.15.mlp.Wo.weight",
+      "converted_key": "encoder.layers.15.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.15.mlp_norm.weight",
+      "converted_key": "encoder.layers.15.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.16.attn.Wo.weight",
+      "converted_key": "encoder.layers.16.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.16.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.16.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.16.attn_norm.weight",
+      "converted_key": "encoder.layers.16.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.16.mlp.Wi.weight",
+      "converted_key": "encoder.layers.16.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.16.mlp.Wo.weight",
+      "converted_key": "encoder.layers.16.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.16.mlp_norm.weight",
+      "converted_key": "encoder.layers.16.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.17.attn.Wo.weight",
+      "converted_key": "encoder.layers.17.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.17.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.17.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.17.attn_norm.weight",
+      "converted_key": "encoder.layers.17.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.17.mlp.Wi.weight",
+      "converted_key": "encoder.layers.17.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.17.mlp.Wo.weight",
+      "converted_key": "encoder.layers.17.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.17.mlp_norm.weight",
+      "converted_key": "encoder.layers.17.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.18.attn.Wo.weight",
+      "converted_key": "encoder.layers.18.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.18.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.18.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.18.attn_norm.weight",
+      "converted_key": "encoder.layers.18.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.18.mlp.Wi.weight",
+      "converted_key": "encoder.layers.18.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.18.mlp.Wo.weight",
+      "converted_key": "encoder.layers.18.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.18.mlp_norm.weight",
+      "converted_key": "encoder.layers.18.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.19.attn.Wo.weight",
+      "converted_key": "encoder.layers.19.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.19.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.19.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.19.attn_norm.weight",
+      "converted_key": "encoder.layers.19.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.19.mlp.Wi.weight",
+      "converted_key": "encoder.layers.19.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.19.mlp.Wo.weight",
+      "converted_key": "encoder.layers.19.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.19.mlp_norm.weight",
+      "converted_key": "encoder.layers.19.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.2.attn.Wo.weight",
+      "converted_key": "encoder.layers.2.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.2.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.2.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.2.attn_norm.weight",
+      "converted_key": "encoder.layers.2.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.2.mlp.Wi.weight",
+      "converted_key": "encoder.layers.2.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.2.mlp.Wo.weight",
+      "converted_key": "encoder.layers.2.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.2.mlp_norm.weight",
+      "converted_key": "encoder.layers.2.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.20.attn.Wo.weight",
+      "converted_key": "encoder.layers.20.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.20.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.20.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.20.attn_norm.weight",
+      "converted_key": "encoder.layers.20.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.20.mlp.Wi.weight",
+      "converted_key": "encoder.layers.20.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.20.mlp.Wo.weight",
+      "converted_key": "encoder.layers.20.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.20.mlp_norm.weight",
+      "converted_key": "encoder.layers.20.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.21.attn.Wo.weight",
+      "converted_key": "encoder.layers.21.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.21.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.21.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.21.attn_norm.weight",
+      "converted_key": "encoder.layers.21.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.21.mlp.Wi.weight",
+      "converted_key": "encoder.layers.21.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.21.mlp.Wo.weight",
+      "converted_key": "encoder.layers.21.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.21.mlp_norm.weight",
+      "converted_key": "encoder.layers.21.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.3.attn.Wo.weight",
+      "converted_key": "encoder.layers.3.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.3.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.3.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.3.attn_norm.weight",
+      "converted_key": "encoder.layers.3.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.3.mlp.Wi.weight",
+      "converted_key": "encoder.layers.3.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.3.mlp.Wo.weight",
+      "converted_key": "encoder.layers.3.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.3.mlp_norm.weight",
+      "converted_key": "encoder.layers.3.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.4.attn.Wo.weight",
+      "converted_key": "encoder.layers.4.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.4.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.4.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.4.attn_norm.weight",
+      "converted_key": "encoder.layers.4.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.4.mlp.Wi.weight",
+      "converted_key": "encoder.layers.4.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.4.mlp.Wo.weight",
+      "converted_key": "encoder.layers.4.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.4.mlp_norm.weight",
+      "converted_key": "encoder.layers.4.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.5.attn.Wo.weight",
+      "converted_key": "encoder.layers.5.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.5.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.5.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.5.attn_norm.weight",
+      "converted_key": "encoder.layers.5.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.5.mlp.Wi.weight",
+      "converted_key": "encoder.layers.5.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.5.mlp.Wo.weight",
+      "converted_key": "encoder.layers.5.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.5.mlp_norm.weight",
+      "converted_key": "encoder.layers.5.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.6.attn.Wo.weight",
+      "converted_key": "encoder.layers.6.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.6.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.6.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.6.attn_norm.weight",
+      "converted_key": "encoder.layers.6.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.6.mlp.Wi.weight",
+      "converted_key": "encoder.layers.6.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.6.mlp.Wo.weight",
+      "converted_key": "encoder.layers.6.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.6.mlp_norm.weight",
+      "converted_key": "encoder.layers.6.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.7.attn.Wo.weight",
+      "converted_key": "encoder.layers.7.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.7.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.7.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.7.attn_norm.weight",
+      "converted_key": "encoder.layers.7.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.7.mlp.Wi.weight",
+      "converted_key": "encoder.layers.7.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.7.mlp.Wo.weight",
+      "converted_key": "encoder.layers.7.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.7.mlp_norm.weight",
+      "converted_key": "encoder.layers.7.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.8.attn.Wo.weight",
+      "converted_key": "encoder.layers.8.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.8.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.8.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.8.attn_norm.weight",
+      "converted_key": "encoder.layers.8.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.8.mlp.Wi.weight",
+      "converted_key": "encoder.layers.8.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.8.mlp.Wo.weight",
+      "converted_key": "encoder.layers.8.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.8.mlp_norm.weight",
+      "converted_key": "encoder.layers.8.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.9.attn.Wo.weight",
+      "converted_key": "encoder.layers.9.attn.Wo.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.9.attn.Wqkv.weight",
+      "converted_key": "encoder.layers.9.attn.Wqkv.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.9.attn_norm.weight",
+      "converted_key": "encoder.layers.9.attn_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.9.mlp.Wi.weight",
+      "converted_key": "encoder.layers.9.mlp.Wi.weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.9.mlp.Wo.weight",
+      "converted_key": "encoder.layers.9.mlp.Wo.weight",
+      "shape": [
+        768,
+        1152
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        1152
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "encoder.layers.9.mlp_norm.weight",
+      "converted_key": "encoder.layers.9.mlp_norm.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.0.linear1.bias",
+      "converted_key": "head.layers.0.linear1.bias",
+      "shape": [
+        3072
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        3072
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.0.linear1.weight",
+      "converted_key": "head.layers.0.linear1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        3072,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.0.linear2.bias",
+      "converted_key": "head.layers.0.linear2.bias",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.0.linear2.weight",
+      "converted_key": "head.layers.0.linear2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        3072
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.0.norm1.bias",
+      "converted_key": "head.layers.0.norm1.bias",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.0.norm1.weight",
+      "converted_key": "head.layers.0.norm1.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.0.norm2.bias",
+      "converted_key": "head.layers.0.norm2.bias",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.0.norm2.weight",
+      "converted_key": "head.layers.0.norm2.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.0.self_attn.in_proj.bias",
+      "converted_key": "head.layers.0.self_attn.in_proj_bias",
+      "shape": [
+        2304
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.0.self_attn.in_proj.weight",
+      "converted_key": "head.layers.0.self_attn.in_proj_weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.0.self_attn.out_proj.bias",
+      "converted_key": "head.layers.0.self_attn.out_proj.bias",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.0.self_attn.out_proj.weight",
+      "converted_key": "head.layers.0.self_attn.out_proj.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.1.linear1.bias",
+      "converted_key": "head.layers.1.linear1.bias",
+      "shape": [
+        3072
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        3072
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.1.linear1.weight",
+      "converted_key": "head.layers.1.linear1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        3072,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.1.linear2.bias",
+      "converted_key": "head.layers.1.linear2.bias",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.1.linear2.weight",
+      "converted_key": "head.layers.1.linear2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        3072
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.1.norm1.bias",
+      "converted_key": "head.layers.1.norm1.bias",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.1.norm1.weight",
+      "converted_key": "head.layers.1.norm1.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.1.norm2.bias",
+      "converted_key": "head.layers.1.norm2.bias",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.1.norm2.weight",
+      "converted_key": "head.layers.1.norm2.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.1.self_attn.in_proj.bias",
+      "converted_key": "head.layers.1.self_attn.in_proj_bias",
+      "shape": [
+        2304
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.1.self_attn.in_proj.weight",
+      "converted_key": "head.layers.1.self_attn.in_proj_weight",
+      "shape": [
+        2304,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        2304,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.1.self_attn.out_proj.bias",
+      "converted_key": "head.layers.1.self_attn.out_proj.bias",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "head.layers.1.self_attn.out_proj.weight",
+      "converted_key": "head.layers.1.self_attn.out_proj.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "scorer.layers.0.bias",
+      "converted_key": "scorer.0.bias",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "scorer.layers.0.weight",
+      "converted_key": "scorer.0.weight",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "scorer.layers.1.bias",
+      "converted_key": "scorer.1.bias",
+      "shape": [
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "scorer.layers.1.weight",
+      "converted_key": "scorer.1.weight",
+      "shape": [
+        768,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        768,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "scorer.layers.3.bias",
+      "converted_key": "scorer.3.bias",
+      "shape": [
+        1
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        1
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "scorer.layers.3.weight",
+      "converted_key": "scorer.3.weight",
+      "shape": [
+        1,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        1,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "temperature",
+      "converted_key": "temperature",
+      "shape": [
+        3
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        3
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    },
+    {
+      "source_key": "type_emb.weight",
+      "converted_key": "type_emb.weight",
+      "shape": [
+        3,
+        768
+      ],
+      "source_dtype": "torch.float16",
+      "converted_dtype": "torch.float16",
+      "native_shape": [
+        3,
+        768
+      ],
+      "native_dtype": "torch.float16",
+      "converted_max_abs_diff": 0.0,
+      "native_reference_max_abs_diff": 0.0
+    }
+  ]
+}

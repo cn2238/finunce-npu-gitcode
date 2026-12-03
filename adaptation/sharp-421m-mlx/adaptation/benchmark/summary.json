@@ -1,0 +1,475 @@
+{
+  "model": "SHARP-421M-MLX",
+  "date_utc": "2026-10-27",
+  "benchmark_protocol": {
+    "warmup": 10,
+    "formal_repeats": 100,
+    "precision": "FP32 runtime compute from FP16 MLX source",
+    "mode": "Eager",
+    "fast": false,
+    "compile": false,
+    "mha_fastpath_enabled": false,
+    "cpu_threads": 4,
+    "request_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/example_request.json",
+    "benchmark_processes": "one Agent load per device process; warmup excluded"
+  },
+  "devices": {
+    "cpu": "cpu",
+    "npu": "npu:0"
+  },
+  "model_loading_time_ms": {
+    "cpu": 26344.854149967432,
+    "npu": 3118.945309892297
+  },
+  "phase_metrics_ms": {
+    "cpu": {
+      "preprocess_ms": {
+        "mean_ms": 2.794604585506022,
+        "std_ms": 1.410294787905541,
+        "p50_ms": 2.229844918474555,
+        "p95_ms": 6.692784326151013,
+        "min_ms": 1.8151002004742622,
+        "max_ms": 7.958429865539074
+      },
+      "forward_ms": {
+        "mean_ms": 9635.245960014872,
+        "std_ms": 443.7902155437012,
+        "p50_ms": 9505.083105061203,
+        "p95_ms": 10578.443995676935,
+        "min_ms": 9048.084519803524,
+        "max_ms": 11364.925330039114
+      },
+      "postprocess_ms": {
+        "mean_ms": 0.9859956055879593,
+        "std_ms": 0.7133906387405566,
+        "p50_ms": 0.6835802923887968,
+        "p95_ms": 2.66487959306687,
+        "min_ms": 0.49351993948221207,
+        "max_ms": 3.5925297997891903
+      },
+      "e2e_ms": {
+        "mean_ms": 9639.04066469986,
+        "std_ms": 443.84599194616356,
+        "p50_ms": 9507.97902001068,
+        "p95_ms": 10585.676965792663,
+        "min_ms": 9051.067089661956,
+        "max_ms": 11367.768770083785
+      }
+    },
+    "npu": {
+      "preprocess_ms": {
+        "mean_ms": 0.7548244064673781,
+        "std_ms": 0.03868242633407268,
+        "p50_ms": 0.7655199151486158,
+        "p95_ms": 0.7946072146296501,
+        "min_ms": 0.7069096900522709,
+        "max_ms": 1.0031498968601227
+      },
+      "forward_ms": {
+        "mean_ms": 26.667250636965036,
+        "std_ms": 0.5782594229477095,
+        "p50_ms": 26.884860126301646,
+        "p95_ms": 27.24786081817001,
+        "min_ms": 25.77571989968419,
+        "max_ms": 28.40914996340871
+      },
+      "postprocess_ms": {
+        "mean_ms": 0.29866200406104326,
+        "std_ms": 0.030887519171520186,
+        "p50_ms": 0.2965349704027176,
+        "p95_ms": 0.32341466285288334,
+        "min_ms": 0.271419994533062,
+        "max_ms": 0.5455799400806427
+      },
+      "e2e_ms": {
+        "mean_ms": 27.793113505467772,
+        "std_ms": 0.622377482417699,
+        "p50_ms": 28.015054995194077,
+        "p95_ms": 28.412563866004348,
+        "min_ms": 26.840969920158386,
+        "max_ms": 29.560660012066364
+      }
+    }
+  },
+  "throughput_req_per_s": {
+    "cpu_e2e": 0.10374476410937913,
+    "npu_e2e": 35.98013586362927
+  },
+  "speedup_cpu_over_npu": {
+    "e2e_mean": 346.81399271094836,
+    "forward_mean": 361.3138111305293,
+    "preprocess_mean": 3.7023240922811875,
+    "postprocess_mean": 3.3013761113932407
+  },
+  "correctness": {
+    "cpu": {
+      "all_result_finite": true,
+      "all_logits_finite": true,
+      "all_act_finite": true,
+      "outputs_identical": true
+    },
+    "npu": {
+      "all_result_finite": true,
+      "all_logits_finite": true,
+      "all_act_finite": true,
+      "outputs_identical": true
+    },
+    "cpu_output": {
+      "model": "laya-rl-agent",
+      "answers": {
+        "decision01": {
+          "type": "choice",
+          "choice": "3",
+          "probabilities": {
+            "1": 0.2513,
+            "2": 0.3389,
+            "3": 0.4097
+          },
+          "confidence": 0.0175,
+          "answer_confidence": 0.4097,
+          "action": {
+            "act_probability": 1.0
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 81,
+        "output_tokens": 0,
+        "state_tokens": 32,
+        "state_tokens_dropped": 0,
+        "truncated": false,
+        "truncated_questions": []
+      }
+    },
+    "npu_output": {
+      "model": "laya-rl-agent",
+      "answers": {
+        "decision01": {
+          "type": "choice",
+          "choice": "3",
+          "probabilities": {
+            "1": 0.2512,
+            "2": 0.3389,
+            "3": 0.4098
+          },
+          "confidence": 0.0176,
+          "answer_confidence": 0.4098,
+          "action": {
+            "act_probability": 1.0
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 81,
+        "output_tokens": 0,
+        "state_tokens": 32,
+        "state_tokens_dropped": 0,
+        "truncated": false,
+        "truncated_questions": []
+      }
+    },
+    "max_probability_abs_diff": 0.0001000000000000445
+  },
+  "resource_evidence": {
+    "benchmark_npu_runtime_before": {
+      "free_mib": 5270.375,
+      "total_mib": 62740.0,
+      "used_mib": 57469.625
+    },
+    "benchmark_npu_runtime_after": {
+      "free_mib": 3363.82421875,
+      "total_mib": 62740.0,
+      "used_mib": 59376.17578125
+    },
+    "benchmark_monitor_samples": 1,
+    "benchmark_smi_before": "| 0     Ascend910           | OK            | 186.0       40                0    / 0             |",
+    "benchmark_smi_after": "| 0     Ascend910           | OK            | 187.4       40                0    / 0             |",
+    "profile_resource_snapshots": {
+      "before": {
+        "smi": {
+          "returncode": 0,
+          "raw": "+------------------------------------------------------------------------------------------------+\n| npu-smi 25.5.2                   Version: 25.5.2                                               |\n+---------------------------+---------------+----------------------------------------------------+\n| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|\n| Chip  Phy-ID              | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |\n+===========================+===============+====================================================+\n| 0     Ascend910           | OK            | 186.9       40                0    / 0             |\n| 0     0                   | 0000:9D:00.0  | 0           0    / 0          60265/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 0     Ascend910           | OK            | -           40                0    / 0             |\n| 1     1                   | 0000:9F:00.0  | 0           0    / 0          59944/ 65536         |\n+===========================+===============+====================================================+\n| 1     Ascend910           | OK            | 174.8       39                0    / 0             |\n| 0     2                   | 0000:99:00.0  | 0           0    / 0          60226/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 1     Ascend910           | OK            | -           40                0    / 0             |\n| 1     3                   | 0000:9B:00.0  | 0           0    / 0          59934/ 65536         |\n+===========================+===============+====================================================+\n| 2     Ascend910           | OK            | 162.8       44                0    / 0             |\n| 0     4                   | 0000:95:00.0  | 0           0    / 0          60213/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 2     Ascend910           | OK            | -           41                0    / 0             |\n| 1     5                   | 0000:97:00.0  | 0           0    / 0          59941/ 65536         |\n+===========================+===============+====================================================+\n| 3     Ascend910           | OK            | 163.6       42                0    / 0             |\n| 0     6                   | 0000:91:00.0  | 0           0    / 0          60214/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 3     Ascend910           | OK            | -           42                0    / 0             |\n| 1     7                   | 0000:93:00.0  | 0           0    / 0          59938/ 65536         |\n+===========================+===============+====================================================+\n| 4     Ascend910           | OK            | 172.7       41                0    / 0             |\n| 0     8                   | 0000:8D:00.0  | 0           0    / 0          60140/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 4     Ascend910           | OK            | -           40                0    / 0             |\n| 1     9                   | 0000:8F:00.0  | 0           0    / 0          59848/ 65536         |\n+===========================+===============+====================================================+\n| 5     Ascend910           | OK            | 172.5       39                0    / 0             |\n| 0     10                  | 0000:89:00.0  | 0           0    / 0          60139/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 5     Ascend910           | OK            | -           40                0    / 0             |\n| 1     11                  | 0000:8B:00.0  | 0           0    / 0          59850/ 65536         |\n+===========================+===============+====================================================+\n| 6     Ascend910           | OK            | 166.4       41                0    / 0             |\n| 0     12                  | 0000:85:00.0  | 0           0    / 0          60137/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 6     Ascend910           | OK            | -           43                0    / 0             |\n| 1     13                  | 0000:87:00.0  | 0           0    / 0          59850/ 65536         |\n+===========================+===============+====================================================+\n| 7     Ascend910           | OK            | 159.7       42                0    / 0             |\n| 0     14                  | 0000:81:00.0  | 0           0    / 0          60128/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 7     Ascend910           | OK            | -           42                0    / 0             |\n| 1     15                  | 0000:83:00.0  | 0           0    / 0          59861/ 65536         |\n+===========================+===============+====================================================+\n+---------------------------+---------------+----------------------------------------------------+\n| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |\n+===========================+===============+====================================================+\n| 0       0                 | 1829437       | python                   | 113                     |\n+===========================+===============+====================================================+\n| No running processes found in NPU 1                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 2                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 3                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 4                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 5                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 6                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 7                                                            |\n+===========================+===============+====================================================+\n"
+        },
+        "disk": {
+          "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/benchmark/profiling",
+          "free_gib": 599370.1758117676,
+          "used_bytes": 455942801948672,
+          "free_bytes": 643568825827328,
+          "total_bytes": 1099511627776000
+        }
+      },
+      "after": {
+        "smi": {
+          "returncode": 0,
+          "raw": "+------------------------------------------------------------------------------------------------+\n| npu-smi 25.5.2                   Version: 25.5.2                                               |\n+---------------------------+---------------+----------------------------------------------------+\n| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|\n| Chip  Phy-ID              | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |\n+===========================+===============+====================================================+\n| 0     Ascend910           | OK            | 172.2       40                0    / 0             |\n| 0     0                   | 0000:9D:00.0  | 0           0    / 0          62141/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 0     Ascend910           | OK            | -           39                0    / 0             |\n| 1     1                   | 0000:9F:00.0  | 0           0    / 0          59944/ 65536         |\n+===========================+===============+====================================================+\n| 1     Ascend910           | OK            | 175.1       39                0    / 0             |\n| 0     2                   | 0000:99:00.0  | 0           0    / 0          60225/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 1     Ascend910           | OK            | -           41                0    / 0             |\n| 1     3                   | 0000:9B:00.0  | 0           0    / 0          59934/ 65536         |\n+===========================+===============+====================================================+\n| 2     Ascend910           | OK            | 162.8       44                0    / 0             |\n| 0     4                   | 0000:95:00.0  | 0           0    / 0          60214/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 2     Ascend910           | OK            | -           41                0    / 0             |\n| 1     5                   | 0000:97:00.0  | 0           0    / 0          59941/ 65536         |\n+===========================+===============+====================================================+\n| 3     Ascend910           | OK            | 163.0       42                0    / 0             |\n| 0     6                   | 0000:91:00.0  | 0           0    / 0          60215/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 3     Ascend910           | OK            | -           42                0    / 0             |\n| 1     7                   | 0000:93:00.0  | 0           0    / 0          59938/ 65536         |\n+===========================+===============+====================================================+\n| 4     Ascend910           | OK            | 172.6       40                0    / 0             |\n| 0     8                   | 0000:8D:00.0  | 0           0    / 0          60140/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 4     Ascend910           | OK            | -           40                0    / 0             |\n| 1     9                   | 0000:8F:00.0  | 0           0    / 0          59848/ 65536         |\n+===========================+===============+====================================================+\n| 5     Ascend910           | OK            | 172.1       39                0    / 0             |\n| 0     10                  | 0000:89:00.0  | 0           0    / 0          60139/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 5     Ascend910           | OK            | -           40                0    / 0             |\n| 1     11                  | 0000:8B:00.0  | 0           0    / 0          59850/ 65536         |\n+===========================+===============+====================================================+\n| 6     Ascend910           | OK            | 166.3       41                0    / 0             |\n| 0     12                  | 0000:85:00.0  | 0           0    / 0          60138/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 6     Ascend910           | OK            | -           43                0    / 0             |\n| 1     13                  | 0000:87:00.0  | 0           0    / 0          59850/ 65536         |\n+===========================+===============+====================================================+\n| 7     Ascend910           | OK            | 160.3       42                0    / 0             |\n| 0     14                  | 0000:81:00.0  | 0           0    / 0          60128/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 7     Ascend910           | OK            | -           42                0    / 0             |\n| 1     15                  | 0000:83:00.0  | 0           0    / 0          59861/ 65536         |\n+===========================+===============+====================================================+\n+---------------------------+---------------+----------------------------------------------------+\n| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |\n+===========================+===============+====================================================+\n| 0       0                 | 1829437       | python                   | 1989                    |\n+===========================+===============+====================================================+\n| No running processes found in NPU 1                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 2                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 3                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 4                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 5                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 6                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 7                                                            |\n+===========================+===============+====================================================+\n"
+        },
+        "disk": {
+          "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/benchmark/profiling",
+          "free_gib": 599370.1758117676,
+          "used_bytes": 455942801948672,
+          "free_bytes": 643568825827328,
+          "total_bytes": 1099511627776000
+        }
+      }
+    },
+    "profile_directory_bytes": 11958374,
+    "benchmark_disk_before": {
+      "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/benchmark",
+      "total_bytes": 1099511627776000,
+      "used_bytes": 456034687279104,
+      "free_bytes": 643476940496896,
+      "free_gib": 599284.6009292603
+    },
+    "benchmark_disk_after": {
+      "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/benchmark",
+      "total_bytes": 1099511627776000,
+      "used_bytes": 456034687279104,
+      "free_bytes": 643476940496896,
+      "free_gib": 599284.6009292603
+    }
+  },
+  "profiling": {
+    "metadata": "profiling/profile_metadata.json",
+    "ascendbridge_analysis": "profiling_analysis.json",
+    "trace_analysis": "trace_analysis.json",
+    "manual_summary": "profiling_manual_summary.json",
+    "profile_level": "L1",
+    "step_summary": {
+      "step_count": 1,
+      "total_time_ms": 39.2625,
+      "avg_time_ms": 39.2625,
+      "compute_time_ms": 15.367,
+      "communication_time_ms": 0.0
+    },
+    "api_calls": 5698,
+    "kernel_rows": 1667,
+    "operator_rows": 37,
+    "fallback": {
+      "has_fallback": false,
+      "fallback_confidence": "none",
+      "fallback_ops": [],
+      "suspected_fallback_ops": [],
+      "h2d_count": 3,
+      "d2h_count": 0
+    },
+    "top_kernels": [
+      {
+        "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+        "count": 112,
+        "total_us": 2549.48,
+        "mean_us": 22.763,
+        "min_us": 13.52,
+        "max_us": 35.0,
+        "type": "MatMulV2",
+        "accelerator_core": "AI_CORE"
+      },
+      {
+        "name": "aclnnCat_TransposeAiCore_Transpose",
+        "count": 112,
+        "total_us": 1648.0,
+        "mean_us": 14.714,
+        "min_us": 11.72,
+        "max_us": 18.68,
+        "type": "Transpose",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnAdd_AddAiCore_Add",
+        "count": 145,
+        "total_us": 1035.48,
+        "mean_us": 7.141,
+        "min_us": 2.88,
+        "max_us": 14.8,
+        "type": "Add",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnLayerNormWithImplMode_LayerNormV3WithImplMode_LayerNormV3",
+        "count": 62,
+        "total_us": 975.12,
+        "mean_us": 15.728,
+        "min_us": 5.96,
+        "max_us": 26.46,
+        "type": "LayerNormV3",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnNeg_TransposeAiCore_Transpose",
+        "count": 56,
+        "total_us": 936.64,
+        "mean_us": 16.726,
+        "min_us": 13.26,
+        "max_us": 21.38,
+        "type": "Transpose",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnMul_MulAiCore_Mul",
+        "count": 141,
+        "total_us": 877.56,
+        "mean_us": 6.224,
+        "min_us": 1.3,
+        "max_us": 11.76,
+        "type": "Mul",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+        "count": 30,
+        "total_us": 712.06,
+        "mean_us": 23.735,
+        "min_us": 2.78,
+        "max_us": 27.28,
+        "type": "SoftmaxV2",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnSWhere_SelectV2AiCore_SelectV2",
+        "count": 28,
+        "total_us": 615.96,
+        "mean_us": 21.999,
+        "min_us": 20.06,
+        "max_us": 28.28,
+        "type": "SelectV2",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+        "count": 30,
+        "total_us": 535.46,
+        "mean_us": 17.849,
+        "min_us": 14.78,
+        "max_us": 25.02,
+        "type": "Transpose",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnMuls_MulAiCore_Mul",
+        "count": 112,
+        "total_us": 490.5,
+        "mean_us": 4.379,
+        "min_us": 1.78,
+        "max_us": 7.16,
+        "type": "Mul",
+        "accelerator_core": "AI_VECTOR_CORE"
+      }
+    ],
+    "task_type_summary": [
+      {
+        "kernel_type": "AI_VECTOR_CORE",
+        "count": 1449,
+        "total_us": 11636.72,
+        "mean_us": 8.031
+      },
+      {
+        "kernel_type": "AI_CORE",
+        "count": 184,
+        "total_us": 3249.62,
+        "mean_us": 17.661
+      },
+      {
+        "kernel_type": "MIX_AIV",
+        "count": 32,
+        "total_us": 417.76,
+        "mean_us": 13.055
+      },
+      {
+        "kernel_type": "EVENT_WAIT",
+        "count": 2,
+        "total_us": 94.76,
+        "mean_us": 47.38
+      },
+      {
+        "kernel_type": "MIX_AIC",
+        "count": 2,
+        "total_us": 62.86,
+        "mean_us": 31.43
+      },
+      {
+        "kernel_type": "MEMCPY_ASYNC",
+        "count": 4,
+        "total_us": 4.72,
+        "mean_us": 1.18
+      },
+      {
+        "kernel_type": "EVENT_RECORD",
+        "count": 3,
+        "total_us": 0.02,
+        "mean_us": 0.007
+      },
+      {
+        "kernel_type": "PROFILING_DISABLE",
+        "count": 1,
+        "total_us": 0.02,
+        "mean_us": 0.02
+      },
+      {
+        "kernel_type": "PROFILING_ENABLE",
+        "count": 1,
+        "total_us": 0.0,
+        "mean_us": 0.0
+      }
+    ],
+    "trace_category_summary": [
+      {
+        "category": "cpu_op",
+        "count": 6551,
+        "total_us": 105118.71,
+        "mean_us": 16.046
+      },
+      {
+        "category": "<none>",
+        "count": 10755,
+        "total_us": 87514.9,
+        "mean_us": 8.137
+      },
+      {
+        "category": "dequeue",
+        "count": 1150,
+        "total_us": 15174.19,
+        "mean_us": 13.195
+      },
+      {
+        "category": "enqueue",
+        "count": 1150,
+        "total_us": 2604.52,
+        "mean_us": 2.265
+      },
+      {
+        "category": "async_task_queue",
+        "count": 2300,
+        "total_us": 0.0,
+        "mean_us": 0.0
+      },
+      {
+        "category": "HostToDevice",
+        "count": 3352,
+        "total_us": 0.0,
+        "mean_us": 0.0
+      },
+      {
+        "category": "async_npu",
+        "count": 3352,
+        "total_us": 0.0,
+        "mean_us": 0.0
+      }
+    ]
+  },
+  "comparison_native": {
+    "SHARP-421M": {
+      "cpu_slow_mean_ms": 9370.36,
+      "cpu_fast_mean_ms": 9417.44,
+      "npu_mean_ms": 29.27,
+      "cpu_slow_npu_speedup": 320.17,
+      "protocol": "10 warmup + 100 formal; FP32 Eager; single fixed request; MHA Fast Path off for NPU"
+    },
+    "SHARP-322M": {
+      "cpu_slow_mean_ms": 7645.03,
+      "cpu_fast_mean_ms": 7759.84,
+      "npu_mean_ms": 23.19,
+      "cpu_slow_npu_speedup": 329.62,
+      "protocol": "10 warmup + 100 formal; FP32 Eager; single fixed request; MHA Fast Path off for NPU"
+    },
+    "same_protocol_cross_model_comparison": true
+  }
+}

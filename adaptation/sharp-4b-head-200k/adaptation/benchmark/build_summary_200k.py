@@ -1,0 +1,10 @@
+import json, math
+from pathlib import Path
+root=Path(__file__).resolve().parent
+cpu=json.loads((root/'cpu.json').read_text()); npu=json.loads((root/'npu.json').read_text())
+def finite_formal(x):
+ return all(r.get('finite') and all(math.isfinite(float(v)) for v in r['output']['logits']+r['output']['probabilities']) for r in x['raw_records'])
+def choices(x): return sorted(set(r['output']['prediction'] for r in x['raw_records']))
+def speed(k): return cpu['stage_stats'][k]['mean_ms']/npu['stage_stats'][k]['mean_ms']
+summary={'model':'ya9919/sharp-4b-head-200k','revision':'6cca82b31597b0cc56a1c4e0595d39794781ae95','protocol':{'warmup':10,'formal':100,'input':str(Path('../example_request.json')),'candidate_count':2,'mode':'Eager','compile':False,'mha_fastpath':False,'cpu_threads':4,'npu_devices':'ASCEND_RT_VISIBLE_DEVICES=0,1; logical npu:0,npu:1; explicit sync on both'},'cpu':{'loading_ms':cpu['model_loading_ms'],'stage_stats':cpu['stage_stats'],'formal_completed':cpu['formal_completed'],'warmup_completed':cpu['warmup_completed'],'errors':cpu['errors'],'all_finite':finite_formal(cpu),'choices':choices(cpu),'parameter_devices':cpu['parameter_devices']},'npu':{'loading_ms':npu['model_loading_ms'],'stage_stats':npu['stage_stats'],'formal_completed':npu['formal_completed'],'warmup_completed':npu['warmup_completed'],'errors':npu['errors'],'all_finite':finite_formal(npu),'choices':choices(npu),'parameter_devices':npu['parameter_devices'],'head_device':npu['head_device']},'speedup_cpu_mean_over_npu_mean':{k:speed(k) for k in ['preprocess_ms','forward_ms','postprocess_ms','e2e_ms']},'stability':{'cpu_formal_choice_set':choices(cpu),'npu_formal_choice_set':choices(npu),'cpu_all_finite':finite_formal(cpu),'npu_all_finite':finite_formal(npu),'cpu_npu_formal_choice_match':all(a['output']['prediction']==b['output']['prediction'] for a,b in zip(cpu['raw_records'],npu['raw_records']))}}
+(root/'summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n'); print(json.dumps(summary,ensure_ascii=False,indent=2))

@@ -1,0 +1,139 @@
+{
+  "device": "npu:0,npu:1",
+  "visible_devices": "0,1",
+  "load_ms": 6900.159799959511,
+  "samples": [
+    {
+      "sample_id": "constructed-01",
+      "source_example_id": "example-01",
+      "qid": "constructed_01",
+      "token_lengths": null,
+      "candidate_count": 2,
+      "output": {
+        "qid": "constructed_01",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          -0.2494698464870453,
+          -0.17061030864715576
+        ],
+        "probabilities": [
+          0.4802953004837036,
+          0.5197046399116516
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "finite": true,
+      "probability_sum": 0.9999999403953552,
+      "elapsed_ms": 8723.487520124763,
+      "reference_choice": null,
+      "max_token_length": 165
+    },
+    {
+      "sample_id": "constructed-02",
+      "source_example_id": "example-02",
+      "qid": "constructed_02",
+      "token_lengths": null,
+      "candidate_count": 2,
+      "output": {
+        "qid": "constructed_02",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          -0.3077145218849182,
+          -0.22897417843341827
+        ],
+        "probabilities": [
+          0.4803250730037689,
+          0.5196748971939087
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "finite": true,
+      "probability_sum": 0.9999999701976776,
+      "elapsed_ms": 1017.8452502004802,
+      "reference_choice": null,
+      "max_token_length": 164
+    },
+    {
+      "sample_id": "constructed-03",
+      "source_example_id": "example-03",
+      "qid": "constructed_03",
+      "token_lengths": null,
+      "candidate_count": 2,
+      "output": {
+        "qid": "constructed_03",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          -0.32681575417518616,
+          -0.20672699809074402
+        ],
+        "probabilities": [
+          0.470013827085495,
+          0.5299861431121826
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "finite": true,
+      "probability_sum": 0.9999999701976776,
+      "elapsed_ms": 1012.6268099993467,
+      "reference_choice": null,
+      "max_token_length": 158
+    },
+    {
+      "sample_id": "constructed-04",
+      "source_example_id": "example-04",
+      "qid": "constructed_04",
+      "token_lengths": null,
+      "candidate_count": 2,
+      "output": {
+        "qid": "constructed_04",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          -0.2587868273258209,
+          -0.22626835107803345
+        ],
+        "probabilities": [
+          0.49187108874320984,
+          0.5081288814544678
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "finite": true,
+      "probability_sum": 0.9999999701976776,
+      "elapsed_ms": 1016.3306300528347,
+      "reference_choice": null,
+      "max_token_length": 169
+    }
+  ],
+  "all_finite": true,
+  "all_probability_sums_close": true,
+  "fast_path": false,
+  "compile": false,
+  "mode": "Eager",
+  "precision": {
+    "backbone": "torch.bfloat16",
+    "head": "torch.float32"
+  },
+  "parameter_devices": [
+    "meta",
+    "npu:0",
+    "npu:1"
+  ],
+  "head_device": "npu:1",
+  "input": "models/sharp-4b-head-200k/adaptation/functional_requests.json"
+}

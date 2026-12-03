@@ -1,0 +1,94 @@
+{
+  "checkpoint": "rlcd-2",
+  "batch_size": 16,
+  "replicas": [
+    {
+      "gpu": 0,
+      "pid": 39217,
+      "port": 19331,
+      "url": "http://127.0.0.1:19331",
+      "adapter": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/ops/npu_predict_http.py",
+      "model_dir": "/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/converted_checkpoint",
+      "log": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/logs/model-gpu0.log",
+      "backend": "npu",
+      "device": "npu:0"
+    },
+    {
+      "gpu": 1,
+      "pid": 39218,
+      "port": 19332,
+      "url": "http://127.0.0.1:19332",
+      "adapter": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/ops/npu_predict_http.py",
+      "model_dir": "/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/converted_checkpoint",
+      "log": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/logs/model-gpu1.log",
+      "backend": "npu",
+      "device": "npu:0"
+    },
+    {
+      "gpu": 2,
+      "pid": 39219,
+      "port": 19333,
+      "url": "http://127.0.0.1:19333",
+      "adapter": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/ops/npu_predict_http.py",
+      "model_dir": "/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/converted_checkpoint",
+      "log": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/logs/model-gpu2.log",
+      "backend": "npu",
+      "device": "npu:0"
+    },
+    {
+      "gpu": 3,
+      "pid": 39220,
+      "port": 19334,
+      "url": "http://127.0.0.1:19334",
+      "adapter": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/ops/npu_predict_http.py",
+      "model_dir": "/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/converted_checkpoint",
+      "log": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/logs/model-gpu3.log",
+      "backend": "npu",
+      "device": "npu:0"
+    },
+    {
+      "gpu": 4,
+      "pid": 39221,
+      "port": 19335,
+      "url": "http://127.0.0.1:19335",
+      "adapter": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/ops/npu_predict_http.py",
+      "model_dir": "/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/converted_checkpoint",
+      "log": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/logs/model-gpu4.log",
+      "backend": "npu",
+      "device": "npu:0"
+    },
+    {
+      "gpu": 5,
+      "pid": 39222,
+      "port": 19336,
+      "url": "http://127.0.0.1:19336",
+      "adapter": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/ops/npu_predict_http.py",
+      "model_dir": "/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/converted_checkpoint",
+      "log": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/logs/model-gpu5.log",
+      "backend": "npu",
+      "device": "npu:0"
+    },
+    {
+      "gpu": 6,
+      "pid": 39223,
+      "port": 19337,
+      "url": "http://127.0.0.1:19337",
+      "adapter": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/ops/npu_predict_http.py",
+      "model_dir": "/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/converted_checkpoint",
+      "log": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/logs/model-gpu6.log",
+      "backend": "npu",
+      "device": "npu:0"
+    },
+    {
+      "gpu": 7,
+      "pid": 39224,
+      "port": 19338,
+      "url": "http://127.0.0.1:19338",
+      "adapter": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/ops/npu_predict_http.py",
+      "model_dir": "/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/converted_checkpoint",
+      "log": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/logs/model-gpu7.log",
+      "backend": "npu",
+      "device": "npu:0"
+    }
+  ]
+}

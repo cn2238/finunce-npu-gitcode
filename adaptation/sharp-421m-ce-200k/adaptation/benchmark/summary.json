@@ -1,0 +1,712 @@
+{
+  "model": "ya9919/sharp-421m-ce-200k",
+  "revision": "cac34f4da673f83ffd146ff30df605b27637a6f4",
+  "weights": {
+    "sha256": "60ab8aaa16653e9f2e1c99edf7dfe22aaed0afebdde5f5e7ef2512925d7f48aa",
+    "bytes": 842609220,
+    "tensor_count": 206,
+    "parameter_elements": 421293830,
+    "storage_dtypes": [
+      "torch.float16"
+    ]
+  },
+  "protocol": {
+    "precision": "BF16 autocast",
+    "mode": "Eager",
+    "compile": false,
+    "fast": false,
+    "mha_fastpath": false,
+    "cpu_threads": 4,
+    "warmup": 10,
+    "formal": 100,
+    "device": "CPU vs npu:0",
+    "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f"
+  },
+  "cpu": {
+    "model_loading_time_ms": 5820.157479960471,
+    "e2e_ms_stats": {
+      "mean": 9695.057332995348,
+      "std": 127.83750231580021,
+      "p50": 9691.29155529663,
+      "p95": 9872.651993506588,
+      "min": 9368.645860347897,
+      "max": 10044.05049001798
+    },
+    "forward_ms_stats": {
+      "mean": 9678.092664703727,
+      "std": 128.00596831812922,
+      "p50": 9674.810694996268,
+      "p95": 9860.007902910002,
+      "min": 9352.777199819684,
+      "max": 10019.572319928557
+    },
+    "preprocess_ms_stats": {
+      "mean": 2.89102072827518,
+      "std": 1.3092754229481094,
+      "p50": 2.3869802244007587,
+      "p95": 6.338683678768575,
+      "min": 1.7723101191222668,
+      "max": 7.239670027047396
+    },
+    "postprocess_ms_stats": {
+      "mean": 0.7668486144393682,
+      "std": 0.6215928177845871,
+      "p50": 0.48602023161947727,
+      "p95": 2.1973181981593366,
+      "min": 0.39213988929986954,
+      "max": 2.986340317875147
+    },
+    "unattributed_ms_stats": {
+      "mean": 13.306798948906362,
+      "std": 4.516087792837998,
+      "p50": 11.672825552523136,
+      "p95": 21.817642636597157,
+      "min": 7.338379975408316,
+      "max": 32.99775067716837
+    },
+    "throughput_requests_per_s": 0.10314534155426638,
+    "formal_completed": 100,
+    "outputs_finite": true,
+    "outputs_identical": true
+  },
+  "npu": {
+    "model_loading_time_ms": 6870.7559001632035,
+    "e2e_ms_stats": {
+      "mean": 37.53855200484395,
+      "std": 4.829265064810758,
+      "p50": 35.84471996873617,
+      "p95": 47.87322848569602,
+      "min": 32.623609993606806,
+      "max": 55.1315201446414
+    },
+    "forward_ms_stats": {
+      "mean": 35.98760241176933,
+      "std": 4.478329533092768,
+      "p50": 34.44381500594318,
+      "p95": 44.61739701218903,
+      "min": 31.320909969508648,
+      "max": 52.40826029330492
+    },
+    "preprocess_ms_stats": {
+      "mean": 0.9529693005606532,
+      "std": 0.3551065580111943,
+      "p50": 0.866664806380868,
+      "p95": 1.3851264026015992,
+      "min": 0.809759832918644,
+      "max": 3.0836202204227448
+    },
+    "postprocess_ms_stats": {
+      "mean": 0.1335296779870987,
+      "std": 0.11442747591843574,
+      "p50": 0.10507483966648579,
+      "p95": 0.18142627086490387,
+      "min": 0.0962098129093647,
+      "max": 1.0841600596904755
+    },
+    "unattributed_ms_stats": {
+      "mean": 0.46445061452686787,
+      "std": 0.18793285857498784,
+      "p50": 0.42349519208073616,
+      "p95": 0.5592601140961048,
+      "min": 0.3877501003444195,
+      "max": 1.658259890973568
+    },
+    "throughput_requests_per_s": 26.639280062559703,
+    "formal_completed": 100,
+    "outputs_finite": true,
+    "outputs_identical": true
+  },
+  "speedup": {
+    "e2e_mean": 258.2693475162362,
+    "forward_mean": 268.9285202711537
+  },
+  "correctness": {
+    "model": "ya9919/sharp-421m-ce-200k",
+    "revision": "cac34f4da673f83ffd146ff30df605b27637a6f4",
+    "requests": [
+      {
+        "index": 0,
+        "cpu_choice": "1",
+        "npu_choice": "1",
+        "choice_match": true,
+        "max_probability_abs_diff": 0.0018999999999999573,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "input_tokens_cpu": 81,
+        "input_tokens_npu": 81
+      },
+      {
+        "index": 1,
+        "cpu_choice": "C",
+        "npu_choice": "C",
+        "choice_match": true,
+        "max_probability_abs_diff": 0.0040000000000000036,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "input_tokens_cpu": 91,
+        "input_tokens_npu": 91
+      },
+      {
+        "index": 2,
+        "cpu_choice": "1",
+        "npu_choice": "1",
+        "choice_match": true,
+        "max_probability_abs_diff": 0.002700000000000008,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "input_tokens_cpu": 70,
+        "input_tokens_npu": 70
+      },
+      {
+        "index": 3,
+        "cpu_choice": "1",
+        "npu_choice": "1",
+        "choice_match": true,
+        "max_probability_abs_diff": 0.0025000000000000022,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "input_tokens_cpu": 66,
+        "input_tokens_npu": 66
+      },
+      {
+        "index": 4,
+        "cpu_choice": "1",
+        "npu_choice": "1",
+        "choice_match": true,
+        "max_probability_abs_diff": 0.007700000000000012,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "input_tokens_cpu": 152,
+        "input_tokens_npu": 152
+      }
+    ],
+    "choice_match_count": 5,
+    "request_count": 5,
+    "finite_cpu": true,
+    "finite_npu": true,
+    "max_probability_abs_diff": 0.007700000000000012,
+    "numerical_acceptance": "误差已测量，数值验收尚未判定（无模型级阈值）"
+  },
+  "temperature": {
+    "raw_temperature": [
+      1.6369030475616455,
+      1.2514300346374512,
+      1.983399510383606
+    ],
+    "raw_temperature_by_options": {
+      "choice:3-5": 1.7601518630981445,
+      "choice:6-10": 1.0000158548355103,
+      "score:3-5": 1.2514300346374512,
+      "noul:2": 1.983399510383606,
+      "choice:11+": 0.10058280825614929,
+      "choice:2": 1.9063563346862793
+    },
+    "effective_temperature": [
+      1.6369030475616455,
+      1.2514300346374512,
+      1.983399510383606
+    ],
+    "effective_temperature_by_options": {
+      "choice:3-5": 1.7601518630981445,
+      "choice:6-10": 1.0000158548355103,
+      "score:3-5": 1.2514300346374512,
+      "noul:2": 1.983399510383606,
+      "choice:11+": 0.5,
+      "choice:2": 1.9063563346862793
+    },
+    "clamp_range": [
+      0.5,
+      5.0
+    ],
+    "warnings": [
+      "laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated."
+    ],
+    "runtime": "laya.agent.Agent",
+    "checkpoint": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-ce-200k/rl_agent_config.json"
+  },
+  "profiling": {
+    "metadata": {
+      "model": "ya9919/sharp-421m-ce-200k",
+      "revision": "cac34f4da673f83ffd146ff30df605b27637a6f4",
+      "device": "npu:0",
+      "precision": "BF16 autocast",
+      "mode": "Eager",
+      "compile": false,
+      "fast": false,
+      "mha_fastpath": false,
+      "warmup": 3,
+      "active_steps": 1,
+      "activities": [
+        "CPU",
+        "NPU"
+      ],
+      "profiler_level": "L1",
+      "record_shapes": true,
+      "profile_memory": false,
+      "model_loading_time_ms": 6759.060580283403,
+      "warmup_total_ms": 577.4217396974564,
+      "profiler_init_ms": 1.6425000503659248,
+      "profiler_start_ms": 120.09572982788086,
+      "active_request_wall_ms": 54.59868023172021,
+      "profiler_step_ms": 5798.941389657557,
+      "profiler_stop_export_ms": 0.11711986735463142,
+      "profiling_session_wall_ms": 5975.403499789536,
+      "timing_note": "active_request_wall_ms is synchronized request interval; profiling_session_wall_ms includes profiler init/start/step/stop/export and must not be used as benchmark latency",
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3512,
+              "2": 0.3345,
+              "3": 0.3143
+            },
+            "confidence": 0.0009,
+            "answer_confidence": 0.3512,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "parameter_devices": [
+        "npu:0"
+      ],
+      "parameter_dtype": "torch.float32"
+    },
+    "analysis": {
+      "profile_root": "models/sharp-421m-ce-200k/adaptation/benchmark/profiling",
+      "files": [
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/ASCEND_PROFILER_OUTPUT/analyse.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/ASCEND_PROFILER_OUTPUT/api_statistic.csv",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_0.db",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/ASCEND_PROFILER_OUTPUT/op_statistic.csv",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/ASCEND_PROFILER_OUTPUT/operator_details.csv",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/ASCEND_PROFILER_OUTPUT/step_trace_time.csv",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/ASCEND_PROFILER_OUTPUT/task_time.csv",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/ASCEND_PROFILER_OUTPUT/trace_view.json",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/FRAMEWORK/torch.op_mark",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/FRAMEWORK/torch.op_range",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/data/all_file.complete",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/data/ffts_profile.data.0.slice_0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/data/ffts_profile.data.0.slice_0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/data/lpmInfoConv.data.0.slice_0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/data/lpmInfoConv.data.0.slice_0.complete",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/data/lpmInfoConv.data.0.slice_0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/data/stars_soc.data.0.slice_0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/data/stars_soc.data.0.slice_0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/dev_start.log.0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/dev_start.log.0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/end_info.0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/end_info.0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/host_start.log.0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/host_start.log.0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/info.json.0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/info.json.0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/sample.json",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/sample.json.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/start_info.0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/device_0/start_info.0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.additional.context_id_info.slice_0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.additional.context_id_info.slice_0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.additional.context_id_info.slice_1",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.additional.context_id_info.slice_1.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.additional.tensor_info.slice_0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.additional.tensor_info.slice_0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.additional.tensor_info.slice_1",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.additional.tensor_info.slice_1.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.api_event.data.slice_0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.api_event.data.slice_0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.api_event.data.slice_1",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.api_event.data.slice_1.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.compact.node_basic_info.slice_0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.compact.node_basic_info.slice_0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.compact.node_basic_info.slice_1",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.compact.node_basic_info.slice_1.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.compact.task_track.slice_0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.compact.task_track.slice_0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.compact.task_track.slice_1",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/aging.compact.task_track.slice_1.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/all_file.complete",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.hash_dic.slice_0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.hash_dic.slice_0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.hash_dic.slice_1",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.hash_dic.slice_1.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.type_info_dic.slice_0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.type_info_dic.slice_0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.type_info_dic.slice_1",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.type_info_dic.slice_1.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.type_info_dic.slice_2",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.type_info_dic.slice_2.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.type_info_dic.slice_3",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.type_info_dic.slice_3.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.type_info_dic.slice_4",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.type_info_dic.slice_4.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.type_info_dic.slice_5",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.additional.type_info_dic.slice_5.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.compact.expand_stream_spec.slice_0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.compact.expand_stream_spec.slice_0.complete",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.compact.expand_stream_spec.slice_0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.compact.stream_sq_info.slice_0",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/data/unaging.compact.stream_sq_info.slice_0.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/end_info",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/end_info.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/host_start.log",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/host_start.log.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/info.json",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/info.json.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/sample.json",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/sample.json.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/start_info",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/PROF_000001_20261030130604425_00419749AFGAKOAC/host/start_info.done",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/logs/profiler_20261030130605_420072_ProfilingParser.log",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/logs/profiler_20261030130605_420091_CANNExportParser.log",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/logs/profiler_20261030130605_420106_TracePreParser.log",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/logs/profiler_20261030130608_420368_CANNAnalyzeParser.log",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/logs/profiler_20261030130608_420384_TraceViewParser.log",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/logs/profiler_20261030130608_420388_TraceStepTimeParser.log",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/logs/profiler_20261030130608_420390_OperatorViewParser.log",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/logs/profiler_20261030130608_420392_IntegrateParser.log",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/logs/profiler_20261030130608_420394_KernelViewParser.log",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/logs/profiler_20261030130608_420396_MemoryViewParser.log",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/logs/profiler_20261030130609_420407_CommunicationParser.log",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/profiler_info_0.json",
+        "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/profiler_metadata.json"
+      ],
+      "kernel_details": {
+        "rows": 2175,
+        "unique_names": 61,
+        "total_duration_us": 19282.98,
+        "top_by_total": [
+          {
+            "name": "aclnnInplaceCopy_CastAiCore_Cast",
+            "count": 468,
+            "total_us": 3732.1199999999985,
+            "mean_us": 7.974615384615381
+          },
+          {
+            "name": "aclnnCat_TransposeAiCore_Transpose",
+            "count": 112,
+            "total_us": 1590.0800000000004,
+            "mean_us": 14.197142857142861
+          },
+          {
+            "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+            "count": 58,
+            "total_us": 1247.5000000000007,
+            "mean_us": 21.508620689655185
+          },
+          {
+            "name": "aclnnAdd_AddAiCore_Add",
+            "count": 145,
+            "total_us": 1179.3200000000002,
+            "mean_us": 8.133241379310347
+          },
+          {
+            "name": "aclnnLayerNormWithImplMode_LayerNormV3WithImplMode_LayerNormV3",
+            "count": 62,
+            "total_us": 1109.78,
+            "mean_us": 17.899677419354838
+          },
+          {
+            "name": "aclnnMul_MulAiCore_Mul",
+            "count": 141,
+            "total_us": 1089.7000000000003,
+            "mean_us": 7.728368794326243
+          },
+          {
+            "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+            "count": 112,
+            "total_us": 1050.7999999999997,
+            "mean_us": 9.382142857142854
+          },
+          {
+            "name": "aclnnNeg_TransposeAiCore_Transpose",
+            "count": 56,
+            "total_us": 932.2999999999998,
+            "mean_us": 16.648214285714282
+          },
+          {
+            "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+            "count": 30,
+            "total_us": 824.0799999999999,
+            "mean_us": 27.46933333333333
+          },
+          {
+            "name": "aclnnSWhere_SelectV2AiCore_SelectV2",
+            "count": 28,
+            "total_us": 674.9799999999999,
+            "mean_us": 24.10642857142857
+          },
+          {
+            "name": "aclnnMatmul_TransposeAiCore_Transpose",
+            "count": 28,
+            "total_us": 631.28,
+            "mean_us": 22.545714285714286
+          },
+          {
+            "name": "aclnnMuls_MulAiCore_Mul",
+            "count": 112,
+            "total_us": 476.2600000000002,
+            "mean_us": 4.25232142857143
+          },
+          {
+            "name": "aclnnNeg_NegAiCore_Neg",
+            "count": 57,
+            "total_us": 467.3999999999999,
+            "mean_us": 8.2
+          },
+          {
+            "name": "aclnnMuls_TransposeAiCore_Transpose",
+            "count": 28,
+            "total_us": 424.8400000000001,
+            "mean_us": 15.172857142857145
+          },
+          {
+            "name": "aclnnAll_ReduceAll_ReduceAll",
+            "count": 28,
+            "total_us": 396.94,
+            "mean_us": 14.176428571428572
+          },
+          {
+            "name": "aclnnMatmul_BatchMatMulNd_BatchMatMulV2",
+            "count": 56,
+            "total_us": 382.8,
+            "mean_us": 6.835714285714286
+          },
+          {
+            "name": "aclnnMul_AsStridedAiCore_AsStrided",
+            "count": 56,
+            "total_us": 343.17999999999995,
+            "mean_us": 6.128214285714285
+          },
+          {
+            "name": "aclnnCat_ConcatD_ConcatD",
+            "count": 85,
+            "total_us": 286.1199999999999,
+            "mean_us": 3.366117647058822
+          },
+          {
+            "name": "aclnnGelu_Gelu_Gelu",
+            "count": 30,
+            "total_us": 264.49999999999994,
+            "mean_us": 8.816666666666665
+          },
+          {
+            "name": "aclnnNeg_SliceAiCore_Slice",
+            "count": 56,
+            "total_us": 263.38,
+            "mean_us": 4.703214285714286
+          }
+        ]
+      },
+      "step_trace": {
+        "rows": 1,
+        "rows_sample": [
+          {
+            "Device_id": "0",
+            "Step": "0",
+            "Computing": "19282.979999999996",
+            "Communication(Not Overlapped)": "0",
+            "Overlapped": "0",
+            "Communication": "0",
+            "Free": "32896.28000000048",
+            "Stage": "52179.25",
+            "Bubble": "0",
+            "Communication(Not Overlapped and Exclude Receive)": "0",
+            "Preparing": "3289.75"
+          }
+        ]
+      },
+      "task_time": {
+        "rows": 2186,
+        "task_type_counts": {
+          "<unknown>": 2186
+        }
+      },
+      "trace": {
+        "events": 38525,
+        "unique_timed_names": 337,
+        "top_names": [
+          [
+            "Computing",
+            2175
+          ],
+          [
+            "Node@launch",
+            2175
+          ],
+          [
+            "AscendCL@aclrtLaunchKernelWithHostArgs",
+            2175
+          ],
+          [
+            "Free",
+            2174
+          ],
+          [
+            "empty_tensor",
+            1655
+          ],
+          [
+            "AscendCL@aclrtGetStreamAttribute",
+            1578
+          ],
+          [
+            "aten::as_strided",
+            716
+          ],
+          [
+            "aten::to",
+            599
+          ],
+          [
+            "aten::copy_",
+            516
+          ],
+          [
+            "aclnnInplaceCopy",
+            501
+          ],
+          [
+            "Dequeue@aclnnInplaceCopy",
+            501
+          ],
+          [
+            "Enqueue@aclnnInplaceCopy",
+            501
+          ],
+          [
+            "AscendCL@aclnnInplaceCopy",
+            501
+          ],
+          [
+            "aten::empty_strided",
+            480
+          ],
+          [
+            "aten::_to_copy",
+            478
+          ],
+          [
+            "aclnnInplaceCopy_CastAiCore_Cast",
+            468
+          ],
+          [
+            "aten::linear",
+            256
+          ],
+          [
+            "aten::mul",
+            253
+          ],
+          [
+            "aten::transpose",
+            248
+          ],
+          [
+            "aclnnMatmul",
+            196
+          ],
+          [
+            "aten::matmul",
+            196
+          ],
+          [
+            "Dequeue@aclnnMatmul",
+            196
+          ],
+          [
+            "Enqueue@aclnnMatmul",
+            196
+          ],
+          [
+            "AscendCL@aclnnMatmul",
+            196
+          ],
+          [
+            "aten::slice",
+            181
+          ],
+          [
+            "aten::unsqueeze",
+            152
+          ],
+          [
+            "aclnnAdd_AddAiCore_Add",
+            145
+          ],
+          [
+            "aclnnMul",
+            141
+          ],
+          [
+            "Dequeue@aclnnMul",
+            141
+          ],
+          [
+            "Enqueue@aclnnMul",
+            141
+          ]
+        ],
+        "fallback_names": [],
+        "h2d_event_count": 3,
+        "d2h_event_count": 3,
+        "fallback_confidence": "none"
+      },
+      "sqlite": [
+        {
+          "path": "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db",
+          "tables": [
+            "StepTraceTime"
+          ]
+        },
+        {
+          "path": "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_419749_20261030130604396_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_0.db",
+          "tables": [
+            "SESSION_TIME_INFO",
+            "NPU_INFO",
+            "TASK",
+            "RANK_DEVICE_MAP",
+            "META_DATA",
+            "CANN_API",
+            "OVERLAP_ANALYSIS",
+            "TASK_PMU_INFO",
+            "COMPUTE_TASK_INFO",
+            "AICORE_FREQ",
+            "ENUM_MSTX_EVENT_TYPE",
+            "HOST_INFO",
+            "ENUM_HCCL_RDMA_TYPE",
+            "ENUM_HCCL_TRANSPORT_TYPE",
+            "ENUM_HCCL_LINK_TYPE",
+            "ENUM_MEMCPY_OPERATION",
+            "ENUM_HCCL_DATA_TYPE",
+            "ENUM_MODULE",
+            "ENUM_OVERLAP_ANALYSIS_TYPE",
+            "ENUM_API_TYPE",
+            "STRING_IDS",
+            "PYTORCH_API",
+            "CONNECTION_IDS",
+            "STEP_TIME"
+          ]
+        }
+      ]
+    }
+  },
+  "resources": {
+    "profile_size_bytes": 16123736,
+    "npu_monitor_samples": 2
+  }
+}

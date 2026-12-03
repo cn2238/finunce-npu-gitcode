@@ -1,0 +1,11 @@
+{
+  "logical_npu_count": 8,
+  "physical_chip_count": 16,
+  "health": "npu-smi snapshots report OK",
+  "background_hbm": "approximately 59850-60130 MiB used per logical NPU out of 65536 MiB during this run",
+  "disk_model_mount": "approximately 581 TiB available",
+  "root_overlay_cleanup": "stale CANN plog files older than one hour truncated after initialization failed with ENOSPC; benchmark/profiling artifacts retained on /model",
+  "other_user_processes_terminated": false,
+  "test_processes_remaining_after_run": false,
+  "snapshots_dir": "../resource_snapshots"
+}

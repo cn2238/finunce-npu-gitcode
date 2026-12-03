@@ -1,0 +1,61 @@
+{
+  "schema_version": "consumer_credit_oneshot_v1",
+  "language": "en",
+  "experiment": {
+    "start_date": "2026-11-01",
+    "income_drop_bps": 2000,
+    "shock_months": 3,
+    "recovery_type": "full",
+    "credit_available": true,
+    "loan_offer": {
+      "limit_cents": 2000000,
+      "annual_rate_bps": 768,
+      "term_months": 12,
+      "first_due_month": 1,
+      "fee_cents": 0,
+      "approved": true
+    },
+    "horizon_months": 16,
+    "default_dpd_days": 90,
+    "materiality_cents": 100,
+    "lgd": 0.6,
+    "payment_priority": "essential_then_debt_then_adjustable"
+  },
+  "option_design": {
+    "menu_mode": "structural_choice_menu",
+    "conserve_shock_adjustable_ratio_bps": 5000,
+    "bridge_shock_adjustable_ratio_bps": 5000,
+    "conserve_cash_floor_ratio_bps": 5000,
+    "smooth_cash_floor_ratio_bps": 0,
+    "loan_preserve_cash_floor_ratio_bps": 10000
+  },
+  "theory_pairs": {
+    "borrowing_cost": {
+      "enabled": false,
+      "baseline_annual_rate_bps": 1800,
+      "intervention_annual_rate_bps": 600
+    },
+    "liquidity": {
+      "enabled": false,
+      "baseline_liquid_share_bps": 2000,
+      "intervention_liquid_share_bps": 8000
+    },
+    "shock_duration": {
+      "enabled": false,
+      "baseline_shock_months": 3,
+      "intervention_shock_months": 6
+    },
+    "shock_persistence": {
+      "enabled": false,
+      "baseline_recovery_type": "full",
+      "intervention_recovery_type": "none"
+    }
+  },
+  "provenance": {
+    "record_type": "scenario_assigned",
+    "contract_kind": "controlled_offer_with_2022_market_rate_reference",
+    "economic_reference_year": 2022,
+    "loan_rate_source": "https://app.www.gov.cn/govdata/gov/202205/07/484673/article.html",
+    "notes": "The main new-consumer-loan rate uses the March 2022 newly-issued other-consumer-loan reference of 7.68%. It is not an individual quote or a 2026 market estimate. Amount limit, 12 installments, shock, option design, LGD and optional theory contrasts are controlled experimental settings, not empirical estimates."
+  }
+}

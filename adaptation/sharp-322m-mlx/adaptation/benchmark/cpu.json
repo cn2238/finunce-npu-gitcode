@@ -1,0 +1,4507 @@
+{
+  "model": "SHARP-322M-MLX",
+  "source_model_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-322m-mlx",
+  "checkpoint_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-322m-mlx/adaptation/converted_checkpoint",
+  "request_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-322m-mlx/example_request.json",
+  "device_requested": "cpu",
+  "device_resolved": "cpu",
+  "precision": "FP32 runtime compute from FP16 MLX source",
+  "mode": "Eager",
+  "fast": false,
+  "compile": false,
+  "mha_fastpath_enabled": false,
+  "cpu_threads": 4,
+  "warmup_count": 10,
+  "formal_repeats": 100,
+  "model_loading_time_ms": 3917.142830323428,
+  "warmup_phase_samples": [
+    {
+      "phases": {
+        "preprocess_ms": 1.5910901129245758,
+        "forward_ms": 7595.9498402662575,
+        "postprocess_ms": 2.301229629665613,
+        "e2e_ms": 7599.852400366217
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 4.5449999161064625,
+        "forward_ms": 7603.005219716579,
+        "postprocess_ms": 0.7033497095108032,
+        "e2e_ms": 7608.264239970595
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.1535297855734825,
+        "forward_ms": 7777.901700232178,
+        "postprocess_ms": 0.8391300216317177,
+        "e2e_ms": 7780.911149922758
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.9506697319447994,
+        "forward_ms": 7753.653989639133,
+        "postprocess_ms": 2.6505403220653534,
+        "e2e_ms": 7759.275659918785
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 9.088170249015093,
+        "forward_ms": 7560.447869822383,
+        "postprocess_ms": 0.9282100945711136,
+        "e2e_ms": 7570.477250032127
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.9785498045384884,
+        "forward_ms": 7680.895269848406,
+        "postprocess_ms": 0.5301199853420258,
+        "e2e_ms": 7684.411349706352
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.1418402902781963,
+        "forward_ms": 7458.862280007452,
+        "postprocess_ms": 0.5335398018360138,
+        "e2e_ms": 7461.546509992331
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.385919913649559,
+        "forward_ms": 7622.353249695152,
+        "postprocess_ms": 0.5146102048456669,
+        "e2e_ms": 7625.262840185314
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.0432397723197937,
+        "forward_ms": 8068.45619995147,
+        "postprocess_ms": 0.5583497695624828,
+        "e2e_ms": 8071.0647399537265
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.075640019029379,
+        "forward_ms": 7628.208209760487,
+        "postprocess_ms": 0.6304401904344559,
+        "e2e_ms": 7630.924489814788
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    }
+  ],
+  "phase_metrics": {
+    "preprocess_ms": {
+      "mean_ms": 2.508554710075259,
+      "std_ms": 0.9873023136866884,
+      "p50_ms": 2.1875998936593533,
+      "p95_ms": 4.553789156489073,
+      "min_ms": 1.7638304270803928,
+      "max_ms": 7.296219933778048
+    },
+    "forward_ms": {
+      "mean_ms": 7989.961477336474,
+      "std_ms": 416.1607011447189,
+      "p50_ms": 7896.346599794924,
+      "p95_ms": 8799.682293483056,
+      "min_ms": 7414.8954302072525,
+      "max_ms": 9840.833080001175
+    },
+    "postprocess_ms": {
+      "mean_ms": 0.7169795176014304,
+      "std_ms": 0.37299537973195285,
+      "p50_ms": 0.5841199308633804,
+      "p95_ms": 1.6499796416610473,
+      "min_ms": 0.47986023128032684,
+      "max_ms": 2.3838896304368973
+    },
+    "e2e_ms": {
+      "mean_ms": 7993.195947417989,
+      "std_ms": 416.1828454270646,
+      "p50_ms": 7901.924295118079,
+      "p95_ms": 8802.768277563155,
+      "min_ms": 7417.652070056647,
+      "max_ms": 9844.221760053188
+    }
+  },
+  "formal_phase_samples": [
+    {
+      "phases": {
+        "preprocess_ms": 2.124140039086342,
+        "forward_ms": 7764.902770053595,
+        "postprocess_ms": 0.6135404109954834,
+        "e2e_ms": 7767.648249864578
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.1185996010899544,
+        "forward_ms": 7863.523880019784,
+        "postprocess_ms": 0.5245101638138294,
+        "e2e_ms": 7866.17470998317
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.931159757077694,
+        "forward_ms": 7746.240959968418,
+        "postprocess_ms": 0.541280023753643,
+        "e2e_ms": 7748.719369992614
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.8877200782299042,
+        "forward_ms": 7690.225629601628,
+        "postprocess_ms": 0.5399598740041256,
+        "e2e_ms": 7692.660380154848
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.3208600468933582,
+        "forward_ms": 7678.418769966811,
+        "postprocess_ms": 0.49845967441797256,
+        "e2e_ms": 7681.244609877467
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.8864101730287075,
+        "forward_ms": 7570.296459831297,
+        "postprocess_ms": 0.5706199444830418,
+        "e2e_ms": 7572.760180104524
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.953470055013895,
+        "forward_ms": 7928.558479994535,
+        "postprocess_ms": 1.0452601127326488,
+        "e2e_ms": 7931.564280297607
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.2106003016233444,
+        "forward_ms": 8265.663220081478,
+        "postprocess_ms": 0.6082300096750259,
+        "e2e_ms": 8268.49044021219
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.9167298451066017,
+        "forward_ms": 7838.4427898563445,
+        "postprocess_ms": 2.1493397653102875,
+        "e2e_ms": 7842.525100335479
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 6.926550064235926,
+        "forward_ms": 8594.339079689234,
+        "postprocess_ms": 0.49299001693725586,
+        "e2e_ms": 8601.766009815037
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.9155601039528847,
+        "forward_ms": 8609.400709625334,
+        "postprocess_ms": 0.47986023128032684,
+        "e2e_ms": 8611.802520230412
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.942100003361702,
+        "forward_ms": 8845.908409915864,
+        "postprocess_ms": 0.5498100072145462,
+        "e2e_ms": 8848.40737003833
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.2165700793266296,
+        "forward_ms": 7721.02175001055,
+        "postprocess_ms": 0.7005501538515091,
+        "e2e_ms": 7723.946949932724
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.26616021245718,
+        "forward_ms": 7741.979079786688,
+        "postprocess_ms": 2.3838896304368973,
+        "e2e_ms": 7746.642230078578
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 6.621720269322395,
+        "forward_ms": 7774.696580134332,
+        "postprocess_ms": 0.5844696424901485,
+        "e2e_ms": 7781.916189938784
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.9954899325966835,
+        "forward_ms": 8258.34390008822,
+        "postprocess_ms": 0.5644597113132477,
+        "e2e_ms": 8260.911549907178
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.645180094987154,
+        "forward_ms": 7875.467860139906,
+        "postprocess_ms": 0.576389953494072,
+        "e2e_ms": 7878.695860039443
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.1510603837668896,
+        "forward_ms": 7414.8954302072525,
+        "postprocess_ms": 0.5968501791357994,
+        "e2e_ms": 7417.652070056647
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.9894298166036606,
+        "forward_ms": 8087.7666301094,
+        "postprocess_ms": 0.8111698552966118,
+        "e2e_ms": 8090.574559755623
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.60611018165946,
+        "forward_ms": 7544.447290245444,
+        "postprocess_ms": 0.5374201573431492,
+        "e2e_ms": 7547.597140073776
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.9752602092921734,
+        "forward_ms": 8513.877229765058,
+        "postprocess_ms": 0.5574198439717293,
+        "e2e_ms": 8516.416280064732
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.8781395629048347,
+        "forward_ms": 7696.688789874315,
+        "postprocess_ms": 0.5702297203242779,
+        "e2e_ms": 7699.1433296352625
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.228190191090107,
+        "forward_ms": 9021.974649745971,
+        "postprocess_ms": 0.48733968287706375,
+        "e2e_ms": 9024.69679992646
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.024959772825241,
+        "forward_ms": 8112.0293801650405,
+        "postprocess_ms": 0.5341600626707077,
+        "e2e_ms": 8114.59558038041
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.9254800863564014,
+        "forward_ms": 8491.478849668056,
+        "postprocess_ms": 0.523109920322895,
+        "e2e_ms": 8493.934019934386
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.9610598683357239,
+        "forward_ms": 7801.98305984959,
+        "postprocess_ms": 0.6255698390305042,
+        "e2e_ms": 7804.581000003964
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.2430401295423508,
+        "forward_ms": 7677.974829915911,
+        "postprocess_ms": 0.828850083053112,
+        "e2e_ms": 7681.054989807308
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 3.9018201641738415,
+        "forward_ms": 7682.701719924808,
+        "postprocess_ms": 0.5490700714290142,
+        "e2e_ms": 7687.162430025637
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.223359886556864,
+        "forward_ms": 7984.5284800976515,
+        "postprocess_ms": 0.6268899887800217,
+        "e2e_ms": 7987.387530039996
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 3.1102797947824,
+        "forward_ms": 8793.101039715111,
+        "postprocess_ms": 0.6278096698224545,
+        "e2e_ms": 8796.84633994475
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 3.0149598605930805,
+        "forward_ms": 8242.580969817936,
+        "postprocess_ms": 0.6070099771022797,
+        "e2e_ms": 8246.21149012819
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.124010119587183,
+        "forward_ms": 8391.335089690983,
+        "postprocess_ms": 0.7240599952638149,
+        "e2e_ms": 8394.196019973606
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.2289399057626724,
+        "forward_ms": 7676.419209688902,
+        "postprocess_ms": 0.5837702192366123,
+        "e2e_ms": 7679.238149896264
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.274820115417242,
+        "forward_ms": 8096.881409641355,
+        "postprocess_ms": 0.5861199460923672,
+        "e2e_ms": 8099.749669898301
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.117240335792303,
+        "forward_ms": 8516.161770094186,
+        "postprocess_ms": 0.626580324023962,
+        "e2e_ms": 8518.913330044597
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.2028000093996525,
+        "forward_ms": 8029.1337398812175,
+        "postprocess_ms": 0.800709705799818,
+        "e2e_ms": 8032.1457902900875
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 3.0045099556446075,
+        "forward_ms": 7858.467219863087,
+        "postprocess_ms": 0.5800602957606316,
+        "e2e_ms": 7862.061440013349
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.8782601691782475,
+        "forward_ms": 7686.946949921548,
+        "postprocess_ms": 0.5344697274267673,
+        "e2e_ms": 7689.366850070655
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.007999923080206,
+        "forward_ms": 7713.218670338392,
+        "postprocess_ms": 0.6545600481331348,
+        "e2e_ms": 7715.887400321662
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.1011298522353172,
+        "forward_ms": 7721.652059815824,
+        "postprocess_ms": 0.596990343183279,
+        "e2e_ms": 7724.359160289168
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.1001198329031467,
+        "forward_ms": 7898.96524976939,
+        "postprocess_ms": 0.5782400257885456,
+        "e2e_ms": 7901.6495402902365
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.1431902423501015,
+        "forward_ms": 7461.381269618869,
+        "postprocess_ms": 0.5682799965143204,
+        "e2e_ms": 7464.102230034769
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.177129965275526,
+        "forward_ms": 7477.487169671804,
+        "postprocess_ms": 0.4851999692618847,
+        "e2e_ms": 7480.156099889427
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.7638304270803928,
+        "forward_ms": 7986.114709638059,
+        "postprocess_ms": 0.5108299665153027,
+        "e2e_ms": 7988.396499771625
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.843750011175871,
+        "forward_ms": 7903.104810044169,
+        "postprocess_ms": 0.5100402049720287,
+        "e2e_ms": 7905.464939773083
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 3.1795999966561794,
+        "forward_ms": 8423.447960056365,
+        "postprocess_ms": 0.5639800801873207,
+        "e2e_ms": 8427.203089930117
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.434649970382452,
+        "forward_ms": 7941.997440066189,
+        "postprocess_ms": 1.6332101076841354,
+        "e2e_ms": 7946.079589892179
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 4.545200150460005,
+        "forward_ms": 7951.139620039612,
+        "postprocess_ms": 0.5250000394880772,
+        "e2e_ms": 7956.220829859376
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.105609979480505,
+        "forward_ms": 7962.67021028325,
+        "postprocess_ms": 0.7392200641334057,
+        "e2e_ms": 7965.522910002619
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.506549935787916,
+        "forward_ms": 8033.744580112398,
+        "postprocess_ms": 0.6795800291001797,
+        "e2e_ms": 8036.947090178728
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.2746101021766663,
+        "forward_ms": 7689.157030079514,
+        "postprocess_ms": 0.5685403011739254,
+        "e2e_ms": 7692.007299978286
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 4.716980271041393,
+        "forward_ms": 8334.611210040748,
+        "postprocess_ms": 0.6883000023663044,
+        "e2e_ms": 8340.023749973625
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.2099600173532963,
+        "forward_ms": 7748.1783498078585,
+        "postprocess_ms": 0.6130500696599483,
+        "e2e_ms": 7751.008410006762
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.0666001364588737,
+        "forward_ms": 8046.822189819068,
+        "postprocess_ms": 1.3462100178003311,
+        "e2e_ms": 8050.263450015336
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.989610191434622,
+        "forward_ms": 8041.692520026118,
+        "postprocess_ms": 0.6949398666620255,
+        "e2e_ms": 8045.391169842333
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.5739301927387714,
+        "forward_ms": 7769.84118996188,
+        "postprocess_ms": 0.5551297217607498,
+        "e2e_ms": 7772.979060187936
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.0661000162363052,
+        "forward_ms": 7485.556780360639,
+        "postprocess_ms": 0.5436800420284271,
+        "e2e_ms": 7488.17399982363
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.132589928805828,
+        "forward_ms": 7985.423129983246,
+        "postprocess_ms": 0.9660301730036736,
+        "e2e_ms": 7988.536810036749
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.906250137835741,
+        "forward_ms": 8062.582439742982,
+        "postprocess_ms": 0.6298604421317577,
+        "e2e_ms": 8065.126580186188
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.2764401510357857,
+        "forward_ms": 7753.583029843867,
+        "postprocess_ms": 0.561010092496872,
+        "e2e_ms": 7756.427189800888
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.5064395740628242,
+        "forward_ms": 7731.119460426271,
+        "postprocess_ms": 0.6053098477423191,
+        "e2e_ms": 7734.237869735807
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.8962901085615158,
+        "forward_ms": 8332.69413979724,
+        "postprocess_ms": 2.1380800753831863,
+        "e2e_ms": 8336.741050239652
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 7.296219933778048,
+        "forward_ms": 7893.727949820459,
+        "postprocess_ms": 1.16275018081069,
+        "e2e_ms": 7902.199049945921
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.6961397379636765,
+        "forward_ms": 9840.833080001175,
+        "postprocess_ms": 0.6750896573066711,
+        "e2e_ms": 9844.221760053188
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.2377902641892433,
+        "forward_ms": 7785.994379781187,
+        "postprocess_ms": 0.5158600397408009,
+        "e2e_ms": 7788.754160050303
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.245379611849785,
+        "forward_ms": 7689.004200045019,
+        "postprocess_ms": 0.5812901072204113,
+        "e2e_ms": 7691.838660277426
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.5609000585973263,
+        "forward_ms": 8944.15662996471,
+        "postprocess_ms": 0.5697100423276424,
+        "e2e_ms": 8947.294740006328
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.9563599489629269,
+        "forward_ms": 8962.830109987408,
+        "postprocess_ms": 0.7002302445471287,
+        "e2e_ms": 8965.493130031973
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.9643201269209385,
+        "forward_ms": 7716.532019898295,
+        "postprocess_ms": 0.5874698981642723,
+        "e2e_ms": 7720.103139989078
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.121889963746071,
+        "forward_ms": 7760.975179728121,
+        "postprocess_ms": 0.5740500055253506,
+        "e2e_ms": 7763.677760027349
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.9436399452388287,
+        "forward_ms": 7624.142610002309,
+        "postprocess_ms": 0.5521597340703011,
+        "e2e_ms": 7626.64459971711
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.0987498573958874,
+        "forward_ms": 8316.318329889327,
+        "postprocess_ms": 0.5728099495172501,
+        "e2e_ms": 8318.996760062873
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.043240237981081,
+        "forward_ms": 7692.159099970013,
+        "postprocess_ms": 0.6088702939450741,
+        "e2e_ms": 7694.818519987166
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.1338695660233498,
+        "forward_ms": 7875.1066899858415,
+        "postprocess_ms": 0.7838001474738121,
+        "e2e_ms": 7878.033780027181
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.645079977810383,
+        "forward_ms": 8035.561480093747,
+        "postprocess_ms": 0.9959698654711246,
+        "e2e_ms": 8039.217680227011
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 3.058620262891054,
+        "forward_ms": 8022.356930188835,
+        "postprocess_ms": 0.630049966275692,
+        "e2e_ms": 8026.057429611683
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 5.086099728941917,
+        "forward_ms": 7510.0865396671,
+        "postprocess_ms": 0.8347500115633011,
+        "e2e_ms": 7516.01816015318
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.7541699819266796,
+        "forward_ms": 7934.160540346056,
+        "postprocess_ms": 0.775930006057024,
+        "e2e_ms": 7937.697300221771
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.9511799328029156,
+        "forward_ms": 7801.473019644618,
+        "postprocess_ms": 0.6271000020205975,
+        "e2e_ms": 7804.057689849287
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 3.308449871838093,
+        "forward_ms": 7987.796260043979,
+        "postprocess_ms": 0.5735000595450401,
+        "e2e_ms": 7991.684790235013
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.9761198200285435,
+        "forward_ms": 7939.096529968083,
+        "postprocess_ms": 0.5336902104318142,
+        "e2e_ms": 7941.613109782338
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.0341197960078716,
+        "forward_ms": 8388.622249942273,
+        "postprocess_ms": 0.5101100541651249,
+        "e2e_ms": 8391.173080075532
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.035900019109249,
+        "forward_ms": 8721.502739936113,
+        "postprocess_ms": 0.5574100650846958,
+        "e2e_ms": 8724.104379769415
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.1277000196278095,
+        "forward_ms": 8114.396059885621,
+        "postprocess_ms": 0.5335500463843346,
+        "e2e_ms": 8117.064069956541
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.1980698220431805,
+        "forward_ms": 7871.586950030178,
+        "postprocess_ms": 0.5523799918591976,
+        "e2e_ms": 7874.3445803411305
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.1335300989449024,
+        "forward_ms": 7726.280550006777,
+        "postprocess_ms": 0.5201199091970921,
+        "e2e_ms": 7728.940109722316
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.8199598416686058,
+        "forward_ms": 7977.34500002116,
+        "postprocess_ms": 0.6095999851822853,
+        "e2e_ms": 7979.790010023862
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.46535986661911,
+        "forward_ms": 8327.80719967559,
+        "postprocess_ms": 0.7135700434446335,
+        "e2e_ms": 8330.994179937989
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.576950006186962,
+        "forward_ms": 8797.249339986593,
+        "postprocess_ms": 0.5334303714334965,
+        "e2e_ms": 8800.366220064461
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.662579994648695,
+        "forward_ms": 7635.832539759576,
+        "postprocess_ms": 0.5460698157548904,
+        "e2e_ms": 7639.04748018831
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 1.9354899413883686,
+        "forward_ms": 7622.617640066892,
+        "postprocess_ms": 0.5858000367879868,
+        "e2e_ms": 7625.147100072354
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.211370039731264,
+        "forward_ms": 7619.16666990146,
+        "postprocess_ms": 0.5437000654637814,
+        "e2e_ms": 7621.93654011935
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.089190296828747,
+        "forward_ms": 7639.409670140594,
+        "postprocess_ms": 0.5696797743439674,
+        "e2e_ms": 7642.074619885534
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.057420089840889,
+        "forward_ms": 8496.232059784234,
+        "postprocess_ms": 1.6397396102547646,
+        "e2e_ms": 8499.93665004149
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 3.730040043592453,
+        "forward_ms": 7443.738179747015,
+        "postprocess_ms": 0.6358600221574306,
+        "e2e_ms": 7448.119679931551
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.5207102298736572,
+        "forward_ms": 7950.981889851391,
+        "postprocess_ms": 1.8445402383804321,
+        "e2e_ms": 7955.355430021882
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.691099885851145,
+        "forward_ms": 7800.47363974154,
+        "postprocess_ms": 0.6432002410292625,
+        "e2e_ms": 7803.817490115762
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.511640079319477,
+        "forward_ms": 7914.039039984345,
+        "postprocess_ms": 1.8559503369033337,
+        "e2e_ms": 7918.41307003051
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 3.4756497479975224,
+        "forward_ms": 7518.321180250496,
+        "postprocess_ms": 0.5743303336203098,
+        "e2e_ms": 7522.380300331861
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.0331600680947304,
+        "forward_ms": 7553.24426991865,
+        "postprocess_ms": 0.5762702785432339,
+        "e2e_ms": 7555.860700085759
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "A",
+            "probabilities": {
+              "A": 0.388,
+              "B": 0.2893,
+              "C": 0.3227
+            },
+            "confidence": 0.0068,
+            "answer_confidence": 0.388,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 103,
+          "output_tokens": 0,
+          "state_tokens": 48,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    }
+  ],
+  "correctness": {
+    "all_result_finite": true,
+    "all_logits_finite": true,
+    "all_act_finite": true,
+    "outputs_identical": true
+  },
+  "output_sha256": "4725d789c65fda923243a8fc451d150ade1c95dd832c66258909602d3bf1f374",
+  "output": {
+    "model": "laya-rl-agent",
+    "answers": {
+      "decision01": {
+        "type": "choice",
+        "choice": "A",
+        "probabilities": {
+          "A": 0.388,
+          "B": 0.2893,
+          "C": 0.3227
+        },
+        "confidence": 0.0068,
+        "answer_confidence": 0.388,
+        "action": {
+          "act_probability": 1.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 103,
+      "output_tokens": 0,
+      "state_tokens": 48,
+      "state_tokens_dropped": 0,
+      "truncated": false,
+      "truncated_questions": []
+    }
+  },
+  "parameter_devices": [
+    "cpu"
+  ],
+  "parameter_dtype": "torch.float32",
+  "disk_before": {
+    "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-322m-mlx/adaptation/benchmark",
+    "total_bytes": 1099511627776000,
+    "used_bytes": 456506740535296,
+    "free_bytes": 643004887240704,
+    "free_gib": 598844.9670753479
+  },
+  "disk_after": {
+    "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-322m-mlx/adaptation/benchmark",
+    "total_bytes": 1099511627776000,
+    "used_bytes": 456625235484672,
+    "free_bytes": 642886392291328,
+    "free_gib": 598734.6100540161
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "source_model": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/model.safetensors",
+  "source_sha256": "2f4f14cfa676fee5c10ddd5207df8b97de3e2dfb1789d61c9c204e68d35bf027",
+  "native_reference": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m/model.safetensors",
+  "native_reference_sha256": "5b8cda43c63beaccf014e12845f6205d74e78695abfe60839ef41491b2fdebe9",
+  "tensor_count_mlx": 206,
+  "tensor_count_native": 206,
+  "mapped_tensor_mismatch_count": 0,
+  "mapped_tensor_mismatches": [],
+  "result_comparisons": {
+    "mlx_cpu_vs_native_cpu": {
+      "choice_equal": true,
+      "choice_a": "3",
+      "choice_b": "3",
+      "probability_max_abs_diff": 0.0,
+      "probability_abs_diff": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "confidence_abs_diff": 0.0,
+      "answer_confidence_abs_diff": 0.0
+    },
+    "mlx_npu_vs_native_npu": {
+      "choice_equal": true,
+      "choice_a": "3",
+      "choice_b": "3",
+      "probability_max_abs_diff": 0.0,
+      "probability_abs_diff": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0
+      },
+      "confidence_abs_diff": 0.0,
+      "answer_confidence_abs_diff": 0.0
+    },
+    "mlx_cpu_vs_mlx_npu": {
+      "choice_equal": true,
+      "choice_a": "3",
+      "choice_b": "3",
+      "probability_max_abs_diff": 0.0001000000000000445,
+      "probability_abs_diff": {
+        "1": 0.0001000000000000445,
+        "2": 0.0,
+        "3": 9.999999999998899e-05
+      },
+      "confidence_abs_diff": 9.99999999999994e-05,
+      "answer_confidence_abs_diff": 9.999999999998899e-05
+    }
+  }
+}

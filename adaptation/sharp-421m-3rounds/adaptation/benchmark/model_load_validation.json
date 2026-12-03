@@ -1,0 +1,21 @@
+{
+  "model": "ya9919/sharp-421m-3rounds",
+  "revision": "fa5e89a1de123ae8e064bdc836eecd6d7b631fc5",
+  "weights_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-3rounds/model.safetensors",
+  "sha256": "891102d372688fc2a094dac56a384bc537b87c63f21f9f3dac0be2b7cbc8d86c",
+  "tensor_count": 206,
+  "parameter_elements": 421293830,
+  "storage_dtype_counts": {
+    "torch.float16": 421293827,
+    "torch.float32": 3
+  },
+  "all_storage_finite": true,
+  "model_state_keys": 206,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "strict_load": "passed (Laya Agent strict=True)",
+  "loaded_parameter_devices": [
+    "cpu"
+  ],
+  "loaded_parameter_dtype": "torch.float32"
+}

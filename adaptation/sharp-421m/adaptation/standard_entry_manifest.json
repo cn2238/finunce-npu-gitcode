@@ -1,0 +1,21 @@
+{
+  "model": "ya9919/sharp-421m",
+  "revision": "80d63fd2f628ef583b3da392d53aa8aa0697502b",
+  "ascendbridge_entry": "sharp_421m",
+  "entry_status": "completed",
+  "implementation_reused": true,
+  "benchmark_reused": true,
+  "profiling_reused": true,
+  "validation": {
+    "dry_run": "passed",
+    "cpu_smoke": "passed",
+    "npu_smoke": "passed",
+    "check_adaptation": "passed"
+  },
+  "evidence": {
+    "benchmark_report": "../reports/benchmark_20261027.md",
+    "profiling_report": "../reports/ascendbridge_verification.md",
+    "cpu_smoke": "/home/naie/.local/share/ascendbridge/repo/adaptations/sharp_421m/smoke_cpu.log",
+    "npu_smoke": "/home/naie/.local/share/ascendbridge/repo/adaptations/sharp_421m/smoke_npu.log"
+  }
+}

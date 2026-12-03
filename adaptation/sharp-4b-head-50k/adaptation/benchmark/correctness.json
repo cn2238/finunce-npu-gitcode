@@ -1,0 +1,33 @@
+{
+  "method": "max absolute CPU/NPU difference over same synthetic request; exact choice equality; finite checks",
+  "cpu_choice": "2",
+  "npu_choice": "2",
+  "choice_equal": true,
+  "cpu_logits": [
+    -0.12915721535682678,
+    -0.08758671581745148
+  ],
+  "npu_logits": [
+    -0.1263180524110794,
+    -0.0826236754655838
+  ],
+  "max_abs_logit_diff": 0.004963040351867676,
+  "max_abs_probability_diff": 0.0005307197570800781,
+  "cpu_prob_sum": 0.9999999701976776,
+  "npu_prob_sum": 0.9999999701976776,
+  "finite_cpu_smoke": true,
+  "finite_npu_smoke": true,
+  "formal": [
+    {
+      "name": "npu_benchmark",
+      "requested": 100,
+      "completed": 100,
+      "all_finite": true,
+      "choices": [
+        "2"
+      ]
+    }
+  ],
+  "reference_label_available": false,
+  "reference_label_note": "qa_examples.json omits original state; constructed state has no valid ground-truth label"
+}

@@ -1,0 +1,22 @@
+{
+  "profile_level": "L1",
+  "profile_process_isolated_from_benchmark": true,
+  "compute_on_npu": ["logical npu:0", "logical npu:1", "logical npu:2", "logical npu:3"],
+  "dispatch_on_cpu": ["host orchestration", "CPU/meta weight staging for layers 24-31", "visual/lm_head CPU placement"],
+  "confirmed_fallback_ops": [],
+  "suspected_fallback_ops": [],
+  "fallback_trace_event_count": 0,
+  "h2d_d2h_events": {
+    "explicit_aclrtMemcpy_calls": 190,
+    "explicit_aclrtMemcpy_total_ms": 506.530,
+    "aten_copy_calls": 1409,
+    "aten_to_calls": 2858,
+    "interpretation": "These are observed copy/transfer-related events; the trace does not expose a reliable H2D/D2H direction for every event."
+  },
+  "evidence_limitations": [
+    "An AI_CPU MatrixTriangularSolve kernel is an observed operator placement, but its name alone does not prove an unintended CPU fallback.",
+    "An empty fallback-name list does not prove that no tensor movement or CPU staging occurred.",
+    "The static map and hooks show CPU/meta staging for layers 24-31; execution hooks observed NPU inputs/outputs and no CPU text-layer forward."
+  ],
+  "sources": ["execution_topology.json", "profiling_analysis_custom.json", "profiling_metadata.json"]
+}

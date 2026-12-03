@@ -1,0 +1,134 @@
+{
+  "model": "ya9919/sharp-421m-3rounds-mlx",
+  "revision": "39ab3086ddf9069bc0cc1e06c767bb9cfa18870f",
+  "request_count": 5,
+  "choice_match_count": 5,
+  "finite_cpu": true,
+  "finite_npu": true,
+  "max_probability_abs_diff": 0.004400000000000015,
+  "requests": [
+    {
+      "index": 0,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "max_probability_abs_diff": 0.004400000000000015,
+      "cpu_output_sha256": "583c811ec3c22ff01b765a649930121f5313596fceaa87d0a08f76bb692f8af2",
+      "npu_output_sha256": "266540c1d3e405f2f3f7fd33c90c82d97fdf6d1fdc99ef82f30057fde42e1ce7",
+      "probabilities_cpu": {
+        "1": 0.383,
+        "2": 0.3347,
+        "3": 0.2823
+      },
+      "probabilities_npu": {
+        "1": 0.3874,
+        "2": 0.3342,
+        "3": 0.2784
+      }
+    },
+    {
+      "index": 1,
+      "cpu_choice": "C",
+      "npu_choice": "C",
+      "choice_match": true,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "max_probability_abs_diff": 0.003400000000000014,
+      "cpu_output_sha256": "d8d2f6aa60cbbd15ad845d5e5e92ac5aaaad64e645d4b739d2306d0cc45c2652",
+      "npu_output_sha256": "05b9e50f230a76c36288ec6ef792f840aebd88667fa452d79786e3d7167791bb",
+      "probabilities_cpu": {
+        "A": 0.2518,
+        "B": 0.286,
+        "C": 0.4622
+      },
+      "probabilities_npu": {
+        "A": 0.2484,
+        "B": 0.2873,
+        "C": 0.4643
+      }
+    },
+    {
+      "index": 2,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "max_probability_abs_diff": 0.0021999999999999797,
+      "cpu_output_sha256": "9d66ed1573356234156928852f4f1fdfd51f6a48dbcc16591d968ea8236d52d1",
+      "npu_output_sha256": "801dd58ab3989630561c24ea2c4d9b1929ae771874148401fa5fdae38d56e39a",
+      "probabilities_cpu": {
+        "1": 0.4879,
+        "2": 0.2105,
+        "3": 0.1727,
+        "4": 0.129
+      },
+      "probabilities_npu": {
+        "1": 0.4857,
+        "2": 0.212,
+        "3": 0.1733,
+        "4": 0.1289
+      }
+    },
+    {
+      "index": 3,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "max_probability_abs_diff": 0.00040000000000001146,
+      "cpu_output_sha256": "ec7dcc73988af5f0ee335d4d6623d02e6755765156ce5d0ea7a7bece794010d6",
+      "npu_output_sha256": "fcd23556ff654b3d36acfdf7e02b0720f3b593b378ee68e554673c87339a348f",
+      "probabilities_cpu": {
+        "1": 0.5994,
+        "2": 0.2058,
+        "3": 0.1948
+      },
+      "probabilities_npu": {
+        "1": 0.5994,
+        "2": 0.2054,
+        "3": 0.1952
+      }
+    },
+    {
+      "index": 4,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "max_probability_abs_diff": 0.0032999999999999696,
+      "cpu_output_sha256": "1c33d1ce274b95014b422eb3b73efc2e2e55050d164cf12d6a4ab286f0bfff5b",
+      "npu_output_sha256": "e7d27e7e9094832befb78e48b3d9eca1e3528e5d5bf65550008ed20adecc3515",
+      "probabilities_cpu": {
+        "1": 0.317,
+        "2": 0.1173,
+        "3": 0.0684,
+        "4": 0.0598,
+        "5": 0.0536,
+        "6": 0.0761,
+        "7": 0.1515,
+        "8": 0.0494,
+        "9": 0.0606,
+        "10": 0.0264,
+        "11": 0.0199
+      },
+      "probabilities_npu": {
+        "1": 0.3203,
+        "2": 0.1155,
+        "3": 0.0679,
+        "4": 0.059,
+        "5": 0.0534,
+        "6": 0.0748,
+        "7": 0.1506,
+        "8": 0.0501,
+        "9": 0.0619,
+        "10": 0.0267,
+        "11": 0.0197
+      }
+    }
+  ]
+}

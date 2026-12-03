@@ -1,0 +1,22 @@
+{
+  "model_id": "ya9919/laya-finance-matched-sft-50k",
+  "model_family": "native Laya",
+  "method": "Supervised fine-tuning (SFT)",
+  "initialization_model": "convaiinnovations/laya",
+  "unique_downstream_training_rows": 50000,
+  "stage_terminal_row_exposures": 50000,
+  "selected_stage_row_exposures": 50000,
+  "selected_cumulative_row_exposures": 50000,
+  "checkpoint_selection": "Development-best checkpoint selected on a fixed 20,000-example development set.",
+  "test": {
+    "rows": 240458,
+    "question_versions": 119,
+    "respondent_groups": 8275,
+    "accuracy_percent": 72.6942,
+    "question_macro_f1_percent": 34.8511
+  },
+  "evaluation_compute_precision": "native BF16",
+  "license": "other",
+  "license_name": "s2-mas-controlled-research-v1.2",
+  "license_link": "https://huggingface.co/ya9919/laya-finance-matched-sft-50k/blob/main/LICENSE"
+}

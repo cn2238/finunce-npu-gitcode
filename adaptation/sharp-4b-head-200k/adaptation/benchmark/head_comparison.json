@@ -1,0 +1,32 @@
+{
+  "sharp-4b-head-50k": {
+    "sha256": "d73485c70dea692becb05c7f7ca5b047acc4aaefa2a8a280db8e638340d1014e",
+    "shape": [
+      1,
+      2560
+    ],
+    "dtype": "torch.float32",
+    "min": -0.09825113415718079,
+    "max": 0.09459502249956131,
+    "norm": 3.010880708694458,
+    "finite": true
+  },
+  "sharp-4b-head-200k": {
+    "sha256": "09eccf0dc59f66e8b4e533bfc1d92bbf6428abf1b465c1c1b9166b7be6d9f014",
+    "shape": [
+      1,
+      2560
+    ],
+    "dtype": "torch.float32",
+    "min": -0.12675949931144714,
+    "max": 0.12772627174854279,
+    "norm": 4.447123050689697,
+    "finite": true
+  },
+  "comparison": {
+    "same_bytes": false,
+    "max_abs_weight_diff": 0.04744189232587814,
+    "mean_abs_weight_diff": 0.027362367138266563,
+    "l2_diff": 1.4810198545455933
+  }
+}

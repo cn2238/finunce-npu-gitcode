@@ -1,0 +1,67 @@
+{
+  "model": "ya9919/sharp-421m-ce-200k",
+  "revision": "cac34f4da673f83ffd146ff30df605b27637a6f4",
+  "requests": [
+    {
+      "index": 0,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.0018999999999999573,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "input_tokens_cpu": 81,
+      "input_tokens_npu": 81
+    },
+    {
+      "index": 1,
+      "cpu_choice": "C",
+      "npu_choice": "C",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.0040000000000000036,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "input_tokens_cpu": 91,
+      "input_tokens_npu": 91
+    },
+    {
+      "index": 2,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.002700000000000008,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "input_tokens_cpu": 70,
+      "input_tokens_npu": 70
+    },
+    {
+      "index": 3,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.0025000000000000022,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "input_tokens_cpu": 66,
+      "input_tokens_npu": 66
+    },
+    {
+      "index": 4,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.007700000000000012,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "input_tokens_cpu": 152,
+      "input_tokens_npu": 152
+    }
+  ],
+  "choice_match_count": 5,
+  "request_count": 5,
+  "finite_cpu": true,
+  "finite_npu": true,
+  "max_probability_abs_diff": 0.007700000000000012,
+  "numerical_acceptance": "误差已测量，数值验收尚未判定（无模型级阈值）"
+}

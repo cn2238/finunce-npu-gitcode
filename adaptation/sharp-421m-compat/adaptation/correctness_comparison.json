@@ -1,0 +1,57 @@
+{
+  "cpu_model": "ya9919/sharp-421m-compat",
+  "npu_model": "ya9919/sharp-421m-compat",
+  "requests": [
+    {
+      "index": 0,
+      "cpu_choice": "3",
+      "npu_choice": "3",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.0022999999999999687,
+      "cpu_finite": true,
+      "npu_finite": true
+    },
+    {
+      "index": 1,
+      "cpu_choice": "C",
+      "npu_choice": "C",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.004300000000000026,
+      "cpu_finite": true,
+      "npu_finite": true
+    },
+    {
+      "index": 2,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.0027000000000000357,
+      "cpu_finite": true,
+      "npu_finite": true
+    },
+    {
+      "index": 3,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.0012000000000000066,
+      "cpu_finite": true,
+      "npu_finite": true
+    },
+    {
+      "index": 4,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.0031999999999999806,
+      "cpu_finite": true,
+      "npu_finite": true
+    }
+  ],
+  "choice_matches": 5,
+  "total": 5,
+  "max_probability_abs_diff": 0.004300000000000026,
+  "all_finite": true,
+  "cpu_load_ms": 3136.3727799616754,
+  "npu_load_ms": 3240.2127599343657
+}

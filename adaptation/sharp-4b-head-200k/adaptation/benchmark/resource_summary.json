@@ -1,0 +1,259 @@
+{
+  "pre": {
+    "healthy_ok_lines": 16,
+    "hbm": [
+      {
+        "used_mb": 60208,
+        "total_mb": 65536,
+        "free_mb": 5328
+      },
+      {
+        "used_mb": 59947,
+        "total_mb": 65536,
+        "free_mb": 5589
+      },
+      {
+        "used_mb": 60226,
+        "total_mb": 65536,
+        "free_mb": 5310
+      },
+      {
+        "used_mb": 59934,
+        "total_mb": 65536,
+        "free_mb": 5602
+      },
+      {
+        "used_mb": 60214,
+        "total_mb": 65536,
+        "free_mb": 5322
+      },
+      {
+        "used_mb": 59941,
+        "total_mb": 65536,
+        "free_mb": 5595
+      },
+      {
+        "used_mb": 60215,
+        "total_mb": 65536,
+        "free_mb": 5321
+      },
+      {
+        "used_mb": 59938,
+        "total_mb": 65536,
+        "free_mb": 5598
+      },
+      {
+        "used_mb": 60141,
+        "total_mb": 65536,
+        "free_mb": 5395
+      },
+      {
+        "used_mb": 59848,
+        "total_mb": 65536,
+        "free_mb": 5688
+      },
+      {
+        "used_mb": 60139,
+        "total_mb": 65536,
+        "free_mb": 5397
+      },
+      {
+        "used_mb": 59850,
+        "total_mb": 65536,
+        "free_mb": 5686
+      },
+      {
+        "used_mb": 60138,
+        "total_mb": 65536,
+        "free_mb": 5398
+      },
+      {
+        "used_mb": 59850,
+        "total_mb": 65536,
+        "free_mb": 5686
+      },
+      {
+        "used_mb": 60128,
+        "total_mb": 65536,
+        "free_mb": 5408
+      },
+      {
+        "used_mb": 59861,
+        "total_mb": 65536,
+        "free_mb": 5675
+      }
+    ]
+  },
+  "post_benchmark": {
+    "healthy_ok_lines": 16,
+    "hbm": [
+      {
+        "used_mb": 60206,
+        "total_mb": 65536,
+        "free_mb": 5330
+      },
+      {
+        "used_mb": 59947,
+        "total_mb": 65536,
+        "free_mb": 5589
+      },
+      {
+        "used_mb": 60226,
+        "total_mb": 65536,
+        "free_mb": 5310
+      },
+      {
+        "used_mb": 59934,
+        "total_mb": 65536,
+        "free_mb": 5602
+      },
+      {
+        "used_mb": 60213,
+        "total_mb": 65536,
+        "free_mb": 5323
+      },
+      {
+        "used_mb": 59941,
+        "total_mb": 65536,
+        "free_mb": 5595
+      },
+      {
+        "used_mb": 60214,
+        "total_mb": 65536,
+        "free_mb": 5322
+      },
+      {
+        "used_mb": 59938,
+        "total_mb": 65536,
+        "free_mb": 5598
+      },
+      {
+        "used_mb": 60141,
+        "total_mb": 65536,
+        "free_mb": 5395
+      },
+      {
+        "used_mb": 59848,
+        "total_mb": 65536,
+        "free_mb": 5688
+      },
+      {
+        "used_mb": 60139,
+        "total_mb": 65536,
+        "free_mb": 5397
+      },
+      {
+        "used_mb": 59850,
+        "total_mb": 65536,
+        "free_mb": 5686
+      },
+      {
+        "used_mb": 60138,
+        "total_mb": 65536,
+        "free_mb": 5398
+      },
+      {
+        "used_mb": 59850,
+        "total_mb": 65536,
+        "free_mb": 5686
+      },
+      {
+        "used_mb": 60130,
+        "total_mb": 65536,
+        "free_mb": 5406
+      },
+      {
+        "used_mb": 59861,
+        "total_mb": 65536,
+        "free_mb": 5675
+      }
+    ]
+  },
+  "final": {
+    "healthy_ok_lines": 16,
+    "hbm": [
+      {
+        "used_mb": 60207,
+        "total_mb": 65536,
+        "free_mb": 5329
+      },
+      {
+        "used_mb": 59947,
+        "total_mb": 65536,
+        "free_mb": 5589
+      },
+      {
+        "used_mb": 60226,
+        "total_mb": 65536,
+        "free_mb": 5310
+      },
+      {
+        "used_mb": 59934,
+        "total_mb": 65536,
+        "free_mb": 5602
+      },
+      {
+        "used_mb": 60213,
+        "total_mb": 65536,
+        "free_mb": 5323
+      },
+      {
+        "used_mb": 59941,
+        "total_mb": 65536,
+        "free_mb": 5595
+      },
+      {
+        "used_mb": 60214,
+        "total_mb": 65536,
+        "free_mb": 5322
+      },
+      {
+        "used_mb": 59938,
+        "total_mb": 65536,
+        "free_mb": 5598
+      },
+      {
+        "used_mb": 60140,
+        "total_mb": 65536,
+        "free_mb": 5396
+      },
+      {
+        "used_mb": 59848,
+        "total_mb": 65536,
+        "free_mb": 5688
+      },
+      {
+        "used_mb": 60139,
+        "total_mb": 65536,
+        "free_mb": 5397
+      },
+      {
+        "used_mb": 59850,
+        "total_mb": 65536,
+        "free_mb": 5686
+      },
+      {
+        "used_mb": 60137,
+        "total_mb": 65536,
+        "free_mb": 5399
+      },
+      {
+        "used_mb": 59850,
+        "total_mb": 65536,
+        "free_mb": 5686
+      },
+      {
+        "used_mb": 60128,
+        "total_mb": 65536,
+        "free_mb": 5408
+      },
+      {
+        "used_mb": 59861,
+        "total_mb": 65536,
+        "free_mb": 5675
+      }
+    ]
+  },
+  "disk_pre": "Filesystem      Size  Used Avail Use% Mounted on\n/model         1000T  419T  582T  42% /home/work/user-job-dir/app/slai/user-fenfenhzong\n",
+  "disk_final": "Filesystem      Size  Used Avail Use% Mounted on\n/model         1000T  419T  582T  42% /home/work/user-job-dir/app/slai/user-fenfenhzong\n"
+}

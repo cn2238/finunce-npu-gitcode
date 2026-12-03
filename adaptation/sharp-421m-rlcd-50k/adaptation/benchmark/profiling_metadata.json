@@ -1,0 +1,52 @@
+{
+  "model": "ya9919/sharp-421m-rlcd-50k",
+  "revision": "0b0a3a9ed8ecea6388f2f879ec9013739888c7df",
+  "device": "npu:0",
+  "precision": "BF16 autocast",
+  "mode": "Eager",
+  "compile": false,
+  "fast": false,
+  "mha_fastpath": false,
+  "warmup": 3,
+  "active_steps": 1,
+  "activities": [
+    "CPU",
+    "NPU"
+  ],
+  "profiler_level": "L1",
+  "record_shapes": true,
+  "profile_memory": false,
+  "model_loading_time_ms": 11830.964189954102,
+  "profile_request_elapsed_ms": 6038.981399964541,
+  "output": {
+    "model": "laya-rl-agent",
+    "answers": {
+      "decision01": {
+        "type": "choice",
+        "choice": "1",
+        "probabilities": {
+          "1": 0.3538,
+          "2": 0.3538,
+          "3": 0.2923
+        },
+        "confidence": 0.0035,
+        "answer_confidence": 0.3538,
+        "action": {
+          "act_probability": 1.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 81,
+      "output_tokens": 0,
+      "state_tokens": 32,
+      "state_tokens_dropped": 0,
+      "truncated": false,
+      "truncated_questions": []
+    }
+  },
+  "parameter_devices": [
+    "npu:0"
+  ],
+  "parameter_dtype": "torch.float32"
+}

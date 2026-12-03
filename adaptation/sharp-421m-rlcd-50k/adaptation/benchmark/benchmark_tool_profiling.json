@@ -1,0 +1,1 @@
+{"status":"not_available","reason":"benchmark/scripts/benchmark_tool.py not present in project or AscendBridge repository; raw torch_npu profiling and local parsers were used","log":"benchmark_tool_profiling.log"}

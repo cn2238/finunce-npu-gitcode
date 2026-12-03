@@ -1,0 +1,20 @@
+/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+[W1202 20:27:42.476237575 NPUCachingAllocator.cpp:201] Warning: The current CANN and Soc versions require processing for 32 padding size, with memory allocation. (function operator())
+{"phase": "ready", "port": 19338, "model": "fin-laya-mlx-rlcd-2", "device": "npu:0", "batch_size": 16, "max_len": 2048, "head_max_len": 1024}
+/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/SharePath/user-fenfenzhong/kaixuan-bak/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+[W1202 22:44:47.393829274 NPUCachingAllocator.cpp:201] Warning: The current CANN and Soc versions require processing for 32 padding size, with memory allocation. (function operator())
+{"phase": "ready", "port": 19338, "model": "fin-laya-mlx-rlcd-2", "device": "npu:0", "batch_size": 16, "max_len": 2048, "head_max_len": 1024}

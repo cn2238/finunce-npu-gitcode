@@ -1,0 +1,453 @@
+{
+  "device_spec": "npu:0,npu:1,npu:2,npu:3",
+  "visible_devices": "0,1,2,3",
+  "elapsed_ms": 10223.262110259384,
+  "prediction": {
+    "qid": "synthetic_active_credit_card",
+    "candidate_ids": [
+      "1",
+      "2"
+    ],
+    "logits": [
+      0.41960984468460083,
+      2.4864602088928223
+    ],
+    "probabilities": [
+      0.11236079037189484,
+      0.8876392245292664
+    ],
+    "prediction_index": 1,
+    "prediction": "2"
+  },
+  "layers": {
+    "model.language_model.layers.0": {
+      "parameter_devices": [
+        "npu:0"
+      ],
+      "input_devices": [
+        "npu:0"
+      ],
+      "output_devices": [
+        "npu:0"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.1": {
+      "parameter_devices": [
+        "npu:0"
+      ],
+      "input_devices": [
+        "npu:0"
+      ],
+      "output_devices": [
+        "npu:0"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.2": {
+      "parameter_devices": [
+        "npu:0"
+      ],
+      "input_devices": [
+        "npu:0"
+      ],
+      "output_devices": [
+        "npu:0"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.3": {
+      "parameter_devices": [
+        "npu:0"
+      ],
+      "input_devices": [
+        "npu:0"
+      ],
+      "output_devices": [
+        "npu:0"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.4": {
+      "parameter_devices": [
+        "npu:0"
+      ],
+      "input_devices": [
+        "npu:0"
+      ],
+      "output_devices": [
+        "npu:0"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.5": {
+      "parameter_devices": [
+        "npu:0"
+      ],
+      "input_devices": [
+        "npu:0"
+      ],
+      "output_devices": [
+        "npu:0"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.6": {
+      "parameter_devices": [
+        "npu:1"
+      ],
+      "input_devices": [
+        "npu:0"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.7": {
+      "parameter_devices": [
+        "npu:1"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.8": {
+      "parameter_devices": [
+        "npu:1"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.9": {
+      "parameter_devices": [
+        "npu:1"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.10": {
+      "parameter_devices": [
+        "npu:1"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.11": {
+      "parameter_devices": [
+        "npu:1"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.12": {
+      "parameter_devices": [
+        "npu:2"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:2"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.13": {
+      "parameter_devices": [
+        "npu:2"
+      ],
+      "input_devices": [
+        "npu:2"
+      ],
+      "output_devices": [
+        "npu:2"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.14": {
+      "parameter_devices": [
+        "npu:2"
+      ],
+      "input_devices": [
+        "npu:2"
+      ],
+      "output_devices": [
+        "npu:2"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.15": {
+      "parameter_devices": [
+        "npu:2"
+      ],
+      "input_devices": [
+        "npu:2"
+      ],
+      "output_devices": [
+        "npu:2"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.16": {
+      "parameter_devices": [
+        "npu:2"
+      ],
+      "input_devices": [
+        "npu:2"
+      ],
+      "output_devices": [
+        "npu:2"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.17": {
+      "parameter_devices": [
+        "npu:2"
+      ],
+      "input_devices": [
+        "npu:2"
+      ],
+      "output_devices": [
+        "npu:2"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.18": {
+      "parameter_devices": [
+        "npu:3"
+      ],
+      "input_devices": [
+        "npu:2"
+      ],
+      "output_devices": [
+        "npu:3"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.19": {
+      "parameter_devices": [
+        "npu:3"
+      ],
+      "input_devices": [
+        "npu:3"
+      ],
+      "output_devices": [
+        "npu:3"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.20": {
+      "parameter_devices": [
+        "npu:3"
+      ],
+      "input_devices": [
+        "npu:3"
+      ],
+      "output_devices": [
+        "npu:3"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.21": {
+      "parameter_devices": [
+        "npu:3"
+      ],
+      "input_devices": [
+        "npu:3"
+      ],
+      "output_devices": [
+        "npu:3"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.22": {
+      "parameter_devices": [
+        "npu:3"
+      ],
+      "input_devices": [
+        "npu:3"
+      ],
+      "output_devices": [
+        "npu:3"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.23": {
+      "parameter_devices": [
+        "npu:3"
+      ],
+      "input_devices": [
+        "npu:3"
+      ],
+      "output_devices": [
+        "npu:3"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.24": {
+      "parameter_devices": [
+        "meta"
+      ],
+      "input_devices": [
+        "npu:3"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.25": {
+      "parameter_devices": [
+        "meta"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.26": {
+      "parameter_devices": [
+        "meta"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.27": {
+      "parameter_devices": [
+        "meta"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.28": {
+      "parameter_devices": [
+        "meta"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.29": {
+      "parameter_devices": [
+        "meta"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.30": {
+      "parameter_devices": [
+        "meta"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    },
+    "model.language_model.layers.31": {
+      "parameter_devices": [
+        "meta"
+      ],
+      "input_devices": [
+        "npu:1"
+      ],
+      "output_devices": [
+        "npu:1"
+      ],
+      "calls": 1
+    }
+  },
+  "embedding_parameter_devices": [
+    "npu:0"
+  ],
+  "norm_parameter_devices": [
+    "npu:3"
+  ],
+  "head_device": "npu:3",
+  "hf_device_map": {
+    "base_model.model.model.visual": "cpu",
+    "base_model.model.model.language_model.embed_tokens": "npu:0",
+    "base_model.model.model.language_model.norm": "npu:3",
+    "base_model.model.lm_head": "cpu",
+    "base_model.model.model.language_model.layers.0": "npu:0",
+    "base_model.model.model.language_model.layers.1": "npu:0",
+    "base_model.model.model.language_model.layers.2": "npu:0",
+    "base_model.model.model.language_model.layers.3": "npu:0",
+    "base_model.model.model.language_model.layers.4": "npu:0",
+    "base_model.model.model.language_model.layers.5": "npu:0",
+    "base_model.model.model.language_model.layers.6": "npu:1",
+    "base_model.model.model.language_model.layers.7": "npu:1",
+    "base_model.model.model.language_model.layers.8": "npu:1",
+    "base_model.model.model.language_model.layers.9": "npu:1",
+    "base_model.model.model.language_model.layers.10": "npu:1",
+    "base_model.model.model.language_model.layers.11": "npu:1",
+    "base_model.model.model.language_model.layers.12": "npu:2",
+    "base_model.model.model.language_model.layers.13": "npu:2",
+    "base_model.model.model.language_model.layers.14": "npu:2",
+    "base_model.model.model.language_model.layers.15": "npu:2",
+    "base_model.model.model.language_model.layers.16": "npu:2",
+    "base_model.model.model.language_model.layers.17": "npu:2",
+    "base_model.model.model.language_model.layers.18": "npu:3",
+    "base_model.model.model.language_model.layers.19": "npu:3",
+    "base_model.model.model.language_model.layers.20": "npu:3",
+    "base_model.model.model.language_model.layers.21": "npu:3",
+    "base_model.model.model.language_model.layers.22": "npu:3",
+    "base_model.model.model.language_model.layers.23": "npu:3",
+    "base_model.model.model.language_model.layers.24": "cpu",
+    "base_model.model.model.language_model.layers.25": "cpu",
+    "base_model.model.model.language_model.layers.26": "cpu",
+    "base_model.model.model.language_model.layers.27": "cpu",
+    "base_model.model.model.language_model.layers.28": "cpu",
+    "base_model.model.model.language_model.layers.29": "cpu",
+    "base_model.model.model.language_model.layers.30": "cpu",
+    "base_model.model.model.language_model.layers.31": "cpu"
+  }
+}

@@ -1,0 +1,3073 @@
+{
+  "tag": "npu_4chip_10w100f",
+  "device_spec": "npu:0,npu:1,npu:2,npu:3",
+  "resolved_input_device": "npu:0",
+  "visible_devices": "0,1,2,3",
+  "warmup_requested": 10,
+  "warmup_completed": 10,
+  "formal_requested": 100,
+  "formal_completed": 100,
+  "model_loading_ms": 8402.892380021513,
+  "stage_stats": {
+    "preprocess_ms": {
+      "count": 100,
+      "mean_ms": 1.5010484773665667,
+      "std_ms": 0.5775402939261721,
+      "p50_ms": 1.3637049123644829,
+      "p95_ms": 2.015899238176644,
+      "min_ms": 1.2740702368319035,
+      "max_ms": 6.813529878854752,
+      "total_ms": 150.10484773665667,
+      "throughput_req_per_s": 666.2010022183933
+    },
+    "forward_ms": {
+      "count": 100,
+      "mean_ms": 1656.7189524881542,
+      "std_ms": 31.379545317172695,
+      "p50_ms": 1655.3160301409662,
+      "p95_ms": 1705.2200883394107,
+      "min_ms": 1531.4530599862337,
+      "max_ms": 1766.43742993474,
+      "total_ms": 165671.89524881542,
+      "throughput_req_per_s": 0.6036026801637921
+    },
+    "postprocess_ms": {
+      "count": 100,
+      "mean_ms": 0.5904151871800423,
+      "std_ms": 0.10470297988392693,
+      "p50_ms": 0.5494900979101658,
+      "p95_ms": 0.8381098276004195,
+      "min_ms": 0.49440981820225716,
+      "max_ms": 1.0546897538006306,
+      "total_ms": 59.04151871800423,
+      "throughput_req_per_s": 1693.7233691027297
+    },
+    "e2e_ms": {
+      "count": 100,
+      "mean_ms": 1658.8177729025483,
+      "std_ms": 31.18704888324152,
+      "p50_ms": 1657.2965099476278,
+      "p95_ms": 1707.0475364802405,
+      "min_ms": 1533.45788968727,
+      "max_ms": 1768.653430044651,
+      "total_ms": 165881.77729025483,
+      "throughput_req_per_s": 0.6028389714261566
+    }
+  },
+  "raw_records": [
+    {
+      "preprocess_ms": 1.3500703498721123,
+      "forward_ms": 1668.9911698922515,
+      "postprocess_ms": 0.5518798716366291,
+      "e2e_ms": 1670.898700132966,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 0
+    },
+    {
+      "preprocess_ms": 1.3001402840018272,
+      "forward_ms": 1641.091590281576,
+      "postprocess_ms": 0.5884398706257343,
+      "e2e_ms": 1642.9866296239197,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 1
+    },
+    {
+      "preprocess_ms": 1.382719725370407,
+      "forward_ms": 1650.8532399311662,
+      "postprocess_ms": 0.9789899922907352,
+      "e2e_ms": 1653.220929671079,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 2
+    },
+    {
+      "preprocess_ms": 1.3272999785840511,
+      "forward_ms": 1660.230949986726,
+      "postprocess_ms": 0.6687100976705551,
+      "e2e_ms": 1662.2331999242306,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 3
+    },
+    {
+      "preprocess_ms": 1.3618199154734612,
+      "forward_ms": 1624.5540999807417,
+      "postprocess_ms": 0.621509738266468,
+      "e2e_ms": 1626.5463903546333,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 4
+    },
+    {
+      "preprocess_ms": 1.4412999153137207,
+      "forward_ms": 1661.72306984663,
+      "postprocess_ms": 0.5142800509929657,
+      "e2e_ms": 1663.6852398514748,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 5
+    },
+    {
+      "preprocess_ms": 1.3222596608102322,
+      "forward_ms": 1720.841099973768,
+      "postprocess_ms": 0.595449935644865,
+      "e2e_ms": 1722.7646503597498,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 6
+    },
+    {
+      "preprocess_ms": 1.3469601981341839,
+      "forward_ms": 1655.848789960146,
+      "postprocess_ms": 0.606670044362545,
+      "e2e_ms": 1657.815920189023,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 7
+    },
+    {
+      "preprocess_ms": 1.462200190871954,
+      "forward_ms": 1654.9941399134696,
+      "postprocess_ms": 0.6998898461461067,
+      "e2e_ms": 1657.1614099666476,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 8
+    },
+    {
+      "preprocess_ms": 1.4311401173472404,
+      "forward_ms": 1664.2647599801421,
+      "postprocess_ms": 0.6015598773956299,
+      "e2e_ms": 1666.3033501245081,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 9
+    },
+    {
+      "preprocess_ms": 1.39254005625844,
+      "forward_ms": 1681.4127499237657,
+      "postprocess_ms": 0.605389941483736,
+      "e2e_ms": 1683.4169402718544,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 10
+    },
+    {
+      "preprocess_ms": 1.4024600386619568,
+      "forward_ms": 1651.2823100201786,
+      "postprocess_ms": 0.832119956612587,
+      "e2e_ms": 1653.5247899591923,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 11
+    },
+    {
+      "preprocess_ms": 1.385759562253952,
+      "forward_ms": 1660.9041797928512,
+      "postprocess_ms": 0.5630101077258587,
+      "e2e_ms": 1662.8626100718975,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 12
+    },
+    {
+      "preprocess_ms": 1.8263799138367176,
+      "forward_ms": 1675.2872499637306,
+      "postprocess_ms": 0.6967703811824322,
+      "e2e_ms": 1677.8202196583152,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 13
+    },
+    {
+      "preprocess_ms": 1.73572963103652,
+      "forward_ms": 1651.8665300682187,
+      "postprocess_ms": 0.5825599655508995,
+      "e2e_ms": 1654.1919098235667,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 14
+    },
+    {
+      "preprocess_ms": 1.3289297930896282,
+      "forward_ms": 1664.2119497992098,
+      "postprocess_ms": 0.5884100683033466,
+      "e2e_ms": 1666.1351500079036,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 15
+    },
+    {
+      "preprocess_ms": 1.358870416879654,
+      "forward_ms": 1656.173130031675,
+      "postprocess_ms": 0.5752197466790676,
+      "e2e_ms": 1658.113480079919,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 16
+    },
+    {
+      "preprocess_ms": 1.3168002478778362,
+      "forward_ms": 1668.8517900183797,
+      "postprocess_ms": 0.6063799373805523,
+      "e2e_ms": 1670.7880198955536,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 17
+    },
+    {
+      "preprocess_ms": 1.4682803303003311,
+      "forward_ms": 1648.201100062579,
+      "postprocess_ms": 0.5463599227368832,
+      "e2e_ms": 1650.2220798283815,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 18
+    },
+    {
+      "preprocess_ms": 1.4788201078772545,
+      "forward_ms": 1661.078799981624,
+      "postprocess_ms": 0.5384897813200951,
+      "e2e_ms": 1663.101620040834,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 19
+    },
+    {
+      "preprocess_ms": 1.3124099932610989,
+      "forward_ms": 1671.6118096373975,
+      "postprocess_ms": 0.5303299985826015,
+      "e2e_ms": 1673.4608802944422,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 20
+    },
+    {
+      "preprocess_ms": 1.3101901859045029,
+      "forward_ms": 1669.4214600138366,
+      "postprocess_ms": 0.5357800982892513,
+      "e2e_ms": 1671.2735700421035,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 21
+    },
+    {
+      "preprocess_ms": 1.2801201082766056,
+      "forward_ms": 1641.726260073483,
+      "postprocess_ms": 0.5985195748507977,
+      "e2e_ms": 1643.6127400957048,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 22
+    },
+    {
+      "preprocess_ms": 2.271669916808605,
+      "forward_ms": 1554.487079847604,
+      "postprocess_ms": 0.6017102859914303,
+      "e2e_ms": 1557.369400281459,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 23
+    },
+    {
+      "preprocess_ms": 1.9154897890985012,
+      "forward_ms": 1644.9822601862252,
+      "postprocess_ms": 0.6588399410247803,
+      "e2e_ms": 1647.5666398182511,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 24
+    },
+    {
+      "preprocess_ms": 1.690099947154522,
+      "forward_ms": 1645.170149859041,
+      "postprocess_ms": 0.5229497328400612,
+      "e2e_ms": 1647.3898496478796,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 25
+    },
+    {
+      "preprocess_ms": 1.3504298403859138,
+      "forward_ms": 1647.9441397823393,
+      "postprocess_ms": 0.5111098289489746,
+      "e2e_ms": 1649.8116101138294,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 26
+    },
+    {
+      "preprocess_ms": 1.3047503307461739,
+      "forward_ms": 1643.7309603206813,
+      "postprocess_ms": 0.8372203446924686,
+      "e2e_ms": 1645.8827001042664,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 27
+    },
+    {
+      "preprocess_ms": 1.3676895759999752,
+      "forward_ms": 1643.915960099548,
+      "postprocess_ms": 0.607720110565424,
+      "e2e_ms": 1645.9019798785448,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 28
+    },
+    {
+      "preprocess_ms": 1.3836398720741272,
+      "forward_ms": 1650.6260903552175,
+      "postprocess_ms": 0.5107596516609192,
+      "e2e_ms": 1652.5256196036935,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 29
+    },
+    {
+      "preprocess_ms": 1.3399403542280197,
+      "forward_ms": 1680.7317701168358,
+      "postprocess_ms": 0.5123699083924294,
+      "e2e_ms": 1682.5895700603724,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 30
+    },
+    {
+      "preprocess_ms": 1.3678399845957756,
+      "forward_ms": 1668.2319398969412,
+      "postprocess_ms": 0.5326601676642895,
+      "e2e_ms": 1670.1380000449717,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 31
+    },
+    {
+      "preprocess_ms": 1.287420280277729,
+      "forward_ms": 1658.2335201092064,
+      "postprocess_ms": 0.5314596928656101,
+      "e2e_ms": 1660.058000124991,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 32
+    },
+    {
+      "preprocess_ms": 1.3209199532866478,
+      "forward_ms": 1642.1715901233256,
+      "postprocess_ms": 0.5168099887669086,
+      "e2e_ms": 1644.0154500305653,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 33
+    },
+    {
+      "preprocess_ms": 1.2992196716368198,
+      "forward_ms": 1642.1714699827135,
+      "postprocess_ms": 0.5287001840770245,
+      "e2e_ms": 1644.0056101419032,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 34
+    },
+    {
+      "preprocess_ms": 1.3050297275185585,
+      "forward_ms": 1664.8772195912898,
+      "postprocess_ms": 0.5237599834799767,
+      "e2e_ms": 1666.7117299512029,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 35
+    },
+    {
+      "preprocess_ms": 1.3546198606491089,
+      "forward_ms": 1640.1752601377666,
+      "postprocess_ms": 0.6414600647985935,
+      "e2e_ms": 1642.1770602464676,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 36
+    },
+    {
+      "preprocess_ms": 1.2925700284540653,
+      "forward_ms": 1645.7001399248838,
+      "postprocess_ms": 0.552300363779068,
+      "e2e_ms": 1647.5561601109803,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 37
+    },
+    {
+      "preprocess_ms": 1.4025899581611156,
+      "forward_ms": 1648.5476600937545,
+      "postprocess_ms": 0.5011400207877159,
+      "e2e_ms": 1650.4612998105586,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 38
+    },
+    {
+      "preprocess_ms": 1.4012199826538563,
+      "forward_ms": 1653.1522301957011,
+      "postprocess_ms": 0.5192100070416927,
+      "e2e_ms": 1655.0787398591638,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 39
+    },
+    {
+      "preprocess_ms": 1.400850247591734,
+      "forward_ms": 1647.5967499427497,
+      "postprocess_ms": 0.5217199213802814,
+      "e2e_ms": 1649.5254803448915,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 40
+    },
+    {
+      "preprocess_ms": 1.3689999468624592,
+      "forward_ms": 1669.458860065788,
+      "postprocess_ms": 0.49440981820225716,
+      "e2e_ms": 1671.3275597430766,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 41
+    },
+    {
+      "preprocess_ms": 1.3245097361505032,
+      "forward_ms": 1721.2794702500105,
+      "postprocess_ms": 0.5103503353893757,
+      "e2e_ms": 1723.1202498078346,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 42
+    },
+    {
+      "preprocess_ms": 1.350649632513523,
+      "forward_ms": 1531.4530599862337,
+      "postprocess_ms": 0.6464701145887375,
+      "e2e_ms": 1533.45788968727,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 43
+    },
+    {
+      "preprocess_ms": 2.0445799455046654,
+      "forward_ms": 1647.7783499285579,
+      "postprocess_ms": 0.5119298584759235,
+      "e2e_ms": 1650.34076012671,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 44
+    },
+    {
+      "preprocess_ms": 1.3116803020238876,
+      "forward_ms": 1680.7046798057854,
+      "postprocess_ms": 0.5090697668492794,
+      "e2e_ms": 1682.5309600681067,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 45
+    },
+    {
+      "preprocess_ms": 1.3569500297307968,
+      "forward_ms": 1658.4638198837638,
+      "postprocess_ms": 0.5452800542116165,
+      "e2e_ms": 1660.3722600266337,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 46
+    },
+    {
+      "preprocess_ms": 1.3719499111175537,
+      "forward_ms": 1656.1609599739313,
+      "postprocess_ms": 0.5407799035310745,
+      "e2e_ms": 1658.0799999646842,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 47
+    },
+    {
+      "preprocess_ms": 1.4082100242376328,
+      "forward_ms": 1699.0243000909686,
+      "postprocess_ms": 0.5606901831924915,
+      "e2e_ms": 1700.9986797347665,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 48
+    },
+    {
+      "preprocess_ms": 1.4361399225890636,
+      "forward_ms": 1645.2808096073568,
+      "postprocess_ms": 0.5483003333210945,
+      "e2e_ms": 1647.271300200373,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 49
+    },
+    {
+      "preprocess_ms": 1.3424800708889961,
+      "forward_ms": 1668.4317300096154,
+      "postprocess_ms": 0.5423296242952347,
+      "e2e_ms": 1670.3305197879672,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 50
+    },
+    {
+      "preprocess_ms": 1.4684698544442654,
+      "forward_ms": 1752.9449500143528,
+      "postprocess_ms": 0.5410001613199711,
+      "e2e_ms": 1754.9598603509367,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 51
+    },
+    {
+      "preprocess_ms": 1.4332900755107403,
+      "forward_ms": 1660.0265400484204,
+      "postprocess_ms": 0.557740218937397,
+      "e2e_ms": 1662.0234996080399,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 52
+    },
+    {
+      "preprocess_ms": 1.3450398109853268,
+      "forward_ms": 1665.6482801772654,
+      "postprocess_ms": 0.5389200523495674,
+      "e2e_ms": 1667.5388398580253,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 53
+    },
+    {
+      "preprocess_ms": 1.3401899486780167,
+      "forward_ms": 1766.43742993474,
+      "postprocess_ms": 0.8693099953234196,
+      "e2e_ms": 1768.653430044651,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 54
+    },
+    {
+      "preprocess_ms": 1.3655899092555046,
+      "forward_ms": 1625.6661196239293,
+      "postprocess_ms": 0.6528599187731743,
+      "e2e_ms": 1627.6945997960865,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 55
+    },
+    {
+      "preprocess_ms": 2.0143897272646427,
+      "forward_ms": 1616.551490034908,
+      "postprocess_ms": 1.0546897538006306,
+      "e2e_ms": 1619.6298501454294,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 56
+    },
+    {
+      "preprocess_ms": 2.1320199593901634,
+      "forward_ms": 1652.9218698851764,
+      "postprocess_ms": 0.6318800151348114,
+      "e2e_ms": 1655.69215035066,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 57
+    },
+    {
+      "preprocess_ms": 1.3345698826014996,
+      "forward_ms": 1631.796249654144,
+      "postprocess_ms": 0.6410600617527962,
+      "e2e_ms": 1633.7847402319312,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 58
+    },
+    {
+      "preprocess_ms": 1.4536799862980843,
+      "forward_ms": 1641.3640300743282,
+      "postprocess_ms": 0.5338098853826523,
+      "e2e_ms": 1643.3569202199578,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 59
+    },
+    {
+      "preprocess_ms": 1.3225297443568707,
+      "forward_ms": 1636.5274200215936,
+      "postprocess_ms": 0.5133803933858871,
+      "e2e_ms": 1638.368859887123,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 60
+    },
+    {
+      "preprocess_ms": 1.414900179952383,
+      "forward_ms": 1655.5050499737263,
+      "postprocess_ms": 0.505959615111351,
+      "e2e_ms": 1657.431609928608,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 61
+    },
+    {
+      "preprocess_ms": 1.30920996889472,
+      "forward_ms": 1639.9602303281426,
+      "postprocess_ms": 0.5062296986579895,
+      "e2e_ms": 1641.7816397733986,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 62
+    },
+    {
+      "preprocess_ms": 1.3145501725375652,
+      "forward_ms": 1674.3321996182203,
+      "postprocess_ms": 0.6532296538352966,
+      "e2e_ms": 1676.3094901107252,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 63
+    },
+    {
+      "preprocess_ms": 1.8331101164221764,
+      "forward_ms": 1657.2776096872985,
+      "postprocess_ms": 0.689720269292593,
+      "e2e_ms": 1659.8090804181993,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 64
+    },
+    {
+      "preprocess_ms": 1.7177299596369267,
+      "forward_ms": 1624.7491803951561,
+      "postprocess_ms": 0.6144801154732704,
+      "e2e_ms": 1627.0898701623082,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 65
+    },
+    {
+      "preprocess_ms": 1.7087101005017757,
+      "forward_ms": 1635.3433700278401,
+      "postprocess_ms": 0.613420270383358,
+      "e2e_ms": 1637.6744802109897,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 66
+    },
+    {
+      "preprocess_ms": 1.7379801720380783,
+      "forward_ms": 1631.4181699417531,
+      "postprocess_ms": 0.6427103653550148,
+      "e2e_ms": 1633.806409779936,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 67
+    },
+    {
+      "preprocess_ms": 1.8130000680685043,
+      "forward_ms": 1667.7907803095877,
+      "postprocess_ms": 0.6312397308647633,
+      "e2e_ms": 1670.248200185597,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 68
+    },
+    {
+      "preprocess_ms": 1.8083397299051285,
+      "forward_ms": 1692.863560281694,
+      "postprocess_ms": 0.5464698188006878,
+      "e2e_ms": 1695.2325101010501,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 69
+    },
+    {
+      "preprocess_ms": 1.3879798352718353,
+      "forward_ms": 1631.8558799102902,
+      "postprocess_ms": 0.5012103356420994,
+      "e2e_ms": 1633.7505099363625,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 70
+    },
+    {
+      "preprocess_ms": 1.3819397427141666,
+      "forward_ms": 1663.287150207907,
+      "postprocess_ms": 0.5057700909674168,
+      "e2e_ms": 1665.1798696257174,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 71
+    },
+    {
+      "preprocess_ms": 1.3056900352239609,
+      "forward_ms": 1704.3979298323393,
+      "postprocess_ms": 0.5106297321617603,
+      "e2e_ms": 1706.2203199602664,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 72
+    },
+    {
+      "preprocess_ms": 1.3103396631777287,
+      "forward_ms": 1637.0827700011432,
+      "postprocess_ms": 0.5434900522232056,
+      "e2e_ms": 1638.9429201371968,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 73
+    },
+    {
+      "preprocess_ms": 1.3086902908980846,
+      "forward_ms": 1644.4923202507198,
+      "postprocess_ms": 0.76722027733922,
+      "e2e_ms": 1646.5739901177585,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 74
+    },
+    {
+      "preprocess_ms": 1.301680225878954,
+      "forward_ms": 1671.438009943813,
+      "postprocess_ms": 0.8550100028514862,
+      "e2e_ms": 1673.604090232402,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 75
+    },
+    {
+      "preprocess_ms": 1.766300294548273,
+      "forward_ms": 1600.6096797063947,
+      "postprocess_ms": 0.5264999344944954,
+      "e2e_ms": 1602.9086401686072,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 76
+    },
+    {
+      "preprocess_ms": 1.3474700972437859,
+      "forward_ms": 1654.0053100325167,
+      "postprocess_ms": 0.6506997160613537,
+      "e2e_ms": 1656.0124601237476,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 77
+    },
+    {
+      "preprocess_ms": 1.7759902402758598,
+      "forward_ms": 1727.437490131706,
+      "postprocess_ms": 0.5199997685849667,
+      "e2e_ms": 1729.7400101087987,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 78
+    },
+    {
+      "preprocess_ms": 1.3327901251614094,
+      "forward_ms": 1653.448789846152,
+      "postprocess_ms": 0.5385000258684158,
+      "e2e_ms": 1655.3261796943843,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 79
+    },
+    {
+      "preprocess_ms": 1.347359735518694,
+      "forward_ms": 1647.790000308305,
+      "postprocess_ms": 0.5416898056864738,
+      "e2e_ms": 1649.6891803108156,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 80
+    },
+    {
+      "preprocess_ms": 1.4189798384904861,
+      "forward_ms": 1646.7507700435817,
+      "postprocess_ms": 0.5265297368168831,
+      "e2e_ms": 1648.7063602544367,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 81
+    },
+    {
+      "preprocess_ms": 1.3693799264729023,
+      "forward_ms": 1655.127010308206,
+      "postprocess_ms": 0.5599400028586388,
+      "e2e_ms": 1657.0625398308039,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 82
+    },
+    {
+      "preprocess_ms": 1.5489398501813412,
+      "forward_ms": 1680.1072796806693,
+      "postprocess_ms": 0.5100201815366745,
+      "e2e_ms": 1682.1716399863362,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 83
+    },
+    {
+      "preprocess_ms": 1.3000499457120895,
+      "forward_ms": 1674.9068200588226,
+      "postprocess_ms": 0.5629598163068295,
+      "e2e_ms": 1676.7756300978363,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 84
+    },
+    {
+      "preprocess_ms": 1.3341298326849937,
+      "forward_ms": 1658.0438101664186,
+      "postprocess_ms": 0.8584898896515369,
+      "e2e_ms": 1660.2430897764862,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 85
+    },
+    {
+      "preprocess_ms": 1.325969584286213,
+      "forward_ms": 1661.795109976083,
+      "postprocess_ms": 0.5242503248155117,
+      "e2e_ms": 1663.6509001255035,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 86
+    },
+    {
+      "preprocess_ms": 1.3499599881470203,
+      "forward_ms": 1683.3719196729362,
+      "postprocess_ms": 0.658079981803894,
+      "e2e_ms": 1685.388999991119,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 87
+    },
+    {
+      "preprocess_ms": 2.116220071911812,
+      "forward_ms": 1637.9029899835587,
+      "postprocess_ms": 0.5079102702438831,
+      "e2e_ms": 1640.5342100188136,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 88
+    },
+    {
+      "preprocess_ms": 1.3445098884403706,
+      "forward_ms": 1653.996919747442,
+      "postprocess_ms": 0.5450798198580742,
+      "e2e_ms": 1655.8969598263502,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 89
+    },
+    {
+      "preprocess_ms": 1.44989974796772,
+      "forward_ms": 1680.1069900393486,
+      "postprocess_ms": 0.5260100588202477,
+      "e2e_ms": 1682.093860115856,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 90
+    },
+    {
+      "preprocess_ms": 1.3858899474143982,
+      "forward_ms": 1659.6440896391869,
+      "postprocess_ms": 0.5506798624992371,
+      "e2e_ms": 1661.5876099094748,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 91
+    },
+    {
+      "preprocess_ms": 1.3941898941993713,
+      "forward_ms": 1674.724139738828,
+      "postprocess_ms": 0.5302201025187969,
+      "e2e_ms": 1676.6539998352528,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 92
+    },
+    {
+      "preprocess_ms": 1.326030120253563,
+      "forward_ms": 1701.8577898852527,
+      "postprocess_ms": 0.6641298532485962,
+      "e2e_ms": 1703.8537696935236,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 93
+    },
+    {
+      "preprocess_ms": 1.3004499487578869,
+      "forward_ms": 1646.666780114174,
+      "postprocess_ms": 0.4983898252248764,
+      "e2e_ms": 1648.4706299379468,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 94
+    },
+    {
+      "preprocess_ms": 1.2740702368319035,
+      "forward_ms": 1665.7908600755036,
+      "postprocess_ms": 0.7146098650991917,
+      "e2e_ms": 1667.784859891981,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 95
+    },
+    {
+      "preprocess_ms": 1.301649957895279,
+      "forward_ms": 1656.1744301579893,
+      "postprocess_ms": 0.5775196477770805,
+      "e2e_ms": 1658.0585399642587,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 96
+    },
+    {
+      "preprocess_ms": 6.813529878854752,
+      "forward_ms": 1570.9094000048935,
+      "postprocess_ms": 0.5088699981570244,
+      "e2e_ms": 1578.2376700080931,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 97
+    },
+    {
+      "preprocess_ms": 1.3163397088646889,
+      "forward_ms": 1638.0311697721481,
+      "postprocess_ms": 0.49788039177656174,
+      "e2e_ms": 1639.8517899215221,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 98
+    },
+    {
+      "preprocess_ms": 1.305790152400732,
+      "forward_ms": 1655.112650245428,
+      "postprocess_ms": 0.5528903566300869,
+      "e2e_ms": 1656.9845099002123,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      },
+      "iteration": 99
+    }
+  ],
+  "warmup_records": [
+    {
+      "preprocess_ms": 2.3861597292125225,
+      "forward_ms": 9970.253699924797,
+      "postprocess_ms": 8.050409611314535,
+      "e2e_ms": 9980.70588009432,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      }
+    },
+    {
+      "preprocess_ms": 1.5828902833163738,
+      "forward_ms": 1643.9072699286044,
+      "postprocess_ms": 0.6286497227847576,
+      "e2e_ms": 1646.1269198916852,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      }
+    },
+    {
+      "preprocess_ms": 1.3569402508437634,
+      "forward_ms": 1650.252959690988,
+      "postprocess_ms": 0.7347301580011845,
+      "e2e_ms": 1652.3504499346018,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      }
+    },
+    {
+      "preprocess_ms": 1.3451799750328064,
+      "forward_ms": 1655.4981800727546,
+      "postprocess_ms": 0.7642898708581924,
+      "e2e_ms": 1657.6135600917041,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      }
+    },
+    {
+      "preprocess_ms": 1.3822098262608051,
+      "forward_ms": 1676.0659897699952,
+      "postprocess_ms": 0.5666199140250683,
+      "e2e_ms": 1678.0214100144804,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      }
+    },
+    {
+      "preprocess_ms": 1.3595200143754482,
+      "forward_ms": 1640.366829931736,
+      "postprocess_ms": 0.825630035251379,
+      "e2e_ms": 1642.5636899657547,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      }
+    },
+    {
+      "preprocess_ms": 1.4370395801961422,
+      "forward_ms": 1661.8876000866294,
+      "postprocess_ms": 1.0037599131464958,
+      "e2e_ms": 1664.3402599729598,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      }
+    },
+    {
+      "preprocess_ms": 1.3975296169519424,
+      "forward_ms": 1639.1162700019777,
+      "postprocess_ms": 0.5709496326744556,
+      "e2e_ms": 1641.0905299708247,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      }
+    },
+    {
+      "preprocess_ms": 1.442129723727703,
+      "forward_ms": 1653.9568095467985,
+      "postprocess_ms": 0.6265100091695786,
+      "e2e_ms": 1656.0317003168166,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      }
+    },
+    {
+      "preprocess_ms": 1.4342297799885273,
+      "forward_ms": 1668.4826598502696,
+      "postprocess_ms": 0.5803201347589493,
+      "e2e_ms": 1670.5034896731377,
+      "max_tokens": 169,
+      "candidate_count": 2,
+      "finite": true,
+      "output": {
+        "qid": "synthetic_active_credit_card",
+        "candidate_ids": [
+          "1",
+          "2"
+        ],
+        "logits": [
+          0.41960984468460083,
+          2.4864602088928223
+        ],
+        "probabilities": [
+          0.11236079037189484,
+          0.8876392245292664
+        ],
+        "prediction_index": 1,
+        "prediction": "2"
+      }
+    }
+  ],
+  "errors": [],
+  "config": {
+    "row_batch_size": 1,
+    "candidate_batch_size": 2,
+    "candidate_count": 2,
+    "max_length": 2048,
+    "qid": "synthetic_active_credit_card",
+    "request_source": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-9b/example_request.json",
+    "mha_fastpath": false,
+    "mode": "Eager",
+    "attention_implementation": "sdpa",
+    "backbone_dtype": "torch.bfloat16",
+    "head_dtype": "torch.float32",
+    "torch_num_threads": 4,
+    "torch_num_interop_threads": 4,
+    "sync_devices": [
+      "npu:0",
+      "npu:1",
+      "npu:2",
+      "npu:3"
+    ]
+  },
+  "parameter_devices": [
+    "meta",
+    "npu:0",
+    "npu:1",
+    "npu:2",
+    "npu:3"
+  ],
+  "head_device": "npu:3",
+  "backbone_dtypes": [
+    "torch.bfloat16",
+    "torch.float32"
+  ],
+  "head_dtype": "torch.float32",
+  "output_last": {
+    "qid": "synthetic_active_credit_card",
+    "candidate_ids": [
+      "1",
+      "2"
+    ],
+    "logits": [
+      0.41960984468460083,
+      2.4864602088928223
+    ],
+    "probabilities": [
+      0.11236079037189484,
+      0.8876392245292664
+    ],
+    "prediction_index": 1,
+    "prediction": "2"
+  }
+}

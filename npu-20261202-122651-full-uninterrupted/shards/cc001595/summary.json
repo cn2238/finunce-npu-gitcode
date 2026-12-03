@@ -1,0 +1,361 @@
+{
+  "kind": "consumer_credit_bounded_shard_v1",
+  "shard_name": "cc001595",
+  "households": 1000,
+  "logical_decisions": 2000,
+  "model_metadata": {
+    "model_kind": "external_model_prediction",
+    "checkpoint": "ya9919/sharp-421m-mlx / rlcd-2",
+    "model_revision": "consumer-credit-2m-rlcd-2",
+    "tokenizer_revision": "consumer-credit-2m-tokenizer",
+    "persona_revision": "consumer-credit-2m-20261013",
+    "seed": 20261013,
+    "option_order_policy": "preserve_prepared_order",
+    "inference_config": {
+      "backend": "torch laya Agent through torch_npu Ascend NPU",
+      "precision": "FP32",
+      "max_len": 2048,
+      "head_max_len": 1024,
+      "option_max_tokens": 192,
+      "complete_input_required": true,
+      "batch_size": 16,
+      "compile": false,
+      "cache_prompts": false,
+      "language": "en",
+      "calibration": "published per-option-count temperature",
+      "choice_policy": "argmax",
+      "probability_precision": "float64 softmax of original logits, unrounded",
+      "physical_gpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "npu_device": "npu:0 per service with ASCEND_RT_VISIBLE_DEVICES",
+      "model_service_adapter": "ops/npu_predict_http.py"
+    }
+  },
+  "import_coverage": {
+    "expected_prepared_requests": 2000,
+    "exported_requests": 2000,
+    "raw_result_lines": 2000,
+    "valid_scenario_choices": 2000,
+    "invalid_or_missing_scenarios": 0,
+    "error_count": 0,
+    "error_code_counts": {}
+  },
+  "prediction_coverage": {
+    "expected_scenarios": 2000,
+    "valid_choices": 2000,
+    "invalid_choices": 0,
+    "raw_prediction_lines": 2000,
+    "actual_prediction_calls": 0,
+    "monthly_model_calls": 0,
+    "error_count": 0
+  },
+  "expected_pairs": 1000,
+  "complete_pairs": 1000,
+  "excluded_pairs": 0,
+  "paired_aggregates": [
+    {
+      "pair_family": "credit_access",
+      "evaluation_split": "unassigned",
+      "weight_kind": "equal_weight_for_panel",
+      "expected_pair_count": 1000,
+      "complete_pair_count": 1000,
+      "excluded_pair_count": 0,
+      "expected_weight_sum": 1000.0,
+      "eligible_weight_sum": 1000.0,
+      "pair_coverage": 1.0,
+      "weighted_coverage_among_valid_weights": 1.0,
+      "weights_with_unknown_denominator_count": 0,
+      "independent_holdout_group_count": 1000,
+      "weight_formula": "weighted_mean = sum(pair_weight * (intervention - baseline)) / sum(eligible_pair_weight)",
+      "weighted_sum_interpretation": "Descriptive sum of weight times paired difference; a population total requires independently verified expansion weights.",
+      "synthetic_weights_are_population_weights": null,
+      "weighted_mean_deltas": {
+        "delta_consumption_shock_cents": -27634.947,
+        "delta_consumption_repayment_cents": -12284.934,
+        "delta_consumption_followup_cents": -4280.048,
+        "delta_consumption_total_cents": -44199.929,
+        "delta_essential_gap_cents": 1259.199,
+        "delta_optional_gap_cents": -74220.711,
+        "delta_new_borrow_cents": 0.0,
+        "delta_savings_use_cents": -46139.302,
+        "delta_old_default_count": 0.0,
+        "delta_new_default_count": 0.0,
+        "delta_old_ead_cents": -416.819,
+        "delta_new_ead_cents": 0.0,
+        "delta_old_loss_cents": -250.093,
+        "delta_new_loss_cents": 0.0,
+        "delta_final_old_debt_cents": 388.54,
+        "delta_final_new_debt_cents": 0.0,
+        "delta_final_cash_cents": 44588.469,
+        "delta_cash_exhausted": -0.024,
+        "delta_consumption_shock_per_month_cents": -9211.649000000001
+      },
+      "unweighted_mean_deltas": {
+        "delta_consumption_shock_cents": -27634.947,
+        "delta_consumption_repayment_cents": -12284.934,
+        "delta_consumption_followup_cents": -4280.048,
+        "delta_consumption_total_cents": -44199.929,
+        "delta_essential_gap_cents": 1259.199,
+        "delta_optional_gap_cents": -74220.711,
+        "delta_new_borrow_cents": 0.0,
+        "delta_savings_use_cents": -46139.302,
+        "delta_old_default_count": 0.0,
+        "delta_new_default_count": 0.0,
+        "delta_old_ead_cents": -416.819,
+        "delta_new_ead_cents": 0.0,
+        "delta_old_loss_cents": -250.093,
+        "delta_new_loss_cents": 0.0,
+        "delta_final_old_debt_cents": 388.54,
+        "delta_final_new_debt_cents": 0.0,
+        "delta_final_cash_cents": 44588.469,
+        "delta_cash_exhausted": -0.024,
+        "delta_consumption_shock_per_month_cents": -9211.649000000001
+      },
+      "weighted_sum_deltas": {
+        "delta_consumption_shock_cents": -27634947.0,
+        "delta_consumption_repayment_cents": -12284934.0,
+        "delta_consumption_followup_cents": -4280048.0,
+        "delta_consumption_total_cents": -44199929.0,
+        "delta_essential_gap_cents": 1259199.0,
+        "delta_optional_gap_cents": -74220711.0,
+        "delta_new_borrow_cents": 0.0,
+        "delta_savings_use_cents": -46139302.0,
+        "delta_old_default_count": 0.0,
+        "delta_new_default_count": 0.0,
+        "delta_old_ead_cents": -416819.0,
+        "delta_new_ead_cents": 0.0,
+        "delta_old_loss_cents": -250093.0,
+        "delta_new_loss_cents": 0.0,
+        "delta_final_old_debt_cents": 388540.0,
+        "delta_final_new_debt_cents": 0.0,
+        "delta_final_cash_cents": 44588469.0,
+        "delta_cash_exhausted": -24.0,
+        "delta_consumption_shock_per_month_cents": -9211649.000000002
+      },
+      "metric_coverage": {
+        "delta_consumption_shock_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_consumption_repayment_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_consumption_followup_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_consumption_total_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_essential_gap_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_optional_gap_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_new_borrow_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_savings_use_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_old_default_count": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_new_default_count": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_old_ead_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_new_ead_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_old_loss_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_new_loss_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_final_old_debt_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_final_new_debt_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_final_cash_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_cash_exhausted": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        },
+        "delta_consumption_shock_per_month_cents": {
+          "eligible_pair_count": 1000,
+          "unavailable_pair_count": 0,
+          "eligible_weight_sum": 1000.0
+        }
+      }
+    }
+  ],
+  "outcome_aggregates": [
+    {
+      "pair_family": "credit_access",
+      "variant": "baseline",
+      "evaluation_split": "unassigned",
+      "weight_kind": "equal_weight_for_panel",
+      "prediction_kind": "external_model_prediction",
+      "n": 1000,
+      "weight_sum": 1000.0,
+      "weighted_mean": {
+        "actual_consumption_shock_cents": 1608857.756,
+        "actual_consumption_repayment_cents": 5590250.643,
+        "actual_consumption_followup_cents": 1666958.337,
+        "actual_consumption_total_cents": 8866066.736,
+        "essential_gap_cents": 482989.693,
+        "optional_gap_cents": 120890.468,
+        "new_borrow_cents": 0.0,
+        "savings_use_cents": 395071.214,
+        "old_default_count": 0.031,
+        "new_default_count": 0.0,
+        "old_ead_cents": 1576702.123,
+        "new_ead_cents": 0.0,
+        "old_loss_cents": 946021.277,
+        "new_loss_cents": 0.0,
+        "final_old_debt_cents": 5089080.411,
+        "final_new_debt_cents": 0.0,
+        "final_cash_cents": 7266378.64
+      },
+      "weighted_cash_exhaustion_share": 0.183,
+      "cash_exhaustion_event_count": 2611
+    },
+    {
+      "pair_family": "credit_access",
+      "variant": "intervention",
+      "evaluation_split": "unassigned",
+      "weight_kind": "equal_weight_for_panel",
+      "prediction_kind": "external_model_prediction",
+      "n": 1000,
+      "weight_sum": 1000.0,
+      "weighted_mean": {
+        "actual_consumption_shock_cents": 1581222.809,
+        "actual_consumption_repayment_cents": 5577965.709,
+        "actual_consumption_followup_cents": 1662678.289,
+        "actual_consumption_total_cents": 8821866.807,
+        "essential_gap_cents": 484248.892,
+        "optional_gap_cents": 46669.757,
+        "new_borrow_cents": 0.0,
+        "savings_use_cents": 348931.912,
+        "old_default_count": 0.031,
+        "new_default_count": 0.0,
+        "old_ead_cents": 1576285.304,
+        "new_ead_cents": 0.0,
+        "old_loss_cents": 945771.184,
+        "new_loss_cents": 0.0,
+        "final_old_debt_cents": 5089468.951,
+        "final_new_debt_cents": 0.0,
+        "final_cash_cents": 7310967.109
+      },
+      "weighted_cash_exhaustion_share": 0.159,
+      "cash_exhaustion_event_count": 2207
+    }
+  ],
+  "choice_counts": {
+    "baseline": {
+      "C0": 539,
+      "C1": 461
+    },
+    "intervention": {
+      "C0": 612,
+      "C1": 388
+    }
+  },
+  "engine_usage_counts": {
+    "truncated_inputs": 0,
+    "state_tokens_dropped": 0,
+    "input_tokens": 2575187,
+    "output_tokens": 0
+  },
+  "actual_model_counts": {
+    "fin-laya-mlx-rlcd-2": 2000
+  },
+  "completed_accounting_results": 2000,
+  "accounting_failed_results": 0,
+  "error_code_counts": {},
+  "has_errors": false,
+  "archives": {
+    "predictions": {
+      "rows": 2000,
+      "bytes": 1194202,
+      "compression_complete": true,
+      "decompressed_records_verified": false
+    },
+    "choices": {
+      "rows": 2000,
+      "bytes": 80731,
+      "compression_complete": true,
+      "decompressed_records_verified": false
+    },
+    "outcomes": {
+      "rows": 2000,
+      "bytes": 616114,
+      "compression_complete": true,
+      "decompressed_records_verified": false
+    },
+    "pairs": {
+      "rows": 1000,
+      "bytes": 157167,
+      "compression_complete": true,
+      "decompressed_records_verified": false
+    },
+    "errors": {
+      "rows": 0,
+      "bytes": 45,
+      "compression_complete": true,
+      "decompressed_records_verified": false
+    }
+  },
+  "monthly_ledger_retained": false,
+  "interpretation": "Controlled financial simulation outcomes; not observed real household contracts or population default predictions."
+}

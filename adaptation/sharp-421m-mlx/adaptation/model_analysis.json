@@ -1,0 +1,162 @@
+{
+  "model_dir": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx",
+  "format": {
+    "format": "laya-mlx",
+    "format_version": 1,
+    "dtype": "float16"
+  },
+  "files": [
+    ".cache",
+    ".gitattributes",
+    "DECISION_TRAINING_ROUTES.png",
+    "LICENSE",
+    "Model_Card_EN.md",
+    "Model_Card_ZH.md",
+    "NOTICE",
+    "README.md",
+    "SHOCK_OVERVIEW.png",
+    "adaptation",
+    "encoder",
+    "evaluation_report.json",
+    "example_request.json",
+    "mlx_config.json",
+    "model.safetensors",
+    "paired_release_report.json",
+    "predict_example.py",
+    "reports",
+    "requirements.txt",
+    "rl_agent_config.json",
+    "tokenizer"
+  ],
+  "weights": {
+    "bytes": 842609215,
+    "sha256": "2f4f14cfa676fee5c10ddd5207df8b97de3e2dfb1789d61c9c204e68d35bf027",
+    "tensor_count": 206,
+    "dtypes": [
+      "torch.float16"
+    ],
+    "parameter_shapes_summary": {
+      "encoder_layers": 167,
+      "head": 24,
+      "scorer": 6,
+      "act_head": 4
+    }
+  },
+  "encoder_config": {
+    "architectures": [
+      "ModernBertForMaskedLM"
+    ],
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 50281,
+    "classifier_activation": "gelu",
+    "classifier_bias": false,
+    "classifier_dropout": 0.0,
+    "classifier_pooling": "mean",
+    "cls_token_id": 50281,
+    "decoder_bias": true,
+    "deterministic_flash_attn": false,
+    "dtype": "float32",
+    "embedding_dropout": 0.0,
+    "eos_token_id": 50282,
+    "global_attn_every_n_layers": 3,
+    "global_rope_theta": 160000.0,
+    "gradient_checkpointing": false,
+    "hidden_activation": "gelu",
+    "hidden_size": 1024,
+    "initializer_cutoff_factor": 2.0,
+    "initializer_range": 0.02,
+    "intermediate_size": 2624,
+    "layer_norm_eps": 1e-05,
+    "layer_types": [
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention"
+    ],
+    "local_attention": 128,
+    "local_rope_theta": 10000.0,
+    "max_position_embeddings": 8192,
+    "mlp_bias": false,
+    "mlp_dropout": 0.0,
+    "model_type": "modernbert",
+    "norm_bias": false,
+    "norm_eps": 1e-05,
+    "num_attention_heads": 16,
+    "num_hidden_layers": 28,
+    "pad_token_id": 50283,
+    "position_embedding_type": "absolute",
+    "repad_logits_with_grad": false,
+    "rope_parameters": {
+      "full_attention": {
+        "rope_theta": 160000.0,
+        "rope_type": "default"
+      },
+      "sliding_attention": {
+        "rope_theta": 10000.0,
+        "rope_type": "default"
+      }
+    },
+    "sep_token_id": 50282,
+    "sparse_pred_ignore_index": -100,
+    "sparse_prediction": false,
+    "transformers_version": "4.57.6",
+    "vocab_size": 50368
+  },
+  "rl_agent_config": {
+    "encoder": "answerdotai/ModernBERT-large",
+    "head_layers": 2,
+    "max_len": 512,
+    "head_max_len": 256,
+    "max_prefixes": 6,
+    "act_costs": {
+      "escalate": 0.5
+    },
+    "cost_wrong_act": 3.0,
+    "amp_dtype": "bf16",
+    "model_name": "fin-laya-mlx-6-rounds",
+    "temperature": [
+      1.0776201486587524,
+      1.0,
+      1.0
+    ],
+    "temperature_by_options": {
+      "choice:3-5": 1.0669360160827637,
+      "choice:2": 1.1027063131332397,
+      "choice:6-10": 1.0735206604003906,
+      "choice:11+": 1.1108461618423462
+    },
+    "fine_tuned": true
+  },
+  "tokenizer_files": [
+    "tokenizer/special_tokens_map.json",
+    "tokenizer/tokenizer.json",
+    "tokenizer/tokenizer_config.json"
+  ],
+  "mlx_inference_entry": "models/sharp-421m-mlx/predict_example.py",
+  "mlx_requirements": "git+https://github.com/mizorewww/laya-mlx.git@9f00d592fcf843753e6d3edd2eab63ec2b44f3c9\nmlx>=0.32.2,<0.33\nmlx-cuda-12; sys_platform == \"linux\"\nhuggingface_hub>=0.34\nnumpy>=1.26\n"
+}

@@ -1,0 +1,40 @@
+    PID USER     COMMAND         COMMAND
+3894684 root     codex           /host-model/corlorlight_models/userdata/lizibo/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server --listen unix:// --analytics-default-enabled --managed-daemon
+1055352 naie     codex           /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server --listen unix:// --analytics-default-enabled --managed-daemon
+2643130 naie     python3         /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 4 --duration 180
+2643133 naie     python3         /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 7 --duration 180
+2643132 naie     python3         /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 6 --duration 180
+2643135 naie     python3         /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 9 --duration 180
+1055768 naie     codex           /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server daemon pid-update-loop
+2537748 naie     MainThread      /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node --dns-result-order=ipv4first --inspect-port=0 --experimental-network-inspection /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+   1551 naie     python          /home/naie/jpt_python/bin/python /home/naie/jpt_python/lib/python3.12/site-packages/naie/file_synchronization/file_system_watcher.py /home/work/user-job-dir/app --log /home/naie/logs/sync/code_sync.log --record
+   1597 naie     java            java --add-opens java.base/javax.crypto.spec=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED -Xms128M -Xmx512M -jar /home/naie/sshd/naie_sshd_1.0_SNAPSHOT.jar -p 2222 -h 172.16.23.204 -o /home/naie/sshd_config -k /home/naie/.ssh/authorized_keys
+3895302 root     codex           /host-model/corlorlight_models/userdata/lizibo/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server daemon pid-update-loop
+2565491 naie     codex           /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.local/node/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/bin/codex --dangerously-bypass-approvals-and-sandbox
+2537654 naie     MainThread      /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=fileWatcher
+   1881 naie     jupyter-lab     /home/naie/jpt_python/bin/python3 /home/naie/jpt_python/bin/jupyter-lab --NotebookApp.token=
+2647972 naie     java            /home/naie/jre/bin/java --add-opens java.base/javax.crypto.spec=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED -cp /home/naie/GDEdecryptTool-1.0-jar-with-dependencies.jar com.huawei.softcomai.commons.utils.xms.DataEncryptionUtil decrypt U0pRUwIzZGI3MGZiOS02MjQ3LTQ3YjMtODk4NS1kN2EzM2I0Yzg0ZmIAAAAAAQAAADAAAiggsedfGAVaOaR0oACJqGKEyV+5dQ1n/VkBBV4isYHdTncqetURTXV71w7daOwcmLoF4AGZmzcBSN5U+kprnuA=
+2537578 naie     MainThread      /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/server-main.js --start-server --host 127.0.0.1 --port 0 --connection-token-file /tmp/cursor-remote-code.token.872dc2016dfe690b3bb081ac949e98ee --telemetry-level off --enable-remote-auto-shutdown --accept-server-license-terms
+ 398469 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+ 450702 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+ 493810 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+ 470420 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+ 501602 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+ 462230 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+ 530646 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+ 478926 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+ 376632 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+ 486188 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+ 411277 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+ 511368 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+ 518989 root     kerminal        /host-model/corlorlight_models/userdata/lizibo/kerminal
+2537760 naie     MainThread      /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=ptyHost --logsPath /home/naie/.cursor-server/data/logs/20261027T120737
+2537994 naie     MainThread      /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/extensions/markdown-language-features/dist/serverWorkerMain --node-ipc --clientProcessId=2537748
+3974868 naie     kerminal        kerminal -a never
+ 343722 naie     kerminal        kerminal -a never
+ 453160 naie     kerminal        kerminal -a never
+  92058 naie     kerminal        kerminal -a never
+3935248 naie     kerminal        kerminal -a never
+2574010 naie     MainThread      /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=2537748
+3890646 root     mihomo          /host-model/corlorlight_models/userdata/lizibo/vpn/mihomo -d /host-model/corlorlight_models/userdata/lizibo/vpn/config
+4142748 naie     MainThread      /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/multiplex-server/e0e6952a313d583840d50b387ab40c7bba7e66b79d95be1f22b3e7fc0706ae74.js 693cbee1-3b2b-4410-8629-fe721cc77d1b 0

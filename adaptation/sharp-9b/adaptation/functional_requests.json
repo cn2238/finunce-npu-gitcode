@@ -1,0 +1,114 @@
+[
+  {
+    "sample_id": "constructed-01",
+    "source_example_id": "example-01",
+    "state": {
+      "household_context": "Constructed functional test state; original respondent state is unavailable.",
+      "monthly_income": 8000,
+      "monthly_essential_spending": 4000,
+      "available_cash": 15000,
+      "has_credit_card": false,
+      "has_demand_deposit": true,
+      "has_stock_account": false,
+      "has_unmatured_time_deposit": false
+    },
+    "qid": "constructed_01",
+    "question": {
+      "instructions": "Does your household use credit cards? Exclude cards that have not been activated.",
+      "criteria": {
+        "1": "Yes",
+        "2": "No"
+      }
+    },
+    "candidate_ids": [
+      "1",
+      "2"
+    ],
+    "reference_choice": null,
+    "source_note": "Constructed state only; public QA reference is not used as a label."
+  },
+  {
+    "sample_id": "constructed-02",
+    "source_example_id": "example-02",
+    "state": {
+      "household_context": "Constructed functional test state; original respondent state is unavailable.",
+      "monthly_income": 12000,
+      "monthly_essential_spending": 5000,
+      "available_cash": 3000,
+      "has_credit_card": true,
+      "has_demand_deposit": false,
+      "has_stock_account": true,
+      "has_unmatured_time_deposit": false
+    },
+    "qid": "constructed_02",
+    "question": {
+      "instructions": "Does your household currently have a renminbi demand-deposit account?",
+      "criteria": {
+        "1": "Yes",
+        "2": "No"
+      }
+    },
+    "candidate_ids": [
+      "1",
+      "2"
+    ],
+    "reference_choice": null,
+    "source_note": "Constructed state only; public QA reference is not used as a label."
+  },
+  {
+    "sample_id": "constructed-03",
+    "source_example_id": "example-03",
+    "state": {
+      "household_context": "Constructed functional test state; original respondent state is unavailable.",
+      "monthly_income": 5000,
+      "monthly_essential_spending": 4500,
+      "available_cash": 800,
+      "has_credit_card": false,
+      "has_demand_deposit": false,
+      "has_stock_account": false,
+      "has_unmatured_time_deposit": true
+    },
+    "qid": "constructed_03",
+    "question": {
+      "instructions": "Does your household currently have a stock trading account?",
+      "criteria": {
+        "1": "Yes",
+        "2": "No"
+      }
+    },
+    "candidate_ids": [
+      "1",
+      "2"
+    ],
+    "reference_choice": null,
+    "source_note": "Constructed state only; public QA reference is not used as a label."
+  },
+  {
+    "sample_id": "constructed-04",
+    "source_example_id": "example-04",
+    "state": {
+      "household_context": "Constructed functional test state; original respondent state is unavailable.",
+      "monthly_income": 30000,
+      "monthly_essential_spending": 9000,
+      "available_cash": 50000,
+      "has_credit_card": true,
+      "has_demand_deposit": true,
+      "has_stock_account": true,
+      "has_unmatured_time_deposit": true
+    },
+    "qid": "constructed_04",
+    "question": {
+      "instructions": "Does your household currently have any renminbi time deposits that have not yet matured?",
+      "criteria": {
+        "1": "Yes",
+        "2": "No"
+      }
+    },
+    "candidate_ids": [
+      "1",
+      "2"
+    ],
+    "reference_choice": null,
+    "source_note": "Constructed state only; public QA reference is not used as a label."
+  }
+]

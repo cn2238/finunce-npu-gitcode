@@ -1,0 +1,43 @@
+{
+  "model": "sharp-322m-mlx",
+  "source_checkpoint": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-322m-mlx/model.safetensors",
+  "converted_checkpoint": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-322m-mlx/adaptation/converted_checkpoint/model.safetensors",
+  "device_requested": "cpu",
+  "device_resolved": "cpu",
+  "parameter_devices": [
+    "cpu"
+  ],
+  "parameter_dtype": "torch.float32",
+  "fast_path": false,
+  "compile": false,
+  "transformer_mha_fastpath": false,
+  "model_loading_time_ms": 27590.608810074627,
+  "single_inference_time_ms": 15167.123789899051,
+  "output": {
+    "model": "laya-rl-agent",
+    "answers": {
+      "decision01": {
+        "type": "choice",
+        "choice": "A",
+        "probabilities": {
+          "A": 0.388,
+          "B": 0.2893,
+          "C": 0.3227
+        },
+        "confidence": 0.0068,
+        "answer_confidence": 0.388,
+        "action": {
+          "act_probability": 1.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 103,
+      "output_tokens": 0,
+      "state_tokens": 48,
+      "state_tokens_dropped": 0,
+      "truncated": false,
+      "truncated_questions": []
+    }
+  }
+}

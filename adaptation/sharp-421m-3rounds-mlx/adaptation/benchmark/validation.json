@@ -1,0 +1,30 @@
+{
+  "model": "ya9919/sharp-421m-3rounds-mlx",
+  "revision": "39ab3086ddf9069bc0cc1e06c767bb9cfa18870f",
+  "source_sha256": "c1ec4644c3ad6bf938a6ce88d05113045592bc911b03f28ff4e98b50650f5c0f",
+  "converted_sha256": "af285e056a9b604fe806ce764eed9cdb721da63bd46166ce260374762f892cb5",
+  "source_tensor_count": 206,
+  "converted_tensor_count": 206,
+  "parameter_elements": 421293830,
+  "source_dtypes": [
+    "torch.float16"
+  ],
+  "converted_dtypes": [
+    "torch.float16"
+  ],
+  "source_all_finite": true,
+  "converted_all_finite": true,
+  "conversion_max_abs_diff": 0.0,
+  "conversion_mismatches": [],
+  "native_3rounds_max_abs_diff": 0.0,
+  "native_3rounds_mismatches": [],
+  "model_state_key_count": 206,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "strict_load": "passed (Agent construction and key sets complete)",
+  "loaded_parameter_devices": [
+    "cpu"
+  ],
+  "loaded_parameter_dtype": "torch.float32",
+  "identity": "MLX 3-rounds tensors are elementwise identical to native 3-rounds after key remapping"
+}

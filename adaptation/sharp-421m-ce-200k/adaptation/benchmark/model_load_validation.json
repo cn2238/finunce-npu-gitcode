@@ -1,0 +1,20 @@
+{
+  "model": "ya9919/sharp-421m-ce-200k",
+  "revision": "cac34f4da673f83ffd146ff30df605b27637a6f4",
+  "weights_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-ce-200k/model.safetensors",
+  "sha256": "60ab8aaa16653e9f2e1c99edf7dfe22aaed0afebdde5f5e7ef2512925d7f48aa",
+  "tensor_count": 206,
+  "parameter_elements": 421293830,
+  "storage_dtypes": [
+    "torch.float16"
+  ],
+  "all_storage_finite": true,
+  "model_state_keys": 206,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "strict_load": "passed (laya Agent uses self.model.load_state_dict(weights, strict=True))",
+  "loaded_parameter_devices": [
+    "cpu"
+  ],
+  "loaded_parameter_dtype": "torch.float32"
+}

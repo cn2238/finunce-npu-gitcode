@@ -1,0 +1,82 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 1580,
+    "sha256": "caf3ca02d5e883f643e939cbed54f94237f94c171797f0dfea5e25c7e33315b3"
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 14157,
+    "sha256": "1c40c8e331c50c2a206daed6d0f8229eee948fbcaf0039d7808cc857664b394c"
+  },
+  {
+    "path": "Model_Card_EN.md",
+    "bytes": 6296,
+    "sha256": "bd36928a5ac858bac69b2a06d844f8f90f0677226466558b1091d41018d6df0f"
+  },
+  {
+    "path": "Model_Card_ZH.md",
+    "bytes": 5627,
+    "sha256": "2c94d1111fe2bd1ce23fb526ea4def82a1a69635f5561d10207d7f2e5a8b646e"
+  },
+  {
+    "path": "NOTICE",
+    "bytes": 187,
+    "sha256": "3a1875fabb04b107105c3c4c19eb590d7f4959737e0cebc77b2de12a85267828"
+  },
+  {
+    "path": "README.md",
+    "bytes": 5946,
+    "sha256": "8b626181e51304835c03fe2e688107d4b0fae945feea19217ed9034a4b28752a"
+  },
+  {
+    "path": "encoder/config.json",
+    "bytes": 1973,
+    "sha256": "4e77bc88b6a00321ac44b5773f6b3e2fd2b31cd9e33cbd5fa3aec39fff48709a"
+  },
+  {
+    "path": "example_request.json",
+    "bytes": 600,
+    "sha256": "335b6e917f26b0e1f66e0930567e90ad512921af1927901294afd51cfc6b5de6"
+  },
+  {
+    "path": "model.safetensors",
+    "bytes": 643835524,
+    "sha256": "71961318b75c108cf03e243a7d24df28f938e36d1e4f042ea124c357ef52ba53"
+  },
+  {
+    "path": "predict_example.py",
+    "bytes": 1102,
+    "sha256": "8bc4fda234a8d8b375993e469d3008084f7cfb33a07dd1cbeb95a9cc9a3b47bb"
+  },
+  {
+    "path": "qa_examples.json",
+    "bytes": 1918,
+    "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 103,
+    "sha256": "0bc705a57060f25c2bd229dcd6c26d67bcbd3ab6365481a5812c85ee293f907b"
+  },
+  {
+    "path": "rl_agent_config.json",
+    "bytes": 483,
+    "sha256": "2179ce2cd38bd6e99dfc0897354b6b363e5e00fc21408a796fbf732f8a5d3edf"
+  },
+  {
+    "path": "tokenizer/special_tokens_map.json",
+    "bytes": 1032,
+    "sha256": "501906df38f65ffa6f7b77b8650448e1b95f2cc6eded074fec6213bf8c951be4"
+  },
+  {
+    "path": "tokenizer/tokenizer.json",
+    "bytes": 34363285,
+    "sha256": "dbba919c6e5e492bc22beb80abb64e6fcc7e8744dc696e8388b8c977767afa4b"
+  },
+  {
+    "path": "tokenizer/tokenizer_config.json",
+    "bytes": 46600,
+    "sha256": "537ca39e23e2cccc139c2066a312396647d8f57b7a6aa530773e00f699fff0d4"
+  }
+]

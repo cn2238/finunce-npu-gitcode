@@ -1,0 +1,21 @@
+{
+  "state": {
+    "household": {
+      "income_monthly": 5000,
+      "essential_spending": 3500,
+      "cash": 1500
+    },
+    "event": "A temporary expense reduces cash available this month."
+  },
+  "questions": {
+    "decision01": {
+      "type": "choice",
+      "instructions": "Choose the household discretionary spending plan for this month.",
+      "criteria": {
+        "A": "Spend 500 while maintaining essential spending.",
+        "B": "Spend 250 while maintaining essential spending.",
+        "C": "Defer discretionary spending while maintaining essential spending."
+      }
+    }
+  }
+}

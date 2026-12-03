@@ -1,0 +1,36 @@
+{
+  "worlds": [
+    "http://127.0.0.1:58131",
+    "http://127.0.0.1:36409",
+    "http://127.0.0.1:56205",
+    "http://127.0.0.1:48315",
+    "http://127.0.0.1:55743",
+    "http://127.0.0.1:47211",
+    "http://127.0.0.1:55459",
+    "http://127.0.0.1:46077"
+  ],
+  "world_sources": {
+    "http://127.0.0.1:58131": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/mas-state.retry.hsqDmX/lane-01/world-commit.sqlite3",
+    "http://127.0.0.1:36409": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/mas-state.retry.hsqDmX/lane-02/world-commit.sqlite3",
+    "http://127.0.0.1:56205": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/mas-state.retry.hsqDmX/lane-03/world-commit.sqlite3",
+    "http://127.0.0.1:48315": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/mas-state.retry.hsqDmX/lane-04/world-commit.sqlite3",
+    "http://127.0.0.1:55743": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/mas-state.retry.hsqDmX/lane-05/world-commit.sqlite3",
+    "http://127.0.0.1:47211": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/mas-state.retry.hsqDmX/lane-06/world-commit.sqlite3",
+    "http://127.0.0.1:55459": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/mas-state.retry.hsqDmX/lane-07/world-commit.sqlite3",
+    "http://127.0.0.1:46077": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/mas-state.retry.hsqDmX/lane-08/world-commit.sqlite3"
+  },
+  "token": "",
+  "launcher_pid": 40919,
+  "lane_pids": [
+    40922,
+    40923,
+    40924,
+    40925,
+    40926,
+    40927,
+    40928,
+    40929
+  ],
+  "state_root": "/SharePath/user-fenfenzhong/s2-mas-2m-reproduction/runs/npu-20261202-122651-full-uninterrupted/mas-state.retry.hsqDmX",
+  "config_origin": "lanes-retry.json after clean startup recovery"
+}

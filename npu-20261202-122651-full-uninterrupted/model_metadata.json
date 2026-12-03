@@ -1,0 +1,36 @@
+{
+  "model_kind": "external_model_prediction",
+  "checkpoint": "ya9919/sharp-421m-mlx / rlcd-2",
+  "model_revision": "consumer-credit-2m-rlcd-2",
+  "tokenizer_revision": "consumer-credit-2m-tokenizer",
+  "persona_revision": "consumer-credit-2m-20261013",
+  "seed": 20261013,
+  "option_order_policy": "preserve_prepared_order",
+  "inference_config": {
+    "backend": "torch laya Agent through torch_npu Ascend NPU",
+    "precision": "FP32",
+    "max_len": 2048,
+    "head_max_len": 1024,
+    "option_max_tokens": 192,
+    "complete_input_required": true,
+    "batch_size": 16,
+    "compile": false,
+    "cache_prompts": false,
+    "language": "en",
+    "calibration": "published per-option-count temperature",
+    "choice_policy": "argmax",
+    "probability_precision": "float64 softmax of original logits, unrounded",
+    "physical_gpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "npu_device": "npu:0 per service with ASCEND_RT_VISIBLE_DEVICES",
+    "model_service_adapter": "ops/npu_predict_http.py"
+  }
+}

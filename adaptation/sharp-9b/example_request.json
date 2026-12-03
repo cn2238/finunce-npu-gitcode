@@ -1,0 +1,20 @@
+{
+  "state": {
+    "household_context": "Constructed functional test state; original respondent state is unavailable in the public package.",
+    "monthly_income": 8000,
+    "monthly_essential_spending": 4000,
+    "available_cash": 15000,
+    "has_credit_card": false,
+    "has_demand_deposit": true,
+    "has_stock_account": false,
+    "has_unmatured_time_deposit": false
+  },
+  "qid": "synthetic_active_credit_card",
+  "question": {
+    "instructions": "Does your household use credit cards? Exclude cards that have not been activated.",
+    "criteria": {"1": "Yes", "2": "No"}
+  },
+  "candidate_ids": ["1", "2"],
+  "reference_choice": null,
+  "source_note": "Constructed state for functional and performance testing only; qa_examples.json omits the original household state and cannot provide a valid label for this request."
+}

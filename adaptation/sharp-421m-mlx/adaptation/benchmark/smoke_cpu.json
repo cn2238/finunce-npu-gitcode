@@ -1,0 +1,227 @@
+{
+  "model": "SHARP-421M-MLX",
+  "source_model_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx",
+  "checkpoint_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/converted_checkpoint",
+  "request_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/example_request.json",
+  "device_requested": "cpu",
+  "device_resolved": "cpu",
+  "precision": "FP32 runtime compute from FP16 MLX source",
+  "mode": "Eager",
+  "fast": false,
+  "compile": false,
+  "mha_fastpath_enabled": false,
+  "cpu_threads": 4,
+  "warmup_count": 1,
+  "formal_repeats": 2,
+  "model_loading_time_ms": 3143.441450316459,
+  "warmup_phase_samples": [
+    {
+      "phases": {
+        "preprocess_ms": 1.5955101698637009,
+        "forward_ms": 9060.74615009129,
+        "postprocess_ms": 1.3090400025248528,
+        "e2e_ms": 9063.660860061646
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "3",
+            "probabilities": {
+              "1": 0.2513,
+              "2": 0.3389,
+              "3": 0.4097
+            },
+            "confidence": 0.0175,
+            "answer_confidence": 0.4097,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    }
+  ],
+  "phase_metrics": {
+    "preprocess_ms": {
+      "mean_ms": 2.052765106782317,
+      "std_ms": 0.3932152793552117,
+      "p50_ms": 2.052765106782317,
+      "p95_ms": 2.3030057782307267,
+      "min_ms": 1.7747199162840843,
+      "max_ms": 2.33081029728055
+    },
+    "forward_ms": {
+      "mean_ms": 9086.690774885938,
+      "std_ms": 88.0882446354914,
+      "p50_ms": 9086.690774885938,
+      "p95_ms": 9142.749790498056,
+      "min_ms": 9024.402979761362,
+      "max_ms": 9148.978570010513
+    },
+    "postprocess_ms": {
+      "mean_ms": 0.6890699733048677,
+      "std_ms": 0.007523541731448576,
+      "p50_ms": 0.6890699733048677,
+      "p95_ms": 0.6938579259440303,
+      "min_ms": 0.6837500259280205,
+      "max_ms": 0.694389920681715
+    },
+    "e2e_ms": {
+      "mean_ms": 9089.445204939693,
+      "std_ms": 88.47599333688586,
+      "p50_ms": 9089.445204939693,
+      "p95_ms": 9145.750982314348,
+      "min_ms": 9026.883230078965,
+      "max_ms": 9152.007179800421
+    }
+  },
+  "formal_phase_samples": [
+    {
+      "phases": {
+        "preprocess_ms": 1.7747199162840843,
+        "forward_ms": 9024.402979761362,
+        "postprocess_ms": 0.694389920681715,
+        "e2e_ms": 9026.883230078965
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "3",
+            "probabilities": {
+              "1": 0.2513,
+              "2": 0.3389,
+              "3": 0.4097
+            },
+            "confidence": 0.0175,
+            "answer_confidence": 0.4097,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    },
+    {
+      "phases": {
+        "preprocess_ms": 2.33081029728055,
+        "forward_ms": 9148.978570010513,
+        "postprocess_ms": 0.6837500259280205,
+        "e2e_ms": 9152.007179800421
+      },
+      "checks": {
+        "result_finite": true,
+        "logits_finite": true,
+        "act_finite": true
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "3",
+            "probabilities": {
+              "1": 0.2513,
+              "2": 0.3389,
+              "3": 0.4097
+            },
+            "confidence": 0.0175,
+            "answer_confidence": 0.4097,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      }
+    }
+  ],
+  "correctness": {
+    "all_result_finite": true,
+    "all_logits_finite": true,
+    "all_act_finite": true,
+    "outputs_identical": true
+  },
+  "output_sha256": "6636d8fa5543ad32ce8894354aa70885e26a2faed4212ba110a7b33f03d0adbf",
+  "output": {
+    "model": "laya-rl-agent",
+    "answers": {
+      "decision01": {
+        "type": "choice",
+        "choice": "3",
+        "probabilities": {
+          "1": 0.2513,
+          "2": 0.3389,
+          "3": 0.4097
+        },
+        "confidence": 0.0175,
+        "answer_confidence": 0.4097,
+        "action": {
+          "act_probability": 1.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 81,
+      "output_tokens": 0,
+      "state_tokens": 32,
+      "state_tokens_dropped": 0,
+      "truncated": false,
+      "truncated_questions": []
+    }
+  },
+  "parameter_devices": [
+    "cpu"
+  ],
+  "parameter_dtype": "torch.float32",
+  "disk_before": {
+    "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/benchmark",
+    "total_bytes": 1099511627776000,
+    "used_bytes": 455851119218688,
+    "free_bytes": 643660508557312,
+    "free_gib": 599455.562007904
+  },
+  "disk_after": {
+    "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/benchmark",
+    "total_bytes": 1099511627776000,
+    "used_bytes": 455853874724864,
+    "free_bytes": 643657753051136,
+    "free_gib": 599452.9957427979
+  }
+}

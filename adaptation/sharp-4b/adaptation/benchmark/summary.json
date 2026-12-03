@@ -1,0 +1,1386 @@
+{
+  "model": "ya9919/sharp-4b",
+  "alias": "SHARP-4B／FinQ，LoRA-200k",
+  "package_revision": "b193be50a410cf63cf606a8e5c3281057cce9d09",
+  "method": "lora",
+  "protocol": {
+    "backbone": "BF16",
+    "decision_head": "FP32",
+    "normalized_feature": "FP32",
+    "attention": "SDPA",
+    "mode": "Eager",
+    "compile": false,
+    "mha_fastpath": false,
+    "warmup": 10,
+    "formal": 20,
+    "request_sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+    "candidate_count": 2,
+    "row_batch_size": 1,
+    "candidate_batch_size": 2,
+    "max_length": 2048
+  },
+  "topology": {
+    "cpu": "cpu, intra-op=4, inter-op=4",
+    "npu": "ASCEND_RT_VISIBLE_DEVICES=0,1; logical npu:0,npu:1; text layers split with selected CPU offload; visual CPU/meta offload",
+    "single_chip": "not attempted due persistent high HBM and prior head-only capacity evidence"
+  },
+  "cpu": {
+    "loading_ms": 7266.169599723071,
+    "formal_completed": 20,
+    "errors": [],
+    "stage_stats": {
+      "preprocess_ms": {
+        "count": 20,
+        "mean_ms": 1.6280814772471786,
+        "std_ms": 0.16348585777065464,
+        "p50_ms": 1.6333300154656172,
+        "p95_ms": 1.8761985935270786,
+        "min_ms": 1.4057098887860775,
+        "max_ms": 1.9561699591577053,
+        "total_ms": 32.56162954494357,
+        "throughput_req_per_s": 614.2198741127119
+      },
+      "forward_ms": {
+        "count": 20,
+        "mean_ms": 15389.858057512902,
+        "std_ms": 536.7428972316419,
+        "p50_ms": 15537.846814841032,
+        "p95_ms": 16001.875005220063,
+        "min_ms": 14086.336059961468,
+        "max_ms": 16029.171830043197,
+        "total_ms": 307797.16115025803,
+        "throughput_req_per_s": 0.06497785725267477
+      },
+      "postprocess_ms": {
+        "count": 20,
+        "mean_ms": 0.17456845380365849,
+        "std_ms": 0.018886556117982692,
+        "p50_ms": 0.17118477262556553,
+        "p95_ms": 0.20375617314130068,
+        "min_ms": 0.14862976968288422,
+        "max_ms": 0.21870015189051628,
+        "total_ms": 3.4913690760731697,
+        "throughput_req_per_s": 5728.411853408091
+      },
+      "e2e_ms": {
+        "count": 20,
+        "mean_ms": 15391.671514045447,
+        "std_ms": 536.7283877594649,
+        "p50_ms": 15539.588375017047,
+        "p95_ms": 16003.70822607074,
+        "min_ms": 14088.003830052912,
+        "max_ms": 16030.815260019153,
+        "total_ms": 307833.43028090894,
+        "throughput_req_per_s": 0.06497020152018346
+      }
+    },
+    "stability": {
+      "unique_choices": [
+        "2"
+      ],
+      "all_choices_same": true,
+      "all_finite": true,
+      "formal_count": 20,
+      "max_logit_drift_vs_first": 0.0,
+      "max_probability_drift_vs_first": 0.0
+    }
+  },
+  "npu": {
+    "loading_ms": 7629.9821198917925,
+    "formal_completed": 20,
+    "errors": [],
+    "stage_stats": {
+      "preprocess_ms": {
+        "count": 20,
+        "mean_ms": 1.6035894397646189,
+        "std_ms": 0.20186442424641882,
+        "p50_ms": 1.5618300531059504,
+        "p95_ms": 1.9440289586782455,
+        "min_ms": 1.3175900094211102,
+        "max_ms": 2.019059844315052,
+        "total_ms": 32.07178879529238,
+        "throughput_req_per_s": 623.6010135778794
+      },
+      "forward_ms": {
+        "count": 20,
+        "mean_ms": 1377.8249754570425,
+        "std_ms": 21.44423298829036,
+        "p50_ms": 1379.8272099811584,
+        "p95_ms": 1404.437025054358,
+        "min_ms": 1329.8974400386214,
+        "max_ms": 1405.1866699010134,
+        "total_ms": 27556.49950914085,
+        "throughput_req_per_s": 0.7257815889629138
+      },
+      "postprocess_ms": {
+        "count": 20,
+        "mean_ms": 0.6172796012833714,
+        "std_ms": 0.05515470099492565,
+        "p50_ms": 0.6051601376384497,
+        "p95_ms": 0.7053854642435908,
+        "min_ms": 0.5438602529466152,
+        "max_ms": 0.7626800797879696,
+        "total_ms": 12.345592025667429,
+        "throughput_req_per_s": 1620.0114144723455
+      },
+      "e2e_ms": {
+        "count": 20,
+        "mean_ms": 1380.0544844940305,
+        "std_ms": 21.425771385910192,
+        "p50_ms": 1382.1573499590158,
+        "p95_ms": 1407.0847055641934,
+        "min_ms": 1332.1866998448968,
+        "max_ms": 1407.2567601688206,
+        "total_ms": 27601.08968988061,
+        "throughput_req_per_s": 0.7246090724937068
+      }
+    },
+    "stability": {
+      "unique_choices": [
+        "2"
+      ],
+      "all_choices_same": true,
+      "all_finite": true,
+      "formal_count": 20,
+      "max_logit_drift_vs_first": 0.0,
+      "max_probability_drift_vs_first": 0.0
+    }
+  },
+  "speedup": {
+    "forward_mean_cpu_div_npu": 11.169675634895416,
+    "e2e_mean_cpu_div_npu": 11.152944819920279,
+    "throughput_npu_div_cpu": 11.152944819920279
+  },
+  "correctness": {
+    "comparison_rule": "same LoRA adapter and head, tokenizer, request states and candidate order; max absolute CPU/NPU differences; no reference labels because public QA states are omitted",
+    "samples": [
+      {
+        "sample_id": "constructed-01",
+        "source_example_id": "example-01",
+        "max_abs_logit_diff": 0.02437567710876465,
+        "max_abs_probability_diff": 0.003808319568634033,
+        "cpu_prediction": "2",
+        "npu_prediction": "2",
+        "choice_equal": true,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "cpu_probability_sum": 0.9999999403953552,
+        "npu_probability_sum": 1.0,
+        "token_length_equal": true,
+        "token_length": 165
+      },
+      {
+        "sample_id": "constructed-02",
+        "source_example_id": "example-02",
+        "max_abs_logit_diff": 0.01672077178955078,
+        "max_abs_probability_diff": 0.005942940711975098,
+        "cpu_prediction": "1",
+        "npu_prediction": "1",
+        "choice_equal": true,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "cpu_probability_sum": 1.0000000298023224,
+        "npu_probability_sum": 0.9999999701976776,
+        "token_length_equal": true,
+        "token_length": 164
+      },
+      {
+        "sample_id": "constructed-03",
+        "source_example_id": "example-03",
+        "max_abs_logit_diff": 0.014287590980529785,
+        "max_abs_probability_diff": 0.0002854466438293457,
+        "cpu_prediction": "2",
+        "npu_prediction": "2",
+        "choice_equal": true,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "cpu_probability_sum": 1.000000024214387,
+        "npu_probability_sum": 0.9999999888241291,
+        "token_length_equal": true,
+        "token_length": 158
+      },
+      {
+        "sample_id": "constructed-04",
+        "source_example_id": "example-04",
+        "max_abs_logit_diff": 0.0075424909591674805,
+        "max_abs_probability_diff": 0.0006594359874725342,
+        "cpu_prediction": "1",
+        "npu_prediction": "1",
+        "choice_equal": true,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "cpu_probability_sum": 1.0,
+        "npu_probability_sum": 0.9999999701976776,
+        "token_length_equal": true,
+        "token_length": 169
+      }
+    ],
+    "max_abs_logit_diff": 0.02437567710876465,
+    "max_abs_probability_diff": 0.005942940711975098,
+    "choice_match_rate": 1.0,
+    "all_choice_equal": true,
+    "all_finite": true,
+    "probability_sum_cpu": true,
+    "probability_sum_npu": true,
+    "reference_label_available": false,
+    "reference_label_note": "qa_examples.json has reference choices but omits original household states; constructed states are not assigned those labels."
+  },
+  "adapter_diagnostic": {
+    "cpu": "../adapter_diagnostic_cpu.json",
+    "npu": "../adapter_diagnostic_npu.json"
+  },
+  "profiling": {
+    "status": "passed",
+    "load_ms": 8522.415690124035,
+    "profile_elapsed_ms": 1448.3376001007855,
+    "output": {
+      "logits": [
+        0.28442642092704773,
+        2.0613279342651367
+      ],
+      "probabilities": [
+        0.14468616247177124,
+        0.8553138971328735
+      ],
+      "prediction": "2"
+    },
+    "max_tokens": 169,
+    "profile_dir": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-4b/adaptation/benchmark/profiling/l1_profile",
+    "visible_devices": "0,1",
+    "parameter_devices": [
+      "meta",
+      "npu:0",
+      "npu:1"
+    ],
+    "head_device": "npu:1",
+    "backbone_dtypes": [
+      "torch.bfloat16",
+      "torch.float32"
+    ],
+    "config": {
+      "level": "L1",
+      "sync_devices": [
+        "npu:0",
+        "npu:1"
+      ],
+      "activities": [
+        "CPU",
+        "NPU"
+      ],
+      "record_shapes": true,
+      "profile_memory": false,
+      "warmup_requests": 3,
+      "profiling_requests": 1,
+      "mha_fastpath": false
+    }
+  },
+  "profiling_analysis": {
+    "profile_dir": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-4b/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_4066898_20261028221724491_ascend_pt/ASCEND_PROFILER_OUTPUT",
+    "step": {
+      "rows": 2,
+      "per_device": {
+        "0": [
+          {
+            "Computing": 641524.3200000011,
+            "Communication(Not Overlapped)": 0.0,
+            "Overlapped": 0.0,
+            "Communication": 0.0,
+            "Free": 802401.240000008,
+            "Stage": 1443925.5,
+            "Bubble": 0.0,
+            "Preparing": 70311.5
+          }
+        ],
+        "1": [
+          {
+            "Computing": 379922.30500000087,
+            "Communication(Not Overlapped)": 0.0,
+            "Overlapped": 0.0,
+            "Communication": 0.0,
+            "Free": 311963.7190000004,
+            "Stage": 691885.75,
+            "Bubble": 0.0,
+            "Preparing": 825202.0
+          }
+        ]
+      },
+      "sum_computing_ms": 1021.446625000002,
+      "sum_stage_ms": 2135.81125,
+      "communication_ms": 0.0,
+      "preparing_ms": 895.5135,
+      "free_ms": 1114.3649590000084
+    },
+    "operator": {
+      "rows": 87,
+      "top": [
+        {
+          "name": "MatrixTriangularSolve",
+          "total_us": 945031.103,
+          "count": 48,
+          "total_ms": 945.031
+        },
+        {
+          "name": "MatMulV2",
+          "total_us": 18078.176,
+          "count": 553,
+          "total_ms": 18.078
+        },
+        {
+          "name": "Mul",
+          "total_us": 10486.292,
+          "count": 893,
+          "total_ms": 10.486
+        },
+        {
+          "name": "TransData",
+          "total_us": 5804.405,
+          "count": 96,
+          "total_ms": 5.804
+        },
+        {
+          "name": "Transpose",
+          "total_us": 5648.161,
+          "count": 312,
+          "total_ms": 5.648
+        },
+        {
+          "name": "Cast",
+          "total_us": 4353.893,
+          "count": 819,
+          "total_ms": 4.354
+        },
+        {
+          "name": "Add",
+          "total_us": 4293.093,
+          "count": 683,
+          "total_ms": 4.293
+        },
+        {
+          "name": "Slice",
+          "total_us": 4005.313,
+          "count": 504,
+          "total_ms": 4.005
+        },
+        {
+          "name": "BatchMatMulV2",
+          "total_us": 2976.843,
+          "count": 336,
+          "total_ms": 2.977
+        },
+        {
+          "name": "MemSet",
+          "total_us": 2030.771,
+          "count": 240,
+          "total_ms": 2.031
+        },
+        {
+          "name": "Pows",
+          "total_us": 1894.636,
+          "count": 105,
+          "total_ms": 1.895
+        },
+        {
+          "name": "ReduceMean",
+          "total_us": 1785.115,
+          "count": 105,
+          "total_ms": 1.785
+        },
+        {
+          "name": "PadV3",
+          "total_us": 1698.776,
+          "count": 120,
+          "total_ms": 1.699
+        },
+        {
+          "name": "Sub",
+          "total_us": 1527.651,
+          "count": 169,
+          "total_ms": 1.528
+        },
+        {
+          "name": "ViewCopy",
+          "total_us": 1384.965,
+          "count": 76,
+          "total_ms": 1.385
+        },
+        {
+          "name": "StridedSlice",
+          "total_us": 1166.811,
+          "count": 122,
+          "total_ms": 1.167
+        },
+        {
+          "name": "Conv2D",
+          "total_us": 1110.889,
+          "count": 24,
+          "total_ms": 1.111
+        },
+        {
+          "name": "Swish",
+          "total_us": 1058.027,
+          "count": 80,
+          "total_ms": 1.058
+        },
+        {
+          "name": "TensorMove",
+          "total_us": 869.506,
+          "count": 120,
+          "total_ms": 0.87
+        },
+        {
+          "name": "ReduceSum",
+          "total_us": 634.247,
+          "count": 50,
+          "total_ms": 0.634
+        },
+        {
+          "name": "RepeatInterleaveV2",
+          "total_us": 612.783,
+          "count": 48,
+          "total_ms": 0.613
+        },
+        {
+          "name": "MaskedFill",
+          "total_us": 598.285,
+          "count": 24,
+          "total_ms": 0.598
+        },
+        {
+          "name": "AsStrided",
+          "total_us": 575.764,
+          "count": 58,
+          "total_ms": 0.576
+        },
+        {
+          "name": "Cumsum",
+          "total_us": 552.365,
+          "count": 24,
+          "total_ms": 0.552
+        },
+        {
+          "name": "Exp",
+          "total_us": 416.622,
+          "count": 144,
+          "total_ms": 0.417
+        },
+        {
+          "name": "Eye",
+          "total_us": 416.523,
+          "count": 48,
+          "total_ms": 0.417
+        },
+        {
+          "name": "Triu",
+          "total_us": 389.442,
+          "count": 32,
+          "total_ms": 0.389
+        },
+        {
+          "name": "FlashAttentionScore",
+          "total_us": 366.703,
+          "count": 8,
+          "total_ms": 0.367
+        },
+        {
+          "name": "ZerosLike",
+          "total_us": 348.523,
+          "count": 48,
+          "total_ms": 0.349
+        },
+        {
+          "name": "Rsqrt",
+          "total_us": 304.621,
+          "count": 153,
+          "total_ms": 0.305
+        },
+        {
+          "name": "OnesLike",
+          "total_us": 252.062,
+          "count": 80,
+          "total_ms": 0.252
+        },
+        {
+          "name": "ConcatD",
+          "total_us": 164.461,
+          "count": 34,
+          "total_ms": 0.164
+        },
+        {
+          "name": "Sigmoid",
+          "total_us": 158.821,
+          "count": 32,
+          "total_ms": 0.159
+        },
+        {
+          "name": "Neg",
+          "total_us": 155.581,
+          "count": 40,
+          "total_ms": 0.156
+        },
+        {
+          "name": "BroadcastTo",
+          "total_us": 116.761,
+          "count": 62,
+          "total_ms": 0.117
+        },
+        {
+          "name": "SoftplusV2",
+          "total_us": 97.022,
+          "count": 24,
+          "total_ms": 0.097
+        },
+        {
+          "name": "Range",
+          "total_us": 15.72,
+          "count": 2,
+          "total_ms": 0.016
+        },
+        {
+          "name": "GatherV2",
+          "total_us": 14.34,
+          "count": 1,
+          "total_ms": 0.014
+        },
+        {
+          "name": "LpNormV2",
+          "total_us": 7.94,
+          "count": 1,
+          "total_ms": 0.008
+        },
+        {
+          "name": "Index",
+          "total_us": 7.641,
+          "count": 1,
+          "total_ms": 0.008
+        }
+      ],
+      "matrix_triangular_solve": {
+        "count": 48,
+        "total_ms": 945.0311030000001,
+        "devices": {
+          "0": {
+            "count": 30,
+            "total_ms": 593.5783,
+            "core_type": "AI_CPU"
+          },
+          "1": {
+            "count": 18,
+            "total_ms": 351.452803,
+            "core_type": "AI_CPU"
+          }
+        }
+      }
+    },
+    "kernel": {
+      "rows": 6329,
+      "top": [
+        {
+          "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+          "total_us": 945031.102,
+          "count": 48,
+          "total_ms": 945.031
+        },
+        {
+          "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+          "total_us": 18078.172,
+          "count": 553,
+          "total_ms": 18.078
+        },
+        {
+          "name": "aclnnMul_MulAiCore_Mul",
+          "total_us": 8564.775,
+          "count": 667,
+          "total_ms": 8.565
+        },
+        {
+          "name": "aclnnInplaceCopy_CastAiCore_Cast",
+          "total_us": 4349.597,
+          "count": 816,
+          "total_ms": 4.35
+        },
+        {
+          "name": "aclnnConvolution_TransDataFzToDst_TransData",
+          "total_us": 3961.431,
+          "count": 24,
+          "total_ms": 3.961
+        },
+        {
+          "name": "aclnnAdd_AddAiCore_Add",
+          "total_us": 3273.742,
+          "count": 400,
+          "total_ms": 3.274
+        },
+        {
+          "name": "aclnnMatmul_BatchMatMulNd_BatchMatMulV2",
+          "total_us": 2976.842,
+          "count": 336,
+          "total_ms": 2.977
+        },
+        {
+          "name": "aclnnPowTensorScalar_PowsAiCore_Pows",
+          "total_us": 1894.636,
+          "count": 105,
+          "total_ms": 1.895
+        },
+        {
+          "name": "aclnnMean_ReduceMeanAiCore_ReduceMean",
+          "total_us": 1785.114,
+          "count": 105,
+          "total_ms": 1.785
+        },
+        {
+          "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+          "total_us": 1748.911,
+          "count": 104,
+          "total_ms": 1.749
+        },
+        {
+          "name": "aclnnConstantPadNd_PadV3AiCore_PadV3",
+          "total_us": 1698.778,
+          "count": 120,
+          "total_ms": 1.699
+        },
+        {
+          "name": "aclnnMatmul_SliceAiCore_Slice",
+          "total_us": 1691.93,
+          "count": 288,
+          "total_ms": 1.692
+        },
+        {
+          "name": "aclnnSub_SubAiCore_Sub",
+          "total_us": 1434.394,
+          "count": 120,
+          "total_ms": 1.434
+        },
+        {
+          "name": "aclnnMuls_MulAiCore_Mul",
+          "total_us": 1337.592,
+          "count": 178,
+          "total_ms": 1.338
+        },
+        {
+          "name": "aclnnConvolution_TransData_TransData",
+          "total_us": 1306.01,
+          "count": 48,
+          "total_ms": 1.306
+        },
+        {
+          "name": "aclnnConvolution_Conv2dWithFlag_Conv2D",
+          "total_us": 1110.889,
+          "count": 24,
+          "total_ms": 1.111
+        },
+        {
+          "name": "aclnnMatmul_TransposeAiCore_Transpose",
+          "total_us": 1094.149,
+          "count": 72,
+          "total_ms": 1.094
+        },
+        {
+          "name": "aclnnSilu_SiluAiCore_Swish",
+          "total_us": 1058.028,
+          "count": 80,
+          "total_ms": 1.058
+        },
+        {
+          "name": "aclnnConstantPadNd_PadV3AiCore_MemSet",
+          "total_us": 956.784,
+          "count": 120,
+          "total_ms": 0.957
+        },
+        {
+          "name": "aclnnRepeatInterleaveIntWithDim_TransposeAiCore_Transpose",
+          "total_us": 894.368,
+          "count": 48,
+          "total_ms": 0.894
+        },
+        {
+          "name": "aclnnConvolution_TransposeAiCore_Transpose",
+          "total_us": 880.488,
+          "count": 24,
+          "total_ms": 0.88
+        },
+        {
+          "name": "aclnnSilu_SliceAiCore_Slice",
+          "total_us": 786.145,
+          "count": 24,
+          "total_ms": 0.786
+        },
+        {
+          "name": "aclnnInplaceCopy_ViewCopyAiCore_ViewCopy",
+          "total_us": 750.886,
+          "count": 72,
+          "total_ms": 0.751
+        },
+        {
+          "name": "aclnnMul_StridedSliceAiCore_StridedSlice",
+          "total_us": 699.746,
+          "count": 72,
+          "total_ms": 0.7
+        },
+        {
+          "name": "aclnnReduceSum_ReduceSumOpAiCore_ReduceSum",
+          "total_us": 634.248,
+          "count": 50,
+          "total_ms": 0.634
+        },
+        {
+          "name": "aclnnInplaceCopy_ViewCopyAiCpu_ViewCopy",
+          "total_us": 634.08,
+          "count": 4,
+          "total_ms": 0.634
+        },
+        {
+          "name": "aclnnRepeatInterleaveIntWithDim_RepeatInterleaveV2_RepeatInterleaveV2",
+          "total_us": 612.781,
+          "count": 48,
+          "total_ms": 0.613
+        },
+        {
+          "name": "aclnnInplaceCopy_TensorMoveAiCore_TensorMove",
+          "total_us": 607.745,
+          "count": 72,
+          "total_ms": 0.608
+        },
+        {
+          "name": "aclnnInplaceMaskedFillScalar_MaskedFillAiCore_MaskedFill",
+          "total_us": 598.285,
+          "count": 24,
+          "total_ms": 0.598
+        },
+        {
+          "name": "aclnnSub_SliceAiCore_Slice",
+          "total_us": 584.685,
+          "count": 72,
+          "total_ms": 0.585
+        },
+        {
+          "name": "aclnnTriangularSolve_MulAiCore_Mul",
+          "total_us": 583.921,
+          "count": 48,
+          "total_ms": 0.584
+        },
+        {
+          "name": "aclnnTriangularSolve_AddAiCore_Add",
+          "total_us": 568.165,
+          "count": 48,
+          "total_ms": 0.568
+        },
+        {
+          "name": "aclnnCumsum_CumsumAiCore_Cumsum",
+          "total_us": 552.364,
+          "count": 24,
+          "total_ms": 0.552
+        },
+        {
+          "name": "aclnnConvolution_TransDataToFzWithoutGroup_TransData",
+          "total_us": 536.964,
+          "count": 24,
+          "total_ms": 0.537
+        },
+        {
+          "name": "aclnnTriangularSolve_EyeAiCore_MemSet",
+          "total_us": 465.587,
+          "count": 48,
+          "total_ms": 0.466
+        },
+        {
+          "name": "aclnnInplaceCopy_SliceAiCore_Slice",
+          "total_us": 457.002,
+          "count": 40,
+          "total_ms": 0.457
+        },
+        {
+          "name": "aclnnAdds_AddAiCore_Add",
+          "total_us": 451.181,
+          "count": 235,
+          "total_ms": 0.451
+        },
+        {
+          "name": "aclnnExp_ExpAiCore_Exp",
+          "total_us": 416.622,
+          "count": 144,
+          "total_ms": 0.417
+        },
+        {
+          "name": "aclnnTriangularSolve_EyeAiCore_Eye",
+          "total_us": 416.523,
+          "count": 48,
+          "total_ms": 0.417
+        },
+        {
+          "name": "aclnnTriu_Triu_Triu",
+          "total_us": 389.443,
+          "count": 32,
+          "total_ms": 0.389
+        }
+      ],
+      "matrix_triangular_kernel": [
+        {
+          "name": "aclnnTriangularSolve_TriangularSolveAiCPU_MatrixTriangularSolve",
+          "total_us": 945031.102,
+          "count": 48,
+          "total_ms": 945.031
+        }
+      ]
+    },
+    "api": {
+      "rows": 75,
+      "total_calls": 29723,
+      "top": [
+        {
+          "name": "aclrtSynchronizeStream",
+          "total_us": 763748.03,
+          "count": 187,
+          "total_ms": 763.748
+        },
+        {
+          "name": "aclrtMemcpy",
+          "total_us": 257590.2,
+          "count": 190,
+          "total_ms": 257.59
+        },
+        {
+          "name": "aclrtSetDevice",
+          "total_us": 122360.67,
+          "count": 5768,
+          "total_ms": 122.361
+        },
+        {
+          "name": "launch",
+          "total_us": 47428.78,
+          "count": 6329,
+          "total_ms": 47.429
+        },
+        {
+          "name": "aclrtLaunchKernelWithHostArgs",
+          "total_us": 39103.7,
+          "count": 6317,
+          "total_ms": 39.104
+        },
+        {
+          "name": "aclrtFree",
+          "total_us": 16614.23,
+          "count": 114,
+          "total_ms": 16.614
+        },
+        {
+          "name": "aclnnMatmul",
+          "total_us": 11830.07,
+          "count": 889,
+          "total_ms": 11.83
+        },
+        {
+          "name": "aclnnInplaceCopy",
+          "total_us": 10606.54,
+          "count": 980,
+          "total_ms": 10.607
+        },
+        {
+          "name": "aclnnTriangularSolve",
+          "total_us": 8012.85,
+          "count": 48,
+          "total_ms": 8.013
+        },
+        {
+          "name": "aclnnMul",
+          "total_us": 6995.1,
+          "count": 667,
+          "total_ms": 6.995
+        },
+        {
+          "name": "aclnnExp",
+          "total_us": 6837.39,
+          "count": 144,
+          "total_ms": 6.837
+        },
+        {
+          "name": "aclrtStreamWaitEvent",
+          "total_us": 5271.58,
+          "count": 88,
+          "total_ms": 5.272
+        },
+        {
+          "name": "aclnnAdd",
+          "total_us": 3863.82,
+          "count": 400,
+          "total_ms": 3.864
+        },
+        {
+          "name": "aclnnConstantPadNd",
+          "total_us": 2403.05,
+          "count": 120,
+          "total_ms": 2.403
+        },
+        {
+          "name": "aclrtGetStreamAttribute",
+          "total_us": 2356.69,
+          "count": 4660,
+          "total_ms": 2.357
+        },
+        {
+          "name": "aclrtSynchronizeDeviceWithTimeout",
+          "total_us": 2332.51,
+          "count": 371,
+          "total_ms": 2.333
+        },
+        {
+          "name": "aclnnAdds",
+          "total_us": 2271.91,
+          "count": 235,
+          "total_ms": 2.272
+        },
+        {
+          "name": "aclnnTriangularSolveGetWorkspaceSize",
+          "total_us": 1953.03,
+          "count": 48,
+          "total_ms": 1.953
+        },
+        {
+          "name": "aclnnSub",
+          "total_us": 1901.7,
+          "count": 120,
+          "total_ms": 1.902
+        },
+        {
+          "name": "aclnnMuls",
+          "total_us": 1760.92,
+          "count": 178,
+          "total_ms": 1.761
+        },
+        {
+          "name": "aclnnRepeatInterleaveIntWithDim",
+          "total_us": 1491.75,
+          "count": 48,
+          "total_ms": 1.492
+        },
+        {
+          "name": "aclnnMean",
+          "total_us": 1397.01,
+          "count": 105,
+          "total_ms": 1.397
+        },
+        {
+          "name": "aclnnRsqrt",
+          "total_us": 1366.25,
+          "count": 153,
+          "total_ms": 1.366
+        },
+        {
+          "name": "aclnnConvolution",
+          "total_us": 1339.07,
+          "count": 24,
+          "total_ms": 1.339
+        },
+        {
+          "name": "aclnnPowTensorScalar",
+          "total_us": 1066.91,
+          "count": 105,
+          "total_ms": 1.067
+        },
+        {
+          "name": "aclnnSilu",
+          "total_us": 952.99,
+          "count": 80,
+          "total_ms": 0.953
+        },
+        {
+          "name": "aclopCompileAndExecute",
+          "total_us": 899.6,
+          "count": 12,
+          "total_ms": 0.9
+        },
+        {
+          "name": "OnesLike_Tiling",
+          "total_us": 757.7,
+          "count": 48,
+          "total_ms": 0.758
+        },
+        {
+          "name": "aclnnCat",
+          "total_us": 738.48,
+          "count": 35,
+          "total_ms": 0.738
+        },
+        {
+          "name": "aclnnReduceSum",
+          "total_us": 661.62,
+          "count": 50,
+          "total_ms": 0.662
+        },
+        {
+          "name": "aclnnNeg",
+          "total_us": 660.73,
+          "count": 40,
+          "total_ms": 0.661
+        },
+        {
+          "name": "aclrtRecordEvent",
+          "total_us": 509.11,
+          "count": 88,
+          "total_ms": 0.509
+        },
+        {
+          "name": "aclnnInplaceZero",
+          "total_us": 451.85,
+          "count": 48,
+          "total_ms": 0.452
+        },
+        {
+          "name": "aclnnCumsum",
+          "total_us": 392.37,
+          "count": 24,
+          "total_ms": 0.392
+        },
+        {
+          "name": "aclnnSigmoid",
+          "total_us": 304.08,
+          "count": 32,
+          "total_ms": 0.304
+        },
+        {
+          "name": "aclnnInplaceOne",
+          "total_us": 301.66,
+          "count": 32,
+          "total_ms": 0.302
+        },
+        {
+          "name": "aclnnTriu",
+          "total_us": 297.19,
+          "count": 32,
+          "total_ms": 0.297
+        },
+        {
+          "name": "Sub_Tiling",
+          "total_us": 283.73,
+          "count": 48,
+          "total_ms": 0.284
+        },
+        {
+          "name": "aclnnInplaceMaskedFillScalar",
+          "total_us": 260.98,
+          "count": 24,
+          "total_ms": 0.261
+        },
+        {
+          "name": "Mul_Tiling",
+          "total_us": 244.1,
+          "count": 48,
+          "total_ms": 0.244
+        }
+      ],
+      "kernel_launch_ms": 86.53247999999999,
+      "matmul_ms": 11.83007,
+      "synchronize_ms": 766.1052199999999
+    },
+    "fallback": {
+      "total_events": 335571,
+      "cpu_op_types": 79,
+      "npu_op_types": 131,
+      "d2h_count": 0,
+      "h2d_count": 0,
+      "fallback_ops": [],
+      "suspected_fallback_ops": [],
+      "fallback_evidence": {},
+      "compute_on_npu": [
+        "add",
+        "all",
+        "argmax",
+        "as_strided",
+        "cat",
+        "chunk",
+        "clamp_min",
+        "constant_pad_nd",
+        "convolution",
+        "copy",
+        "cos",
+        "cumsum",
+        "div",
+        "embedding",
+        "empty_like",
+        "empty_strided",
+        "eq",
+        "exp",
+        "expand_as",
+        "fill",
+        "index",
+        "lift_fresh",
+        "linalg_solve_triangular",
+        "linalg_vector_norm",
+        "local_scalar_dense",
+        "masked_fill",
+        "matmul",
+        "max",
+        "mean",
+        "mul",
+        "neg",
+        "pad",
+        "pow",
+        "repeat_interleave",
+        "reshape_alias",
+        "resolve_conj",
+        "resolve_neg",
+        "result_type",
+        "rsqrt",
+        "set",
+        "sigmoid",
+        "silu",
+        "sin",
+        "softmax",
+        "softplus",
+        "split",
+        "split_with_sizes",
+        "sub",
+        "sum",
+        "t",
+        "to_copy",
+        "triu",
+        "type_as",
+        "unsafe_view",
+        "zero",
+        "zeros_like"
+      ],
+      "dispatch_on_cpu": [
+        "conv1d",
+        "linear",
+        "scaled_dot_product_attention"
+      ],
+      "lightweight_on_cpu": [
+        "alias",
+        "arange",
+        "clone",
+        "contiguous",
+        "detach",
+        "empty",
+        "expand",
+        "is_nonzero",
+        "item",
+        "narrow",
+        "ones",
+        "reshape",
+        "select",
+        "slice",
+        "squeeze",
+        "to",
+        "transpose",
+        "unsqueeze",
+        "view",
+        "zeros"
+      ],
+      "has_fallback": false,
+      "fallback_confidence": "none",
+      "fallback_applicable": false,
+      "has_data_transfer": false,
+      "npu_ops": 11073,
+      "cpu_ops": 18130,
+      "fallback_ratio": 0.0,
+      "fallback_invocations": 0,
+      "top_cpu_ops": [
+        [
+          "to",
+          2858
+        ],
+        [
+          "as_strided",
+          2000
+        ],
+        [
+          "copy",
+          1389
+        ],
+        [
+          "to_copy",
+          1225
+        ],
+        [
+          "empty_strided",
+          1177
+        ],
+        [
+          "transpose",
+          897
+        ],
+        [
+          "matmul",
+          889
+        ],
+        [
+          "mul",
+          845
+        ],
+        [
+          "add",
+          635
+        ],
+        [
+          "t",
+          553
+        ]
+      ],
+      "_file": "models/sharp-4b/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_4066898_20261028221724491_ascend_pt/ASCEND_PROFILER_OUTPUT/trace_view.json"
+    }
+  },
+  "trace_analysis": {
+    "total_events": 335571,
+    "cpu_op_types": 79,
+    "npu_op_types": 131,
+    "d2h_count": 0,
+    "h2d_count": 0,
+    "fallback_ops": [],
+    "suspected_fallback_ops": [],
+    "fallback_evidence": {},
+    "compute_on_npu": [
+      "add",
+      "all",
+      "argmax",
+      "as_strided",
+      "cat",
+      "chunk",
+      "clamp_min",
+      "constant_pad_nd",
+      "convolution",
+      "copy",
+      "cos",
+      "cumsum",
+      "div",
+      "embedding",
+      "empty_like",
+      "empty_strided",
+      "eq",
+      "exp",
+      "expand_as",
+      "fill",
+      "index",
+      "lift_fresh",
+      "linalg_solve_triangular",
+      "linalg_vector_norm",
+      "local_scalar_dense",
+      "masked_fill",
+      "matmul",
+      "max",
+      "mean",
+      "mul",
+      "neg",
+      "pad",
+      "pow",
+      "repeat_interleave",
+      "reshape_alias",
+      "resolve_conj",
+      "resolve_neg",
+      "result_type",
+      "rsqrt",
+      "set",
+      "sigmoid",
+      "silu",
+      "sin",
+      "softmax",
+      "softplus",
+      "split",
+      "split_with_sizes",
+      "sub",
+      "sum",
+      "t",
+      "to_copy",
+      "triu",
+      "type_as",
+      "unsafe_view",
+      "zero",
+      "zeros_like"
+    ],
+    "dispatch_on_cpu": [
+      "conv1d",
+      "linear",
+      "scaled_dot_product_attention"
+    ],
+    "lightweight_on_cpu": [
+      "alias",
+      "arange",
+      "clone",
+      "contiguous",
+      "detach",
+      "empty",
+      "expand",
+      "is_nonzero",
+      "item",
+      "narrow",
+      "ones",
+      "reshape",
+      "select",
+      "slice",
+      "squeeze",
+      "to",
+      "transpose",
+      "unsqueeze",
+      "view",
+      "zeros"
+    ],
+    "has_fallback": false,
+    "fallback_confidence": "none",
+    "fallback_applicable": false,
+    "has_data_transfer": false,
+    "npu_ops": 11073,
+    "cpu_ops": 18130,
+    "fallback_ratio": 0.0,
+    "fallback_invocations": 0,
+    "top_cpu_ops": [
+      [
+        "to",
+        2858
+      ],
+      [
+        "as_strided",
+        2000
+      ],
+      [
+        "copy",
+        1389
+      ],
+      [
+        "to_copy",
+        1225
+      ],
+      [
+        "empty_strided",
+        1177
+      ],
+      [
+        "transpose",
+        897
+      ],
+      [
+        "matmul",
+        889
+      ],
+      [
+        "mul",
+        845
+      ],
+      [
+        "add",
+        635
+      ],
+      [
+        "t",
+        553
+      ]
+    ],
+    "_file": "models/sharp-4b/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_4066898_20261028221724491_ascend_pt/ASCEND_PROFILER_OUTPUT/trace_view.json"
+  },
+  "historical_references": {
+    "sharp_4b_head_50k": {
+      "cpu_e2e_ms": 15106.811583098024,
+      "npu_e2e_ms": 1012.2161088883877,
+      "formal": 100
+    },
+    "sharp_4b_head_200k": {
+      "cpu_e2e_ms": 14966.016,
+      "npu_e2e_ms": 1014.58,
+      "formal": 100
+    },
+    "sharp_4b_lora_50k": {
+      "cpu_e2e_ms": 14932.271,
+      "npu_e2e_ms": 1609.511,
+      "formal": 100
+    }
+  }
+}

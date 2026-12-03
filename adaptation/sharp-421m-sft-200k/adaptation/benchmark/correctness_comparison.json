@@ -1,0 +1,152 @@
+{
+  "model": "ya9919/sharp-421m-sft-200k",
+  "revision": "e911ddb292bf94fedfddf24af40a1f8192b714c2",
+  "requests": [
+    {
+      "index": 0,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.0016999999999999793,
+      "cpu": {
+        "type": "choice",
+        "choice": "1",
+        "probabilities": {
+          "1": 0.3495,
+          "2": 0.3314,
+          "3": 0.3191
+        },
+        "confidence": 0.0006,
+        "answer_confidence": 0.3495,
+        "action": {
+          "act_probability": 1.0
+        }
+      },
+      "npu": {
+        "type": "choice",
+        "choice": "1",
+        "probabilities": {
+          "1": 0.3508,
+          "2": 0.3318,
+          "3": 0.3174
+        },
+        "confidence": 0.0008,
+        "answer_confidence": 0.3508,
+        "action": {
+          "act_probability": 1.0
+        }
+      }
+    },
+    {
+      "index": 1,
+      "cpu_choice": "C",
+      "npu_choice": "C",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.0040000000000000036,
+      "cpu": {
+        "type": "choice",
+        "choice": "C",
+        "probabilities": {
+          "A": 0.2584,
+          "B": 0.2906,
+          "C": 0.451
+        },
+        "confidence": 0.0279,
+        "answer_confidence": 0.451,
+        "action": {
+          "act_probability": 1.0
+        }
+      },
+      "npu": {
+        "type": "choice",
+        "choice": "C",
+        "probabilities": {
+          "A": 0.2544,
+          "B": 0.2906,
+          "C": 0.455
+        },
+        "confidence": 0.03,
+        "answer_confidence": 0.455,
+        "action": {
+          "act_probability": 1.0
+        }
+      }
+    },
+    {
+      "index": 2,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.006200000000000011,
+      "cpu": {
+        "type": "choice",
+        "choice": "1",
+        "probabilities": {
+          "1": 0.3783,
+          "2": 0.2416,
+          "3": 0.2353,
+          "4": 0.1449
+        },
+        "confidence": 0.0397,
+        "answer_confidence": 0.3783,
+        "action": {
+          "act_probability": 1.0
+        }
+      },
+      "npu": {
+        "type": "choice",
+        "choice": "1",
+        "probabilities": {
+          "1": 0.3788,
+          "2": 0.2468,
+          "3": 0.2291,
+          "4": 0.1452
+        },
+        "confidence": 0.04,
+        "answer_confidence": 0.3788,
+        "action": {
+          "act_probability": 1.0
+        }
+      }
+    },
+    {
+      "index": 3,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.004499999999999976,
+      "cpu": {
+        "type": "choice",
+        "choice": "1",
+        "probabilities": {
+          "1": 0.5988,
+          "2": 0.2385,
+          "3": 0.1627
+        },
+        "confidence": 0.1403,
+        "answer_confidence": 0.5988,
+        "action": {
+          "act_probability": 1.0
+        }
+      },
+      "npu": {
+        "type": "choice",
+        "choice": "1",
+        "probabilities": {
+          "1": 0.6019,
+          "2": 0.234,
+          "3": 0.1641
+        },
+        "confidence": 0.1425,
+        "answer_confidence": 0.6019,
+        "action": {
+          "act_probability": 1.0
+        }
+      }
+    }
+  ],
+  "choice_match_count": 4,
+  "finite_cpu": true,
+  "finite_npu": true,
+  "numerical_acceptance": "误差已测量，数值验收尚未判定（无模型级阈值）"
+}

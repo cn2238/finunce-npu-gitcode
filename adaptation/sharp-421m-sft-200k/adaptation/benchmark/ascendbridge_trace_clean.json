@@ -1,0 +1,146 @@
+{
+  "total_events": 38525,
+  "cpu_op_types": 79,
+  "npu_op_types": 101,
+  "d2h_count": 0,
+  "h2d_count": 3,
+  "fallback_ops": [],
+  "suspected_fallback_ops": [],
+  "fallback_evidence": {},
+  "compute_on_npu": [
+    "abs",
+    "add",
+    "addmm",
+    "all",
+    "as_strided",
+    "bitwise_not",
+    "cat",
+    "chunk",
+    "clamp",
+    "clamp_min",
+    "copy",
+    "cos",
+    "div",
+    "dropout",
+    "embedding",
+    "empty_like",
+    "empty_strided",
+    "eq",
+    "fill",
+    "flatten",
+    "gather",
+    "gelu",
+    "is_pinned",
+    "isneginf",
+    "layernorm",
+    "le",
+    "lift_fresh",
+    "local_scalar_dense",
+    "log",
+    "logical_not",
+    "masked_fill",
+    "matmul",
+    "mul",
+    "neg",
+    "numpy_t",
+    "pin_memory",
+    "relu",
+    "resize",
+    "resolve_conj",
+    "resolve_neg",
+    "safe_softmax",
+    "scalar_tensor",
+    "scaled_dot_product_attention_math",
+    "set",
+    "sin",
+    "softmax",
+    "split",
+    "stack",
+    "sub",
+    "sum",
+    "t",
+    "to_copy",
+    "topk",
+    "unbind",
+    "unflatten",
+    "unsafe_view",
+    "where",
+    "zero",
+    "zeros_like"
+  ],
+  "dispatch_on_cpu": [
+    "linear",
+    "scaled_dot_product_attention"
+  ],
+  "lightweight_on_cpu": [
+    "arange",
+    "clone",
+    "contiguous",
+    "detach",
+    "empty",
+    "expand",
+    "full",
+    "item",
+    "narrow",
+    "permute",
+    "select",
+    "slice",
+    "squeeze",
+    "to",
+    "transpose",
+    "unsqueeze",
+    "view",
+    "zeros"
+  ],
+  "has_fallback": false,
+  "fallback_confidence": "none",
+  "fallback_applicable": false,
+  "has_data_transfer": true,
+  "npu_ops": 3765,
+  "cpu_ops": 6016,
+  "fallback_ratio": 0.0,
+  "fallback_invocations": 0,
+  "top_cpu_ops": [
+    [
+      "as_strided",
+      716
+    ],
+    [
+      "to",
+      599
+    ],
+    [
+      "copy",
+      516
+    ],
+    [
+      "empty_strided",
+      480
+    ],
+    [
+      "to_copy",
+      478
+    ],
+    [
+      "linear",
+      256
+    ],
+    [
+      "mul",
+      253
+    ],
+    [
+      "transpose",
+      248
+    ],
+    [
+      "matmul",
+      196
+    ],
+    [
+      "layernorm",
+      186
+    ]
+  ],
+  "_file": "models/sharp-421m-sft-200k/adaptation/benchmark/profiling/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_147353_20261029105239543_ascend_pt/ASCEND_PROFILER_OUTPUT/trace_view.json"
+}

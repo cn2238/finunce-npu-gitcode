@@ -1,0 +1,234 @@
+{
+  "source_dir": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_2171941_20261030154923556_ascend_pt/ASCEND_PROFILER_OUTPUT",
+  "detected_files": [
+    "api_statistic.csv",
+    "step_trace_time.csv",
+    "op_statistic.csv",
+    "kernel_details.csv",
+    "trace_view.json",
+    "analysis.db"
+  ],
+  "missing_inputs": [],
+  "step_summary": {
+    "step_count": 1,
+    "total_time_ms": 103.141,
+    "avg_time_ms": 103.141,
+    "compute_time_ms": 19.0179,
+    "communication_time_ms": 0.0
+  },
+  "api_summary": {
+    "row_count": 54,
+    "total_api_calls": 7586,
+    "top_by_total_time": [
+      {
+        "name": "launch",
+        "count": 2175,
+        "total_time_ms": 17.3688,
+        "avg_time_ms": 0.008
+      },
+      {
+        "name": "aclrtLaunchKernelWithHostArgs",
+        "count": 2175,
+        "total_time_ms": 13.8466,
+        "avg_time_ms": 0.0064
+      },
+      {
+        "name": "aclnnInplaceCopy",
+        "count": 501,
+        "total_time_ms": 6.6481,
+        "avg_time_ms": 0.0133
+      },
+      {
+        "name": "aclnnMatmul",
+        "count": 196,
+        "total_time_ms": 2.9291,
+        "avg_time_ms": 0.0149
+      },
+      {
+        "name": "aclnnCat",
+        "count": 85,
+        "total_time_ms": 2.8306,
+        "avg_time_ms": 0.0333
+      },
+      {
+        "name": "aclnnMul",
+        "count": 141,
+        "total_time_ms": 2.5148,
+        "avg_time_ms": 0.0178
+      },
+      {
+        "name": "aclnnNeg",
+        "count": 57,
+        "total_time_ms": 2.0852,
+        "avg_time_ms": 0.0366
+      },
+      {
+        "name": "aclnnMuls",
+        "count": 112,
+        "total_time_ms": 1.574,
+        "avg_time_ms": 0.0141
+      },
+      {
+        "name": "aclnnAdd",
+        "count": 117,
+        "total_time_ms": 1.5015,
+        "avg_time_ms": 0.0128
+      },
+      {
+        "name": "aclnnLayerNorm",
+        "count": 62,
+        "total_time_ms": 1.1574,
+        "avg_time_ms": 0.0187
+      }
+    ]
+  },
+  "op_summary": {
+    "row_count": 37,
+    "total_api_calls": 2175,
+    "top_by_total_time": [
+      {
+        "name": "Transpose",
+        "count": 291,
+        "total_time_ms": 5.0011,
+        "avg_time_ms": 0.0172
+      },
+      {
+        "name": "Cast",
+        "count": 492,
+        "total_time_ms": 3.7015,
+        "avg_time_ms": 0.0075
+      },
+      {
+        "name": "Mul",
+        "count": 281,
+        "total_time_ms": 1.8074,
+        "avg_time_ms": 0.0064
+      },
+      {
+        "name": "MatMulV2",
+        "count": 128,
+        "total_time_ms": 1.2045,
+        "avg_time_ms": 0.0094
+      },
+      {
+        "name": "Add",
+        "count": 145,
+        "total_time_ms": 1.0431,
+        "avg_time_ms": 0.0072
+      },
+      {
+        "name": "LayerNormV3",
+        "count": 62,
+        "total_time_ms": 1.0367,
+        "avg_time_ms": 0.0167
+      },
+      {
+        "name": "SoftmaxV2",
+        "count": 30,
+        "total_time_ms": 0.8652,
+        "avg_time_ms": 0.0288
+      },
+      {
+        "name": "SelectV2",
+        "count": 28,
+        "total_time_ms": 0.6507,
+        "avg_time_ms": 0.0232
+      },
+      {
+        "name": "Slice",
+        "count": 168,
+        "total_time_ms": 0.612,
+        "avg_time_ms": 0.0036
+      },
+      {
+        "name": "AsStrided",
+        "count": 84,
+        "total_time_ms": 0.505,
+        "avg_time_ms": 0.006
+      }
+    ]
+  },
+  "kernel_summary": {
+    "row_count": 2175,
+    "top_by_total_time": [
+      {
+        "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+        "step": "0",
+        "input_shape": "\"16,81,64;3\"",
+        "total_time_ms": 0.0351
+      },
+      {
+        "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+        "step": "0",
+        "input_shape": "\"16,81,64;3\"",
+        "total_time_ms": 0.0349
+      },
+      {
+        "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+        "step": "0",
+        "input_shape": "\"16,81,64;3\"",
+        "total_time_ms": 0.0347
+      },
+      {
+        "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+        "step": "0",
+        "input_shape": "\"16,81,64;3\"",
+        "total_time_ms": 0.0347
+      },
+      {
+        "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+        "step": "0",
+        "input_shape": "\"16,81,64;3\"",
+        "total_time_ms": 0.0347
+      },
+      {
+        "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+        "step": "0",
+        "input_shape": "\"16,81,64;3\"",
+        "total_time_ms": 0.0334
+      },
+      {
+        "name": "aclnnInplaceCopy_CastAiCore_Cast",
+        "step": "0",
+        "input_shape": "\"5248,1024\"",
+        "total_time_ms": 0.0331
+      },
+      {
+        "name": "aclnnInplaceCopy_CastAiCore_Cast",
+        "step": "0",
+        "input_shape": "\"5248,1024\"",
+        "total_time_ms": 0.0331
+      },
+      {
+        "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+        "step": "0",
+        "input_shape": "\"16,81,64;3\"",
+        "total_time_ms": 0.033
+      },
+      {
+        "name": "aclnnInplaceCopy_CastAiCore_Cast",
+        "step": "0",
+        "input_shape": "\"5248,1024\"",
+        "total_time_ms": 0.0326
+      }
+    ]
+  },
+  "cluster_db": {
+    "db_path": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_2171941_20261030154923556_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db",
+    "tables": [
+      "StepTraceTime"
+    ],
+    "npu_op_summary": {
+      "row_count": 0,
+      "total_calls": 0,
+      "top_by_total_time": []
+    },
+    "warnings": [
+      "Could not find operator table in analysis.db. Tables: StepTraceTime"
+    ]
+  },
+  "warnings": [
+    "Could not find operator table in analysis.db. Tables: StepTraceTime"
+  ],
+  "_source_dir": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_2171941_20261030154923556_ascend_pt/ASCEND_PROFILER_OUTPUT"
+}

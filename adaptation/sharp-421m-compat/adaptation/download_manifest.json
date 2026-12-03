@@ -1,0 +1,109 @@
+{
+  "model": "ya9919/sharp-421m-compat",
+  "revision": "efeafff28ec6c9ece32b995cfee8ba1522ad5622",
+  "download_endpoint": "https://hf-mirror.com",
+  "downloaded_at_utc": "2026-10-30T08:50:08.835487+00:00",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 1581,
+      "sha256": "7881879f067ec310aacd9b89ba38a151ad018875345d986df35dcc53762b0b73"
+    },
+    {
+      "path": "LICENSE",
+      "size": 14157,
+      "sha256": "1c40c8e331c50c2a206daed6d0f8229eee948fbcaf0039d7808cc857664b394c"
+    },
+    {
+      "path": "Model_Card_EN.md",
+      "size": 6145,
+      "sha256": "10ebd2a9d7a86b1d82849ad737824495dd52449d8745c2cc4d6c13d35d23b0da"
+    },
+    {
+      "path": "Model_Card_ZH.md",
+      "size": 5503,
+      "sha256": "0d9cb2d43c45301bfb70c57ab0311b96f3a42f52af4afeb820482baadcddc476"
+    },
+    {
+      "path": "NOTICE",
+      "size": 118,
+      "sha256": "b2d42c3e8cae6ce611635408d9a155f1675b99e480e8d41306e63920a15b68e9"
+    },
+    {
+      "path": "README.md",
+      "size": 5795,
+      "sha256": "5db1aabe9e0802fd74536d2dc202387f5bf8a3b4db7d8b078baa9d2856220665"
+    },
+    {
+      "path": "encoder/config.json",
+      "size": 2117,
+      "sha256": "5c887ce4335a901d15b8024f5ead2d0744eb18439da011511df5ae8f7cbf862a"
+    },
+    {
+      "path": "evaluation_report.json",
+      "size": 1380,
+      "sha256": "bbd69278e8f981d119f7090031032ef4bf0ea2f8faf75c0a789293963219976a"
+    },
+    {
+      "path": "example_request.json",
+      "size": 520,
+      "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f"
+    },
+    {
+      "path": "model.safetensors",
+      "size": 842609220,
+      "sha256": "5b8cda43c63beaccf014e12845f6205d74e78695abfe60839ef41491b2fdebe9"
+    },
+    {
+      "path": "paired_release_report.json",
+      "size": 3599,
+      "sha256": "b7e9cc8720d55989528e4a5d13eb0c45ab8646113d55461c6dfe5f53fa09b921"
+    },
+    {
+      "path": "predict_example.py",
+      "size": 979,
+      "sha256": "1088516d883dd06e988d4d39659acf24cfd853f4670a6e3eb791d8f2e6bfb733"
+    },
+    {
+      "path": "qa_examples.json",
+      "size": 1918,
+      "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29"
+    },
+    {
+      "path": "reports/PAPER_RESULTS.csv",
+      "size": 1078,
+      "sha256": "6234979343ef79f5dca6dff200f17f8d51918b31e0a702cfc62e6165f0ea1f3b"
+    },
+    {
+      "path": "reports/PAPER_RESULTS.md",
+      "size": 2608,
+      "sha256": "7c5a5e321838cf10d2d44e6cc7590ce5ca72c5a895281e8f108e2a05a8f4c9bc"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 121,
+      "sha256": "9a521a8831b95741b302acda9f803137766ab1aaef48ec83aaf6f47920a81d0b"
+    },
+    {
+      "path": "rl_agent_config.json",
+      "size": 520,
+      "sha256": "95d16a6c16178d19221d451f06a9168c818dc5b9bd101961373628b282b0087b"
+    },
+    {
+      "path": "tokenizer/special_tokens_map.json",
+      "size": 694,
+      "sha256": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049"
+    },
+    {
+      "path": "tokenizer/tokenizer.json",
+      "size": 3583325,
+      "sha256": "0b3214f8efe1327290428b84e5d344ff3f2442686c1b89fb7b42c13a79ce6779"
+    },
+    {
+      "path": "tokenizer/tokenizer_config.json",
+      "size": 20947,
+      "sha256": "cb1155f9777c2f144153285ce2a34300439fc66db54c3121a87e097a973ca980"
+    }
+  ],
+  "complete_snapshot": true
+}

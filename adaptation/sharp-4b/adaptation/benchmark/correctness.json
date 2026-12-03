@@ -1,0 +1,97 @@
+{
+  "comparison_rule": "same LoRA adapter and head, tokenizer, request states and candidate order; max absolute CPU/NPU differences; no reference labels because public QA states are omitted",
+  "samples": [
+    {
+      "sample_id": "constructed-01",
+      "source_example_id": "example-01",
+      "max_abs_logit_diff": 0.02437567710876465,
+      "max_abs_probability_diff": 0.003808319568634033,
+      "cpu_prediction": "2",
+      "npu_prediction": "2",
+      "choice_equal": true,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "cpu_probability_sum": 0.9999999403953552,
+      "npu_probability_sum": 1.0,
+      "token_length_equal": true,
+      "token_length": 165
+    },
+    {
+      "sample_id": "constructed-02",
+      "source_example_id": "example-02",
+      "max_abs_logit_diff": 0.01672077178955078,
+      "max_abs_probability_diff": 0.005942940711975098,
+      "cpu_prediction": "1",
+      "npu_prediction": "1",
+      "choice_equal": true,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "cpu_probability_sum": 1.0000000298023224,
+      "npu_probability_sum": 0.9999999701976776,
+      "token_length_equal": true,
+      "token_length": 164
+    },
+    {
+      "sample_id": "constructed-03",
+      "source_example_id": "example-03",
+      "max_abs_logit_diff": 0.014287590980529785,
+      "max_abs_probability_diff": 0.0002854466438293457,
+      "cpu_prediction": "2",
+      "npu_prediction": "2",
+      "choice_equal": true,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "cpu_probability_sum": 1.000000024214387,
+      "npu_probability_sum": 0.9999999888241291,
+      "token_length_equal": true,
+      "token_length": 158
+    },
+    {
+      "sample_id": "constructed-04",
+      "source_example_id": "example-04",
+      "max_abs_logit_diff": 0.0075424909591674805,
+      "max_abs_probability_diff": 0.0006594359874725342,
+      "cpu_prediction": "1",
+      "npu_prediction": "1",
+      "choice_equal": true,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "cpu_probability_sum": 1.0,
+      "npu_probability_sum": 0.9999999701976776,
+      "token_length_equal": true,
+      "token_length": 169
+    }
+  ],
+  "max_abs_logit_diff": 0.02437567710876465,
+  "max_abs_probability_diff": 0.005942940711975098,
+  "choice_match_rate": 1.0,
+  "all_choice_equal": true,
+  "all_finite": true,
+  "probability_sum_cpu": true,
+  "probability_sum_npu": true,
+  "reference_label_available": false,
+  "reference_label_note": "qa_examples.json has reference choices but omits original household states; constructed states are not assigned those labels.",
+  "formal_repeat_stability": {
+    "cpu": {
+      "unique_choices": [
+        "2"
+      ],
+      "all_choices_same": true,
+      "all_finite": true,
+      "formal_count": 20,
+      "max_logit_drift_vs_first": 0.0,
+      "max_probability_drift_vs_first": 0.0
+    },
+    "npu": {
+      "unique_choices": [
+        "2"
+      ],
+      "all_choices_same": true,
+      "all_finite": true,
+      "formal_count": 20,
+      "max_logit_drift_vs_first": 0.0,
+      "max_probability_drift_vs_first": 0.0
+    }
+  },
+  "numeric_rule": "No universal tolerance was assumed from prior model; report max absolute CPU/NPU differences and require finite outputs, probability sum within 1e-5, token length equality, and choice equality."
+}

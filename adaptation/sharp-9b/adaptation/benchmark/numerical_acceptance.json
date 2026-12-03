@@ -1,0 +1,20 @@
+{
+  "created_before_cpu_npu_comparison": true,
+  "reference": "Independent CPU process, official full predict, BF16 backbone / PEFT default FP32 adapter / FP32 normalized feature and head, same pinned files and candidate order",
+  "comparison": "Independent NPU process with identical precision protocol; Eager SDPA, no chat template or truncation",
+  "hard_conditions": {
+    "all_logits_probabilities_features_finite": true,
+    "probability_sum_absolute_tolerance": 0.00001,
+    "valid_candidate_prediction": true,
+    "same_input_sha256_token_lengths_candidate_order": true,
+    "adapter_enabled_unmerged_head_weights_exact_match": true
+  },
+  "logit_absolute_error_threshold": null,
+  "probability_absolute_error_threshold": null,
+  "model_level_numeric_status_if_hard_conditions_pass": "误差已测量，数值验收尚未判定",
+  "basis": "No justified model-level BF16 cross-device tolerance or labeled validation distribution is available. Prior 4B observations are not a 9B tolerance. Measure max absolute, relative (denominator >=1e-6), RMSE and feature errors without retroactively adding thresholds.",
+  "choice_policy": "Any disagreement is flagged and retained for investigation; agreement is an observation and does not prove elementwise correctness or task accuracy.",
+  "borderline_probability_policy": "Flag top-two probability margin <=0.05 as an investigation heuristic only, not an acceptance threshold; retain all samples and their margins.",
+  "repeat_policy": "Record logit/probability drift relative to first formal request; stable choice alone is insufficient.",
+  "true_accuracy": "Unavailable unless independent true labels and original household state are present. Constructed requests have reference_choice=null."
+}

@@ -1,0 +1,103 @@
+{
+  "status": "completed",
+  "model": "ya9919/sharp-421m-sft-200k",
+  "revision": "e911ddb292bf94fedfddf24af40a1f8192b714c2",
+  "stages": {
+    "discovery": {
+      "status": "passed",
+      "architecture": "ModernBERT-large 28 layers hidden_size 1024 + native 2-layer Laya decision head",
+      "parameters": 421293830,
+      "files_sha256": {
+        "model.safetensors": {
+          "bytes": 842609220,
+          "sha256": "56f5540188c93c880bbc4b3f041d2a6d756cc1b17551171ec745606ab394bf72"
+        },
+        "rl_agent_config.json": {
+          "bytes": 624,
+          "sha256": "16bdaac107c2d63fce92ace114470de2c555ccc653bc6be15817c27d1cf6c5e1"
+        },
+        "encoder/config.json": {
+          "bytes": 2084,
+          "sha256": "78168dacd423c715298dcc95c4c03efc3679a1a1e93a4a9485ce3e1a852daaea"
+        },
+        "tokenizer/tokenizer.json": {
+          "bytes": 3583325,
+          "sha256": "0b3214f8efe1327290428b84e5d344ff3f2442686c1b89fb7b42c13a79ce6779"
+        },
+        "tokenizer/tokenizer_config.json": {
+          "bytes": 337,
+          "sha256": "08d4cf3ac4dca381759441b85b91a6d40e688471dcd33d15d6649eb0a9a854d1"
+        },
+        "README.md": {
+          "bytes": 5873,
+          "sha256": "85eba7503847107351c21f7b74c772a1003725d74b3d1db41b14f3fff64d67bb"
+        },
+        "release_metadata.json": {
+          "bytes": 888,
+          "sha256": "34da908269bd9e39cc1202ab6cc03fe552983fa2051b81a0114122c55244dd10"
+        },
+        "qa_examples.json": {
+          "bytes": 1918,
+          "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29"
+        },
+        "example_request.json": {
+          "bytes": 520,
+          "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f"
+        }
+      }
+    },
+    "dry_run": {
+      "status": "passed",
+      "device": "npu:0",
+      "npu_detected": true,
+      "log": "/home/naie/.local/share/ascendbridge/repo/adaptations/sharp_421m_sft_200k/output.txt"
+    },
+    "smoke_test": {
+      "status": "passed",
+      "device": "npu:0",
+      "precision": "BF16 autocast",
+      "mode": "Eager",
+      "fast_path": false,
+      "compile": false,
+      "finite": true,
+      "choice": "1",
+      "log": "/home/naie/.local/share/ascendbridge/repo/adaptations/sharp_421m_sft_200k/smoke_output.txt"
+    },
+    "correctness": {
+      "status": "completed",
+      "cpu_requests": 4,
+      "npu_requests": 4,
+      "choice_match": 4,
+      "numerical_acceptance": "not_judged_no_model_threshold",
+      "artifact": "models/sharp-421m-sft-200k/adaptation/benchmark/correctness_comparison.json"
+    },
+    "benchmark": {
+      "status": "passed",
+      "formal_contract": "10 warmup + 100 formal per device",
+      "cpu_formal_completed": 100,
+      "npu_formal_completed": 100,
+      "artifacts": [
+        "cpu.json",
+        "npu.json",
+        "summary.json"
+      ]
+    },
+    "profiling": {
+      "status": "passed",
+      "level": "L1",
+      "separate_process": true,
+      "artifact": "profiling_metadata.json",
+      "analysis": "profiling_analysis.json",
+      "ascendbridge": [
+        "ascendbridge_profiling_clean.json",
+        "ascendbridge_trace_clean.json"
+      ]
+    }
+  },
+  "limitations": [
+    "Target repository did not provide example_request.json; benchmark request is the unchanged local SHARP-421M synthetic request and is recorded in model_manifest.json.",
+    "BF16 autocast is used while checkpoint parameters remain float32; this follows native BF16 inference metadata.",
+    "Cross-model ratios are not computed against FP32 SHARP-421M/322M because precision, request, and/or runtime protocol differ.",
+    "AI_CPU/fallback names are interpreted conservatively; trace has no named fallback events, 3 H2D events, 0 D2H events."
+  ]
+}

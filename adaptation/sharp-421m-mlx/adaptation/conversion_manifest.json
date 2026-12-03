@@ -1,0 +1,23 @@
+{
+  "format": "laya-mlx-to-pytorch-key-remap",
+  "source_model": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/model.safetensors",
+  "source_sha256": "2f4f14cfa676fee5c10ddd5207df8b97de3e2dfb1789d61c9c204e68d35bf027",
+  "converted_model": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/converted_checkpoint/model.safetensors",
+  "converted_sha256": "ff641b4ee145f8b31b26dd7e7ef9fcc86b71e3ed9a37840847747876783133e4",
+  "tensor_count": 206,
+  "source_dtype": [
+    "torch.float16"
+  ],
+  "converted_dtype": [
+    "torch.float16"
+  ],
+  "mapping": {
+    "act_head.layers.0.*": "act_head.0.*",
+    "act_head.layers.2.*": "act_head.2.*",
+    "scorer.layers.*": "scorer.*",
+    "*.self_attn.in_proj.weight": "*.self_attn.in_proj_weight",
+    "*.self_attn.in_proj.bias": "*.self_attn.in_proj_bias"
+  },
+  "weights_converted": true,
+  "numeric_rewrite": false
+}

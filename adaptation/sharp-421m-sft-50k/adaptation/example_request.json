@@ -1,0 +1,21 @@
+{
+  "state": {
+    "household": {
+      "income_monthly": 8000,
+      "essential_spending": 5000,
+      "cash": 12000
+    },
+    "event": "A necessary home repair is needed this month."
+  },
+  "questions": {
+    "decision01": {
+      "type": "choice",
+      "instructions": "Choose the best financial action for this household.",
+      "criteria": {
+        "1": "Pay for the repair from cash.",
+        "2": "Borrow money to pay for the repair.",
+        "3": "Delay the repair until more cash is available."
+      }
+    }
+  }
+}

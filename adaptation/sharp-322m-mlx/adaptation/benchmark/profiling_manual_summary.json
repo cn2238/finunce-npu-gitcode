@@ -1,0 +1,802 @@
+{
+  "profile_output": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-322m-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_632668_20261027181310733_ascend_pt/ASCEND_PROFILER_OUTPUT",
+  "files": {
+    "api_statistic.csv": true,
+    "op_statistic.csv": true,
+    "operator_details.csv": true,
+    "kernel_details.csv": true,
+    "task_time.csv": true,
+    "step_trace_time.csv": true,
+    "trace_view.json": true,
+    "analysis.db": true
+  },
+  "kernel_rows": 1331,
+  "top_kernels": [
+    {
+      "name": "aclnnCat_TransposeAiCore_Transpose",
+      "count": 88,
+      "total_us": 1267.54,
+      "mean_us": 14.404,
+      "min_us": 10.14,
+      "max_us": 21.7,
+      "type": "Transpose",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+      "count": 88,
+      "total_us": 1052.48,
+      "mean_us": 11.96,
+      "min_us": 8.72,
+      "max_us": 16.32,
+      "type": "MatMulV2",
+      "accelerator_core": "AI_CORE"
+    },
+    {
+      "name": "aclnnAdd_AddAiCore_Add",
+      "count": 115,
+      "total_us": 725.28,
+      "mean_us": 6.307,
+      "min_us": 3.06,
+      "max_us": 8.76,
+      "type": "Add",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnNeg_TransposeAiCore_Transpose",
+      "count": 44,
+      "total_us": 708.92,
+      "mean_us": 16.112,
+      "min_us": 13.2,
+      "max_us": 17.62,
+      "type": "Transpose",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnMul_MulAiCore_Mul",
+      "count": 111,
+      "total_us": 688.24,
+      "mean_us": 6.2,
+      "min_us": 1.3,
+      "max_us": 12.08,
+      "type": "Mul",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnLayerNormWithImplMode_LayerNormV3WithImplMode_LayerNormV3",
+      "count": 50,
+      "total_us": 630.78,
+      "mean_us": 12.616,
+      "min_us": 4.92,
+      "max_us": 17.64,
+      "type": "LayerNormV3",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnSWhere_SelectV2AiCore_SelectV2",
+      "count": 22,
+      "total_us": 512.0,
+      "mean_us": 23.273,
+      "min_us": 21.76,
+      "max_us": 24.9,
+      "type": "SelectV2",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+      "count": 24,
+      "total_us": 486.8,
+      "mean_us": 20.283,
+      "min_us": 2.76,
+      "max_us": 23.14,
+      "type": "SoftmaxV2",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnMuls_MulAiCore_Mul",
+      "count": 88,
+      "total_us": 387.88,
+      "mean_us": 4.408,
+      "min_us": 2.0,
+      "max_us": 8.82,
+      "type": "Mul",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+      "count": 24,
+      "total_us": 363.76,
+      "mean_us": 15.157,
+      "min_us": 14.18,
+      "max_us": 17.58,
+      "type": "Transpose",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnMatmul_BatchMatMulNd_BatchMatMulV2",
+      "count": 44,
+      "total_us": 339.78,
+      "mean_us": 7.722,
+      "min_us": 7.1,
+      "max_us": 9.82,
+      "type": "BatchMatMulV2",
+      "accelerator_core": "AI_CORE"
+    },
+    {
+      "name": "aclnnMuls_TransposeAiCore_Transpose",
+      "count": 22,
+      "total_us": 327.7,
+      "mean_us": 14.895,
+      "min_us": 13.82,
+      "max_us": 15.48,
+      "type": "Transpose",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnAll_ReduceAll_ReduceAll",
+      "count": 22,
+      "total_us": 309.52,
+      "mean_us": 14.069,
+      "min_us": 12.98,
+      "max_us": 14.88,
+      "type": "ReduceAll",
+      "accelerator_core": "MIX_AIV"
+    },
+    {
+      "name": "aclnnMul_AsStridedAiCore_AsStrided",
+      "count": 44,
+      "total_us": 259.54,
+      "mean_us": 5.899,
+      "min_us": 5.3,
+      "max_us": 7.32,
+      "type": "AsStrided",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnMatmul_MulAiCore_Mul",
+      "count": 22,
+      "total_us": 252.32,
+      "mean_us": 11.469,
+      "min_us": 10.32,
+      "max_us": 14.34,
+      "type": "Mul",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnCat_ConcatD_ConcatD",
+      "count": 67,
+      "total_us": 238.72,
+      "mean_us": 3.563,
+      "min_us": 2.04,
+      "max_us": 4.62,
+      "type": "ConcatD",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnNeg_NegAiCore_Neg",
+      "count": 45,
+      "total_us": 209.56,
+      "mean_us": 4.657,
+      "min_us": 1.24,
+      "max_us": 6.38,
+      "type": "Neg",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnNeg_SliceAiCore_Slice",
+      "count": 44,
+      "total_us": 198.48,
+      "mean_us": 4.511,
+      "min_us": 4.04,
+      "max_us": 4.72,
+      "type": "Slice",
+      "accelerator_core": "AI_VECTOR_CORE"
+    },
+    {
+      "name": "aclnnAddmm_MatMulCommon_MatMulV2",
+      "count": 16,
+      "total_us": 186.92,
+      "mean_us": 11.682,
+      "min_us": 2.34,
+      "max_us": 25.76,
+      "type": "MatMulV2",
+      "accelerator_core": "AI_CORE"
+    },
+    {
+      "name": "aclnnGelu_Gelu_Gelu",
+      "count": 24,
+      "total_us": 172.38,
+      "mean_us": 7.183,
+      "min_us": 1.3,
+      "max_us": 8.04,
+      "type": "Gelu",
+      "accelerator_core": "AI_VECTOR_CORE"
+    }
+  ],
+  "task_type_summary": [
+    {
+      "kernel_type": "AI_VECTOR_CORE",
+      "count": 1155,
+      "total_us": 8673.96,
+      "mean_us": 7.51
+    },
+    {
+      "kernel_type": "AI_CORE",
+      "count": 148,
+      "total_us": 1579.18,
+      "mean_us": 10.67
+    },
+    {
+      "kernel_type": "MIX_AIV",
+      "count": 26,
+      "total_us": 322.16,
+      "mean_us": 12.391
+    },
+    {
+      "kernel_type": "MIX_AIC",
+      "count": 2,
+      "total_us": 65.16,
+      "mean_us": 32.58
+    },
+    {
+      "kernel_type": "EVENT_WAIT",
+      "count": 2,
+      "total_us": 25.56,
+      "mean_us": 12.78
+    },
+    {
+      "kernel_type": "MEMCPY_ASYNC",
+      "count": 4,
+      "total_us": 5.94,
+      "mean_us": 1.485
+    },
+    {
+      "kernel_type": "EVENT_RECORD",
+      "count": 3,
+      "total_us": 0.04,
+      "mean_us": 0.013
+    },
+    {
+      "kernel_type": "PROFILING_DISABLE",
+      "count": 1,
+      "total_us": 0.02,
+      "mean_us": 0.02
+    },
+    {
+      "kernel_type": "PROFILING_ENABLE",
+      "count": 1,
+      "total_us": 0.02,
+      "mean_us": 0.02
+    }
+  ],
+  "api_rows": 54,
+  "total_api_calls": 4564,
+  "top_apis": [
+    {
+      "name": "launch",
+      "count": 1331,
+      "total_us": 8418.36,
+      "avg_us": 6.325
+    },
+    {
+      "name": "aclrtLaunchKernelWithHostArgs",
+      "count": 1331,
+      "total_us": 7178.24,
+      "avg_us": 5.393
+    },
+    {
+      "name": "aclnnCat",
+      "count": 67,
+      "total_us": 1648.21,
+      "avg_us": 24.6
+    },
+    {
+      "name": "aclnnMatmul",
+      "count": 154,
+      "total_us": 1618.26,
+      "avg_us": 10.508
+    },
+    {
+      "name": "aclnnMul",
+      "count": 111,
+      "total_us": 1381.8,
+      "avg_us": 12.449
+    },
+    {
+      "name": "aclnnNeg",
+      "count": 45,
+      "total_us": 1151.8,
+      "avg_us": 25.596
+    },
+    {
+      "name": "aclnnMuls",
+      "count": 88,
+      "total_us": 894.77,
+      "avg_us": 10.168
+    },
+    {
+      "name": "aclnnAdd",
+      "count": 93,
+      "total_us": 808.52,
+      "avg_us": 8.694
+    },
+    {
+      "name": "aclnnLayerNorm",
+      "count": 50,
+      "total_us": 681.8,
+      "avg_us": 13.636
+    },
+    {
+      "name": "aclnnInplaceCopy",
+      "count": 53,
+      "total_us": 654.77,
+      "avg_us": 12.354
+    },
+    {
+      "name": "aclrtGetStreamAttribute",
+      "count": 914,
+      "total_us": 452.92,
+      "avg_us": 0.496
+    },
+    {
+      "name": "aclnnGelu",
+      "count": 24,
+      "total_us": 346.31,
+      "avg_us": 14.43
+    },
+    {
+      "name": "aclnnAll",
+      "count": 22,
+      "total_us": 269.2,
+      "avg_us": 12.236
+    },
+    {
+      "name": "aclnnSoftmax",
+      "count": 24,
+      "total_us": 224.13,
+      "avg_us": 9.339
+    },
+    {
+      "name": "aclnnSin",
+      "count": 22,
+      "total_us": 220.5,
+      "avg_us": 10.023
+    },
+    {
+      "name": "aclnnSWhere",
+      "count": 22,
+      "total_us": 193.87,
+      "avg_us": 8.812
+    },
+    {
+      "name": "aclnnIsNegInf",
+      "count": 22,
+      "total_us": 191.9,
+      "avg_us": 8.723
+    },
+    {
+      "name": "aclnnInplaceAdd",
+      "count": 22,
+      "total_us": 189.18,
+      "avg_us": 8.599
+    },
+    {
+      "name": "aclrtMemcpy",
+      "count": 8,
+      "total_us": 187.68,
+      "avg_us": 23.46
+    },
+    {
+      "name": "aclnnInplaceFillScalar",
+      "count": 22,
+      "total_us": 177.8,
+      "avg_us": 8.082
+    }
+  ],
+  "op_rows": 37,
+  "top_operators": [
+    {
+      "name": "Transpose",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 187,
+      "total_us": 2820.06,
+      "avg_us": 15.08,
+      "ratio_pct": 26.503
+    },
+    {
+      "name": "Mul",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 221,
+      "total_us": 1328.44,
+      "avg_us": 6.011,
+      "ratio_pct": 12.485
+    },
+    {
+      "name": "MatMulV2",
+      "core_type": "AI_CORE",
+      "count": 104,
+      "total_us": 1239.4,
+      "avg_us": 11.917,
+      "ratio_pct": 11.648
+    },
+    {
+      "name": "Add",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 115,
+      "total_us": 725.28,
+      "avg_us": 6.306,
+      "ratio_pct": 6.816
+    },
+    {
+      "name": "LayerNormV3",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 50,
+      "total_us": 630.78,
+      "avg_us": 12.615,
+      "ratio_pct": 5.928
+    },
+    {
+      "name": "SelectV2",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 22,
+      "total_us": 512.0,
+      "avg_us": 23.272,
+      "ratio_pct": 4.812
+    },
+    {
+      "name": "Slice",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 132,
+      "total_us": 501.32,
+      "avg_us": 3.797,
+      "ratio_pct": 4.711
+    },
+    {
+      "name": "SoftmaxV2",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 24,
+      "total_us": 486.8,
+      "avg_us": 20.283,
+      "ratio_pct": 4.575
+    },
+    {
+      "name": "AsStrided",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 66,
+      "total_us": 395.26,
+      "avg_us": 5.988,
+      "ratio_pct": 3.715
+    },
+    {
+      "name": "BatchMatMulV2",
+      "core_type": "AI_CORE",
+      "count": 44,
+      "total_us": 339.78,
+      "avg_us": 7.722,
+      "ratio_pct": 3.193
+    },
+    {
+      "name": "ReduceAll",
+      "core_type": "MIX_AIV",
+      "count": 22,
+      "total_us": 309.52,
+      "avg_us": 14.069,
+      "ratio_pct": 2.909
+    },
+    {
+      "name": "ConcatD",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 67,
+      "total_us": 238.72,
+      "avg_us": 3.562,
+      "ratio_pct": 2.244
+    },
+    {
+      "name": "Neg",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 45,
+      "total_us": 209.56,
+      "avg_us": 4.656,
+      "ratio_pct": 1.969
+    },
+    {
+      "name": "Gelu",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 24,
+      "total_us": 172.38,
+      "avg_us": 7.182,
+      "ratio_pct": 1.62
+    },
+    {
+      "name": "IsNegInf",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 22,
+      "total_us": 166.16,
+      "avg_us": 7.552,
+      "ratio_pct": 1.562
+    },
+    {
+      "name": "Fill",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 67,
+      "total_us": 89.46,
+      "avg_us": 1.335,
+      "ratio_pct": 0.841
+    },
+    {
+      "name": "Sin",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 22,
+      "total_us": 72.52,
+      "avg_us": 3.296,
+      "ratio_pct": 0.682
+    },
+    {
+      "name": "Cos",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 22,
+      "total_us": 70.5,
+      "avg_us": 3.204,
+      "ratio_pct": 0.663
+    },
+    {
+      "name": "Cast",
+      "core_type": "AI_VECTOR_CORE",
+      "count": 34,
+      "total_us": 70.16,
+      "avg_us": 2.063,
+      "ratio_pct": 0.659
+    },
+    {
+      "name": "FlashAttentionScore",
+      "core_type": "MIX_AIC",
+      "count": 2,
+      "total_us": 65.16,
+      "avg_us": 32.58,
+      "ratio_pct": 0.612
+    }
+  ],
+  "steps": [
+    {
+      "device_id": "0",
+      "step": "0",
+      "computing_us": 10640.459999999972,
+      "communication_not_overlapped_us": 0.0,
+      "overlapped_us": 0.0,
+      "communication_us": 0.0,
+      "free_us": 21793.940000000235,
+      "stage_us": 32434.5,
+      "bubble_us": 0.0,
+      "preparing_us": 3933.0
+    }
+  ],
+  "trace": {
+    "event_count": 22958,
+    "category_summary": [
+      {
+        "category": "cpu_op",
+        "count": 5297,
+        "total_us": 88708.36,
+        "mean_us": 16.747
+      },
+      {
+        "category": "<none>",
+        "count": 8613,
+        "total_us": 71305.14,
+        "mean_us": 8.279
+      },
+      {
+        "category": "dequeue",
+        "count": 922,
+        "total_us": 13420.21,
+        "mean_us": 14.556
+      },
+      {
+        "category": "enqueue",
+        "count": 922,
+        "total_us": 2413.78,
+        "mean_us": 2.618
+      },
+      {
+        "category": "async_task_queue",
+        "count": 1844,
+        "total_us": 0.0,
+        "mean_us": 0.0
+      },
+      {
+        "category": "HostToDevice",
+        "count": 2680,
+        "total_us": 0.0,
+        "mean_us": 0.0
+      },
+      {
+        "category": "async_npu",
+        "count": 2680,
+        "total_us": 0.0,
+        "mean_us": 0.0
+      }
+    ],
+    "top_event_names": [
+      {
+        "name": "ProfilerStep#0",
+        "count": 1,
+        "total_us": 36792.64,
+        "mean_us": 36792.64
+      },
+      {
+        "name": "Free",
+        "count": 1330,
+        "total_us": 21793.94,
+        "mean_us": 16.386
+      },
+      {
+        "name": "Computing",
+        "count": 1331,
+        "total_us": 10640.46,
+        "mean_us": 7.994
+      },
+      {
+        "name": "Node@launch",
+        "count": 1331,
+        "total_us": 8418.36,
+        "mean_us": 6.325
+      },
+      {
+        "name": "AscendCL@aclrtLaunchKernelWithHostArgs",
+        "count": 1331,
+        "total_us": 7178.24,
+        "mean_us": 5.393
+      },
+      {
+        "name": "aten::scaled_dot_product_attention",
+        "count": 24,
+        "total_us": 4395.34,
+        "mean_us": 183.139
+      },
+      {
+        "name": "aten::_scaled_dot_product_attention_math",
+        "count": 22,
+        "total_us": 3926.16,
+        "mean_us": 178.462
+      },
+      {
+        "name": "aten::mul",
+        "count": 199,
+        "total_us": 3036.89,
+        "mean_us": 15.261
+      },
+      {
+        "name": "empty_tensor",
+        "count": 979,
+        "total_us": 2865.29,
+        "mean_us": 2.927
+      },
+      {
+        "name": "aten::linear",
+        "count": 104,
+        "total_us": 2791.32,
+        "mean_us": 26.84
+      },
+      {
+        "name": "aten::matmul",
+        "count": 154,
+        "total_us": 2213.51,
+        "mean_us": 14.373
+      },
+      {
+        "name": "aten::_safe_softmax",
+        "count": 22,
+        "total_us": 2002.11,
+        "mean_us": 91.005
+      },
+      {
+        "name": "Dequeue@aclnnMatmul",
+        "count": 154,
+        "total_us": 1899.87,
+        "mean_us": 12.337
+      },
+      {
+        "name": "Dequeue@aclnnCat",
+        "count": 67,
+        "total_us": 1759.21,
+        "mean_us": 26.257
+      },
+      {
+        "name": "aten::as_strided",
+        "count": 578,
+        "total_us": 1724.61,
+        "mean_us": 2.984
+      },
+      {
+        "name": "aten::to",
+        "count": 224,
+        "total_us": 1671.25,
+        "mean_us": 7.461
+      },
+      {
+        "name": "AscendCL@aclnnCat",
+        "count": 67,
+        "total_us": 1648.21,
+        "mean_us": 24.6
+      },
+      {
+        "name": "AscendCL@aclnnMatmul",
+        "count": 154,
+        "total_us": 1618.26,
+        "mean_us": 10.508
+      },
+      {
+        "name": "aten::layer_norm",
+        "count": 50,
+        "total_us": 1590.84,
+        "mean_us": 31.817
+      },
+      {
+        "name": "Dequeue@aclnnMul",
+        "count": 111,
+        "total_us": 1541.12,
+        "mean_us": 13.884
+      },
+      {
+        "name": "AscendCL@aclnnMul",
+        "count": 111,
+        "total_us": 1381.8,
+        "mean_us": 12.449
+      },
+      {
+        "name": "aten::transpose",
+        "count": 200,
+        "total_us": 1342.28,
+        "mean_us": 6.711
+      },
+      {
+        "name": "aten::add",
+        "count": 93,
+        "total_us": 1335.25,
+        "mean_us": 14.358
+      },
+      {
+        "name": "aten::native_layer_norm",
+        "count": 50,
+        "total_us": 1327.5,
+        "mean_us": 26.55
+      },
+      {
+        "name": "aclnnCat_TransposeAiCore_Transpose",
+        "count": 88,
+        "total_us": 1267.54,
+        "mean_us": 14.404
+      },
+      {
+        "name": "aten::copy_",
+        "count": 68,
+        "total_us": 1232.87,
+        "mean_us": 18.13
+      },
+      {
+        "name": "Dequeue@aclnnNeg",
+        "count": 45,
+        "total_us": 1231.22,
+        "mean_us": 27.36
+      },
+      {
+        "name": "aten::_to_copy",
+        "count": 36,
+        "total_us": 1208.72,
+        "mean_us": 33.576
+      },
+      {
+        "name": "AscendCL@aclnnNeg",
+        "count": 45,
+        "total_us": 1151.8,
+        "mean_us": 25.596
+      },
+      {
+        "name": "aten::cat",
+        "count": 67,
+        "total_us": 1129.1,
+        "mean_us": 16.852
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+git+https://github.com/mizorewww/laya-mlx.git@9f00d592fcf843753e6d3edd2eab63ec2b44f3c9
+mlx>=0.32.2,<0.33
+mlx-cuda-12; sys_platform == "linux"
+huggingface_hub>=0.34
+numpy>=1.26

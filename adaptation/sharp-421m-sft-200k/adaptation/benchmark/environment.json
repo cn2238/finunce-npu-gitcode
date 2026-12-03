@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2026-10-29T03:01:54.852143+00:00",
+  "python": "3.12.13 (main, Aug  3 2026, 02:43:47) [GCC 12.3.1 (openEuler 12.3.1-105.oe2403sp3)]",
+  "executable": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/bin/python",
+  "platform": "Linux-5.10.0-216.0.0.115.oe2203sp4.aarch64-aarch64-with-glibc2.38",
+  "torch": "2.12.0+cpu",
+  "torch_npu": "2.12.0",
+  "transformers": "4.57.6",
+  "cann_install_info": "package_name=Ascend-cann-toolkit\nversion=9.1.0\ninnerversion=V100R001C11SPC001B243\ncompatible_version=[V100R001C15],[V100R001C21],[V100R001C23],[V100R001C10]\narch=aarch64\nos=linux\npath=/usr/local/Ascend/cann-9.1.0\n",
+  "npu_count": 16,
+  "npu_name": "Ascend910_9382",
+  "disk": {
+    "total": 1099511627776000,
+    "used": 461900692389888,
+    "free": 637610935386112
+  },
+  "git_bridge": "ef694e148dd64e8eb71855331c3f0445a3929419"
+}

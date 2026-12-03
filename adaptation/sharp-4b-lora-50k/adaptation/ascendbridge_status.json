@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "model": "ya9919/sharp-4b-lora-50k",
+  "stages": {
+    "discovery": {"revision": "6bfb141158ec46103a36ec1392ece592d571e157", "method": "lora", "base_model": "Qwen/Qwen3.5-4B-Base", "base_revision": "1001bb4d826a52d1f399e183466143f4da7b741b"},
+    "dry_run": {"device": "npu:0,npu:1", "npu_detected": true, "topology": "two logical Chips; selected text layers CPU offload; visual CPU/meta offload"},
+    "smoke_test": {"status": "passed", "precision": "BF16 backbone + FP32 decision head; normalized feature FP32", "mode": "Eager", "fast_path": false, "compile": false, "choice_cpu": "2", "choice_npu": "2", "npu_topology": "npu:0,npu:1", "visual_offload": "CPU/meta", "adapter_enabled": true},
+    "benchmark": {"status": "passed", "cpu_formal": 100, "npu_formal": 100, "warmup": 10, "single_chip_attempt": "not attempted due persistent HBM occupancy and known head-only capacity limit; dual-chip LoRA path validated"},
+    "profiling": {"status": "passed", "level": "L1", "requests": 1, "fallback_confirmed": false}
+  },
+  "limitations": ["NPU result uses two logical Chips and CPU/meta offload, not pure single-card NPU", "qa_examples.json omits original household state; no measured accuracy label", "HBM remains persistently highly occupied", "PEFT diagnostic hook confirms adapter execution; CPU-side dispatch names are not by themselves fallback evidence"]
+}

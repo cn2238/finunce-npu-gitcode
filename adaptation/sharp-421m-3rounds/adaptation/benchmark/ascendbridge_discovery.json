@@ -1,0 +1,39 @@
+{
+  "id": "ya9919/sharp-421m-3rounds",
+  "sha": "fa5e89a1de123ae8e064bdc836eecd6d7b631fc5",
+  "revision": "fa5e89a1de123ae8e064bdc836eecd6d7b631fc5",
+  "siblings": [
+    ".gitattributes",
+    "LICENSE",
+    "Model_Card_EN.md",
+    "Model_Card_ZH.md",
+    "NOTICE",
+    "README.md",
+    "encoder/config.json",
+    "example_request.json",
+    "model.safetensors",
+    "predict_example.py",
+    "qa_examples.json",
+    "requirements.txt",
+    "rl_agent_config.json",
+    "tokenizer/special_tokens_map.json",
+    "tokenizer/tokenizer.json",
+    "tokenizer/tokenizer_config.json"
+  ],
+  "tags": [
+    "safetensors",
+    "s2-mas",
+    "financial-one-shot",
+    "decision-model",
+    "en",
+    "base_model:convaiinnovations/laya",
+    "base_model:finetune:convaiinnovations/laya",
+    "license:other",
+    "region:us"
+  ],
+  "pipeline_tag": null,
+  "library_name": null,
+  "model_type": "Custom",
+  "transformers_info": {},
+  "source": "https://hf-mirror.com"
+}

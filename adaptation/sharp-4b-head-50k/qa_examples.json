@@ -1,0 +1,62 @@
+{
+  "title": "Selected held-out ConsumptionQA excerpts",
+  "content": "Question, option menu and recorded reference answer. Household states and original identifiers are omitted. These are QA excerpts, not complete inference requests.",
+  "examples": [
+    {
+      "example_id": "example-01",
+      "topic": "Active credit-card use",
+      "split": "test",
+      "task": "ConsumptionQA",
+      "question_type": "choice",
+      "question": "Does your household use credit cards? Exclude cards that have not been activated.",
+      "options": {
+        "1": "Yes",
+        "2": "No"
+      },
+      "reference_choice": "2",
+      "reference_answer": "No"
+    },
+    {
+      "example_id": "example-02",
+      "topic": "Demand-deposit account",
+      "split": "test",
+      "task": "ConsumptionQA",
+      "question_type": "choice",
+      "question": "Does your household currently have a renminbi demand-deposit account?",
+      "options": {
+        "1": "Yes",
+        "2": "No"
+      },
+      "reference_choice": "1",
+      "reference_answer": "Yes"
+    },
+    {
+      "example_id": "example-03",
+      "topic": "Stock trading account",
+      "split": "test",
+      "task": "ConsumptionQA",
+      "question_type": "choice",
+      "question": "Does your household currently have a stock trading account?",
+      "options": {
+        "1": "Yes",
+        "2": "No"
+      },
+      "reference_choice": "2",
+      "reference_answer": "No"
+    },
+    {
+      "example_id": "example-04",
+      "topic": "Unmatured time deposits",
+      "split": "test",
+      "task": "ConsumptionQA",
+      "question_type": "choice",
+      "question": "Does your household currently have any renminbi time deposits that have not yet matured?",
+      "options": {
+        "1": "Yes",
+        "2": "No"
+      },
+      "reference_choice": "2",
+      "reference_answer": "No"
+    }
+  ]
+}

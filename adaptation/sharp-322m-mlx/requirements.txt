@@ -1,0 +1,2 @@
+git+https://github.com/mizorewww/laya-mlx.git@9f00d592fcf843753e6d3edd2eab63ec2b44f3c9
+huggingface_hub

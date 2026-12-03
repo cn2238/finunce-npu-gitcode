@@ -1,0 +1,31 @@
+{
+  "device": "cpu",
+  "load_ms": 4163.279140368104,
+  "infer_ms": 21519.201450049877,
+  "output": {
+    "qid": "synthetic_active_credit_card",
+    "candidate_ids": [
+      "1",
+      "2"
+    ],
+    "logits": [
+      -0.20006400346755981,
+      -0.13410788774490356
+    ],
+    "probabilities": [
+      0.4835169017314911,
+      0.5164830088615417
+    ],
+    "prediction_index": 1,
+    "prediction": "2"
+  },
+  "parameter_devices": [
+    "cpu"
+  ],
+  "head_device": "cpu",
+  "backbone_dtypes": [
+    "torch.bfloat16"
+  ],
+  "head_dtype": "torch.float32",
+  "finite": true
+}

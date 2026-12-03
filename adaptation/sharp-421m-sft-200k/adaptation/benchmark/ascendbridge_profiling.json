@@ -1,0 +1,242 @@
+/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+{
+  "source_dir": "models/sharp-421m-sft-200k/adaptation/benchmark/profiling/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_147353_20261029105239543_ascend_pt/ASCEND_PROFILER_OUTPUT",
+  "detected_files": [
+    "api_statistic.csv",
+    "step_trace_time.csv",
+    "op_statistic.csv",
+    "kernel_details.csv",
+    "trace_view.json",
+    "analysis.db"
+  ],
+  "missing_inputs": [],
+  "step_summary": {
+    "step_count": 1,
+    "total_time_ms": 78.5932,
+    "avg_time_ms": 78.5932,
+    "compute_time_ms": 18.8862,
+    "communication_time_ms": 0.0
+  },
+  "api_summary": {
+    "row_count": 54,
+    "total_api_calls": 7586,
+    "top_by_total_time": [
+      {
+        "name": "launch",
+        "count": 2175,
+        "total_time_ms": 13.4671,
+        "avg_time_ms": 0.0062
+      },
+      {
+        "name": "aclrtLaunchKernelWithHostArgs",
+        "count": 2175,
+        "total_time_ms": 11.4604,
+        "avg_time_ms": 0.0053
+      },
+      {
+        "name": "aclnnInplaceCopy",
+        "count": 501,
+        "total_time_ms": 4.9301,
+        "avg_time_ms": 0.0098
+      },
+      {
+        "name": "aclnnMatmul",
+        "count": 196,
+        "total_time_ms": 2.1451,
+        "avg_time_ms": 0.0109
+      },
+      {
+        "name": "aclnnCat",
+        "count": 85,
+        "total_time_ms": 1.9517,
+        "avg_time_ms": 0.023
+      },
+      {
+        "name": "aclnnMul",
+        "count": 141,
+        "total_time_ms": 1.6561,
+        "avg_time_ms": 0.0117
+      },
+      {
+        "name": "aclnnNeg",
+        "count": 57,
+        "total_time_ms": 1.4389,
+        "avg_time_ms": 0.0252
+      },
+      {
+        "name": "aclnnMuls",
+        "count": 112,
+        "total_time_ms": 1.1294,
+        "avg_time_ms": 0.0101
+      },
+      {
+        "name": "aclnnAdd",
+        "count": 117,
+        "total_time_ms": 1.0526,
+        "avg_time_ms": 0.009
+      },
+      {
+        "name": "aclnnLayerNorm",
+        "count": 62,
+        "total_time_ms": 0.8191,
+        "avg_time_ms": 0.0132
+      }
+    ]
+  },
+  "op_summary": {
+    "row_count": 37,
+    "total_api_calls": 2175,
+    "top_by_total_time": [
+      {
+        "name": "Transpose",
+        "count": 291,
+        "total_time_ms": 4.9467,
+        "avg_time_ms": 0.017
+      },
+      {
+        "name": "Cast",
+        "count": 492,
+        "total_time_ms": 3.6092,
+        "avg_time_ms": 0.0073
+      },
+      {
+        "name": "Mul",
+        "count": 281,
+        "total_time_ms": 1.8085,
+        "avg_time_ms": 0.0064
+      },
+      {
+        "name": "MatMulV2",
+        "count": 128,
+        "total_time_ms": 1.2012,
+        "avg_time_ms": 0.0094
+      },
+      {
+        "name": "Add",
+        "count": 145,
+        "total_time_ms": 1.0509,
+        "avg_time_ms": 0.0072
+      },
+      {
+        "name": "LayerNormV3",
+        "count": 62,
+        "total_time_ms": 1.0026,
+        "avg_time_ms": 0.0162
+      },
+      {
+        "name": "SoftmaxV2",
+        "count": 30,
+        "total_time_ms": 0.8939,
+        "avg_time_ms": 0.0298
+      },
+      {
+        "name": "SelectV2",
+        "count": 28,
+        "total_time_ms": 0.708,
+        "avg_time_ms": 0.0253
+      },
+      {
+        "name": "Slice",
+        "count": 168,
+        "total_time_ms": 0.6254,
+        "avg_time_ms": 0.0037
+      },
+      {
+        "name": "AsStrided",
+        "count": 84,
+        "total_time_ms": 0.508,
+        "avg_time_ms": 0.006
+      }
+    ]
+  },
+  "kernel_summary": {
+    "row_count": 2175,
+    "top_by_total_time": [
+      {
+        "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+        "step": "0",
+        "input_shape": "\"1,16,81,81\"",
+        "total_time_ms": 0.0347
+      },
+      {
+        "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+        "step": "0",
+        "input_shape": "\"1,16,81,81\"",
+        "total_time_ms": 0.0336
+      },
+      {
+        "name": "aclnnInplaceCopy_CastAiCore_Cast",
+        "step": "0",
+        "input_shape": "\"5248,1024\"",
+        "total_time_ms": 0.0333
+      },
+      {
+        "name": "aclnnInplaceCopy_CastAiCore_Cast",
+        "step": "0",
+        "input_shape": "\"5248,1024\"",
+        "total_time_ms": 0.0328
+      },
+      {
+        "name": "aclnnInplaceCopy_CastAiCore_Cast",
+        "step": "0",
+        "input_shape": "\"5248,1024\"",
+        "total_time_ms": 0.0328
+      },
+      {
+        "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+        "step": "0",
+        "input_shape": "\"1,16,81,81\"",
+        "total_time_ms": 0.0326
+      },
+      {
+        "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+        "step": "0",
+        "input_shape": "\"1,16,81,81\"",
+        "total_time_ms": 0.0325
+      },
+      {
+        "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+        "step": "0",
+        "input_shape": "\"1,16,81,81\"",
+        "total_time_ms": 0.0321
+      },
+      {
+        "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+        "step": "0",
+        "input_shape": "\"1,16,81,81\"",
+        "total_time_ms": 0.0321
+      },
+      {
+        "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+        "step": "0",
+        "input_shape": "\"1,16,81,81\"",
+        "total_time_ms": 0.0321
+      }
+    ]
+  },
+  "cluster_db": {
+    "db_path": "models/sharp-421m-sft-200k/adaptation/benchmark/profiling/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_147353_20261029105239543_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db",
+    "tables": [
+      "StepTraceTime"
+    ],
+    "npu_op_summary": {
+      "row_count": 0,
+      "total_calls": 0,
+      "top_by_total_time": []
+    },
+    "warnings": [
+      "Could not find operator table in analysis.db. Tables: StepTraceTime"
+    ]
+  },
+  "warnings": [
+    "Could not find operator table in analysis.db. Tables: StepTraceTime"
+  ],
+  "_source_dir": "models/sharp-421m-sft-200k/adaptation/benchmark/profiling/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_147353_20261029105239543_ascend_pt/ASCEND_PROFILER_OUTPUT"
+}

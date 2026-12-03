@@ -1,0 +1,62 @@
+{
+  "_id": "6ad680cb3e391e7329307bfd",
+  "id": "ya9919/sharp-421m-3rounds-mlx",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "Model_Card_EN.md"
+    },
+    {
+      "rfilename": "Model_Card_ZH.md"
+    },
+    {
+      "rfilename": "NOTICE"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "encoder/config.json"
+    },
+    {
+      "rfilename": "example_request.json"
+    },
+    {
+      "rfilename": "mlx_config.json"
+    },
+    {
+      "rfilename": "model.safetensors"
+    },
+    {
+      "rfilename": "predict_example.py"
+    },
+    {
+      "rfilename": "qa_examples.json"
+    },
+    {
+      "rfilename": "requirements.txt"
+    },
+    {
+      "rfilename": "rl_agent_config.json"
+    },
+    {
+      "rfilename": "tokenizer/special_tokens_map.json"
+    },
+    {
+      "rfilename": "tokenizer/tokenizer.json"
+    },
+    {
+      "rfilename": "tokenizer/tokenizer_config.json"
+    }
+  ],
+  "revision": "39ab3086ddf9069bc0cc1e06c767bb9cfa18870f",
+  "model_type": "Custom",
+  "transformers_info": {},
+  "discovery_endpoint": "https://hf-mirror.com/api/models/ya9919/sharp-421m-3rounds-mlx?expand[]=siblings",
+  "discovery_source": "hf-mirror"
+}

@@ -1,0 +1,150 @@
+timestamp_utc:
+2026-10-27T10:31:54Z
+npu_smi:
++------------------------------------------------------------------------------------------------+
+| npu-smi 25.5.2                   Version: 25.5.2                                               |
++---------------------------+---------------+----------------------------------------------------+
+| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|
+| Chip  Phy-ID              | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |
++===========================+===============+====================================================+
+| 0     Ascend910           | OK            | 166.9       40                0    / 0             |
+| 0     0                   | 0000:9D:00.0  | 0           0    / 0          60208/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 0     Ascend910           | OK            | -           39                0    / 0             |
+| 1     1                   | 0000:9F:00.0  | 0           0    / 0          59944/ 65536         |
++===========================+===============+====================================================+
+| 1     Ascend910           | OK            | 175.9       39                0    / 0             |
+| 0     2                   | 0000:99:00.0  | 0           0    / 0          60226/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 1     Ascend910           | OK            | -           40                0    / 0             |
+| 1     3                   | 0000:9B:00.0  | 0           0    / 0          59934/ 65536         |
++===========================+===============+====================================================+
+| 2     Ascend910           | OK            | 164.8       44                0    / 0             |
+| 0     4                   | 0000:95:00.0  | 0           0    / 0          60213/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 2     Ascend910           | OK            | -           41                0    / 0             |
+| 1     5                   | 0000:97:00.0  | 0           0    / 0          59941/ 65536         |
++===========================+===============+====================================================+
+| 3     Ascend910           | OK            | 163.2       41                0    / 0             |
+| 0     6                   | 0000:91:00.0  | 0           0    / 0          60215/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 3     Ascend910           | OK            | -           42                0    / 0             |
+| 1     7                   | 0000:93:00.0  | 0           0    / 0          59938/ 65536         |
++===========================+===============+====================================================+
+| 4     Ascend910           | OK            | 173.8       40                0    / 0             |
+| 0     8                   | 0000:8D:00.0  | 0           0    / 0          60141/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 4     Ascend910           | OK            | -           40                0    / 0             |
+| 1     9                   | 0000:8F:00.0  | 0           0    / 0          59848/ 65536         |
++===========================+===============+====================================================+
+| 5     Ascend910           | OK            | 174.6       39                0    / 0             |
+| 0     10                  | 0000:89:00.0  | 0           0    / 0          60138/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 5     Ascend910           | OK            | -           40                0    / 0             |
+| 1     11                  | 0000:8B:00.0  | 0           0    / 0          59850/ 65536         |
++===========================+===============+====================================================+
+| 6     Ascend910           | OK            | 165.9       41                0    / 0             |
+| 0     12                  | 0000:85:00.0  | 0           0    / 0          60138/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 6     Ascend910           | OK            | -           42                0    / 0             |
+| 1     13                  | 0000:87:00.0  | 0           0    / 0          59850/ 65536         |
++===========================+===============+====================================================+
+| 7     Ascend910           | OK            | 160.3       43                0    / 0             |
+| 0     14                  | 0000:81:00.0  | 0           0    / 0          60128/ 65536         |
++------------------------------------------------------------------------------------------------+
+| 7     Ascend910           | OK            | -           42                0    / 0             |
+| 1     15                  | 0000:83:00.0  | 0           0    / 0          59861/ 65536         |
++===========================+===============+====================================================+
++---------------------------+---------------+----------------------------------------------------+
+| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |
++===========================+===============+====================================================+
+| No running processes found in NPU 0                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 1                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 2                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 3                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 4                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 5                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 6                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 7                                                            |
++===========================+===============+====================================================+
+processes:
+USER         PID %CPU %MEM     ELAPSED CMD
+naie     2537748  6.0  0.0    06:24:18 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node --dns-result-order=ipv4first --inspect-port=0 --experimental-network-inspection /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+naie        1551  2.4  0.0 34-02:07:52 /home/naie/jpt_python/bin/python /home/naie/jpt_python/lib/python3.12/site-packages/naie/file_synchronization/file_system_watcher.py /home/work/user-job-dir/app --log /home/naie/logs/sync/code_sync.log --record
+root      375744  2.3  0.0  8-01:14:24 tmux new -s data1
+naie     2565491  1.7  0.0    05:51:52 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.local/node/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/bin/codex --dangerously-bypass-approvals-and-sandbox
+naie     3973923  1.1  0.0 28-23:22:28 kerminal
+naie         486  0.7  0.0 34-02:08:02 /home/naie/jpt_python/bin/python /home/naie/jpt_python/lib/python3.12/site-packages/naie/file_synchronization/log_synchronizer.py --src=/home/naie/logs --dest=s3://mm-acc-1787216046038-2002/1787216306000301971/4ba29b9f9e5732ed33761840f4ba6c53/workspace/notebook/a97cf77c-a322-4750-8861-f9b018b8510f/log --watch --interval=5
+naie     2537578  0.4  0.0    06:24:19 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/server-main.js --start-server --host 127.0.0.1 --port 0 --connection-token-file /tmp/cursor-remote-code.token.872dc2016dfe690b3bb081ac949e98ee --telemetry-level off --enable-remote-auto-shutdown --accept-server-license-terms
+naie      654526  0.4  0.0       00:02 /bin/bash -c set -o pipefail {  echo 'timestamp_utc:'; date -u +%FT%TZ  echo 'npu_smi:'; npu-smi info  echo 'processes:'; ps -eo user,pid,pcpu,pmem,etime,cmd --sort=-pcpu | head -40  echo 'benchmark_related_processes:'; ps -eo user,pid,pcpu,pmem,etime,cmd | grep -E 'sharp-322m-mlx|benchmark.py|profile_npu.py|torch_npu' | grep -v grep || true  echo 'disk:'; df -h /home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu  echo 'benchmark_artifacts_size:'; du -sh models/sharp-322m-mlx/adaptation/benchmark } > models/sharp-322m-mlx/adaptation/benchmark/final_resource_check.txt cat models/sharp-322m-mlx/adaptation/benchmark/final_resource_check.txt | tail -35
+naie     2537760  0.3  0.0    06:24:17 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=ptyHost --logsPath /home/naie/.cursor-server/data/logs/20261027T120737
+root      376632  0.2  0.0  8-01:13:48 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      450702  0.2  0.0  8-00:34:33 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      501602  0.2  0.0  8-00:26:15 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      398469  0.2  0.0  8-00:54:54 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      518989  0.1  0.0  8-00:24:06 /host-model/corlorlight_models/userdata/lizibo/kerminal
+naie     1055352  0.1  0.0 11-06:15:36 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server --listen unix:// --analytics-default-enabled --managed-daemon
+root      470420  0.1  0.0  8-00:30:50 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      493810  0.1  0.0  8-00:27:28 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      462230  0.1  0.0  8-00:32:11 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      530646  0.1  0.0  8-00:22:54 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      478926  0.1  0.0  8-00:29:38 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      511368  0.1  0.0  8-00:25:07 /host-model/corlorlight_models/userdata/lizibo/kerminal
+naie        1881  0.1  0.0 34-02:07:47 /home/naie/jpt_python/bin/python3 /home/naie/jpt_python/bin/jupyter-lab --NotebookApp.token=
+root      411277  0.1  0.0  8-00:47:17 /host-model/corlorlight_models/userdata/lizibo/kerminal
+root      486188  0.1  0.0  8-00:28:31 /host-model/corlorlight_models/userdata/lizibo/kerminal
+naie     2537654  0.0  0.0    06:24:18 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=fileWatcher
+naie        1597  0.0  0.0 34-02:07:52 java --add-opens java.base/javax.crypto.spec=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED -Xms128M -Xmx512M -jar /home/naie/sshd/naie_sshd_1.0_SNAPSHOT.jar -p 2222 -h 172.16.23.204 -o /home/naie/sshd_config -k /home/naie/.ssh/authorized_keys
+root     3890646  0.0  0.0  7-02:53:47 /host-model/corlorlight_models/userdata/lizibo/vpn/mihomo -d /host-model/corlorlight_models/userdata/lizibo/vpn/config
+naie     3974868  0.0  0.0 28-23:21:42 kerminal -a never
+root     3894684  0.0  0.0  7-02:53:20 /host-model/corlorlight_models/userdata/lizibo/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server --listen unix:// --analytics-default-enabled --managed-daemon
+naie       92058  0.0  0.0 34-00:20:14 kerminal -a never
+naie        1849  0.0  0.0 34-02:07:47 sh /home/naie/notebook_bin/health_check_sync.sh
+naie      343722  0.0  0.0  8-01:48:02 kerminal -a never
+naie        1850  0.0  0.0 34-02:07:47 bash /home/naie/notebook_bin/launch_entry.sh --NotebookApp.token=
+naie     1870506  0.0  0.0    01:27:53 bash
+root     3895302  0.0  0.0  7-02:53:19 /host-model/corlorlight_models/userdata/lizibo/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server daemon pid-update-loop
+naie     2537537  0.0  0.0    06:24:19 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/multiplex-server/e0e6952a313d583840d50b387ab40c7bba7e66b79d95be1f22b3e7fc0706ae74.js 13e2df50-a4b9-4a83-b64c-3f36b13e00b4 0
+naie     3935248  0.0  0.0  1-07:35:39 kerminal -a never
+naie     2537994  0.0  0.0    06:24:17 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/extensions/markdown-language-features/dist/serverWorkerMain --node-ipc --clientProcessId=2537748
+naie     2574010  0.0  0.0    05:43:21 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=2537748
+benchmark_related_processes:
+disk:
+Filesystem      Size  Used Avail Use% Mounted on
+/model         1000T  416T  585T  42% /home/work/user-job-dir/app/slai/user-fenfenhzong
+benchmark_artifacts_size:
+13M	models/sharp-322m-mlx/adaptation/benchmark
+
+final_postcheck_utc:
+2026-10-27T10:44:53Z
+final_npu_process_table:
+| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |
++===========================+===============+====================================================+
+| No running processes found in NPU 0                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 1                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 2                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 3                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 4                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 5                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 6                                                            |
++===========================+===============+====================================================+
+| No running processes found in NPU 7                                                            |
++===========================+===============+====================================================+
+final_disk:
+Filesystem      Size  Used Avail Use% Mounted on
+/model         1000T  416T  585T  42% /home/work/user-job-dir/app/slai/user-fenfenhzong
+final_benchmark_dir_size:
+13M	models/sharp-322m-mlx/adaptation/benchmark

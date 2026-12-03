@@ -1,0 +1,59 @@
+{
+  "model": "ya9919/sharp-421m-ce-200k",
+  "revision": "cac34f4da673f83ffd146ff30df605b27637a6f4",
+  "device": "npu:0",
+  "precision": "BF16 autocast",
+  "mode": "Eager",
+  "compile": false,
+  "fast": false,
+  "mha_fastpath": false,
+  "warmup": 3,
+  "active_steps": 1,
+  "activities": [
+    "CPU",
+    "NPU"
+  ],
+  "profiler_level": "L1",
+  "record_shapes": true,
+  "profile_memory": false,
+  "model_loading_time_ms": 6759.060580283403,
+  "warmup_total_ms": 577.4217396974564,
+  "profiler_init_ms": 1.6425000503659248,
+  "profiler_start_ms": 120.09572982788086,
+  "active_request_wall_ms": 54.59868023172021,
+  "profiler_step_ms": 5798.941389657557,
+  "profiler_stop_export_ms": 0.11711986735463142,
+  "profiling_session_wall_ms": 5975.403499789536,
+  "timing_note": "active_request_wall_ms is synchronized request interval; profiling_session_wall_ms includes profiler init/start/step/stop/export and must not be used as benchmark latency",
+  "output": {
+    "model": "laya-rl-agent",
+    "answers": {
+      "decision01": {
+        "type": "choice",
+        "choice": "1",
+        "probabilities": {
+          "1": 0.3512,
+          "2": 0.3345,
+          "3": 0.3143
+        },
+        "confidence": 0.0009,
+        "answer_confidence": 0.3512,
+        "action": {
+          "act_probability": 1.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 81,
+      "output_tokens": 0,
+      "state_tokens": 32,
+      "state_tokens_dropped": 0,
+      "truncated": false,
+      "truncated_questions": []
+    }
+  },
+  "parameter_devices": [
+    "npu:0"
+  ],
+  "parameter_dtype": "torch.float32"
+}

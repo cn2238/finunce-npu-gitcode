@@ -1,0 +1,508 @@
+{
+  "generated_utc": "2026-10-28T19:02:48.722863+00:00",
+  "current_processes_checked": "models/sharp-9b/adaptation/resource_snapshots/processes_after_report.txt",
+  "benchmark": {
+    "cpu_before": {
+      "npu": {
+        "path": "models/sharp-9b/adaptation/resource_snapshots/npu_before_benchmark_npu.txt",
+        "chip_count": 16,
+        "hbm_used_mb": [
+          60207,
+          59945,
+          60226,
+          59934,
+          60213,
+          59941,
+          60215,
+          59938,
+          60140,
+          59848,
+          60139,
+          59850,
+          60138,
+          59850,
+          60128,
+          59861
+        ],
+        "hbm_used_gib": [
+          58.796,
+          58.54,
+          58.814,
+          58.529,
+          58.802,
+          58.536,
+          58.804,
+          58.533,
+          58.73,
+          58.445,
+          58.729,
+          58.447,
+          58.729,
+          58.447,
+          58.719,
+          58.458
+        ],
+        "free_mb": [
+          5329,
+          5591,
+          5310,
+          5602,
+          5323,
+          5595,
+          5321,
+          5598,
+          5396,
+          5688,
+          5397,
+          5686,
+          5398,
+          5686,
+          5408,
+          5675
+        ],
+        "max_used_mb": 60226
+      },
+      "memory": {
+        "path": "models/sharp-9b/adaptation/resource_snapshots/memory_before_benchmark_cpu.txt",
+        "raw": "               total        used        free      shared  buff/cache   available\nMem:           2.0Ti       1.3Ti       488Gi       622Gi       837Gi       690Gi\nSwap:             0B          0B          0B\n",
+        "mem_total": "2.0Ti",
+        "mem_used": "1.3Ti",
+        "mem_free": "488Gi",
+        "mem_available": "690Gi"
+      },
+      "disk": {
+        "path": "models/sharp-9b/adaptation/resource_snapshots/root_before_benchmark_cpu.txt",
+        "raw": "Filesystem      Size  Used Avail Use% Mounted on\noverlay          10G  7.0G  3.1G  70% /\n"
+      }
+    },
+    "cpu_after": {
+      "npu": {
+        "path": "models/sharp-9b/adaptation/resource_snapshots/npu_after_benchmark_npu.txt",
+        "chip_count": 16,
+        "hbm_used_mb": [
+          60206,
+          59946,
+          60226,
+          59935,
+          60214,
+          59941,
+          60215,
+          59938,
+          60141,
+          59848,
+          60139,
+          59850,
+          60138,
+          59850,
+          60129,
+          59861
+        ],
+        "hbm_used_gib": [
+          58.795,
+          58.541,
+          58.814,
+          58.53,
+          58.803,
+          58.536,
+          58.804,
+          58.533,
+          58.731,
+          58.445,
+          58.729,
+          58.447,
+          58.729,
+          58.447,
+          58.72,
+          58.458
+        ],
+        "free_mb": [
+          5330,
+          5590,
+          5310,
+          5601,
+          5322,
+          5595,
+          5321,
+          5598,
+          5395,
+          5688,
+          5397,
+          5686,
+          5398,
+          5686,
+          5407,
+          5675
+        ],
+        "max_used_mb": 60226
+      },
+      "memory": {
+        "path": "models/sharp-9b/adaptation/resource_snapshots/memory_after_benchmark_cpu.txt",
+        "raw": "               total        used        free      shared  buff/cache   available\nMem:           2.0Ti       1.3Ti       485Gi       622Gi       838Gi       690Gi\nSwap:             0B          0B          0B\n",
+        "mem_total": "2.0Ti",
+        "mem_used": "1.3Ti",
+        "mem_free": "485Gi",
+        "mem_available": "690Gi"
+      },
+      "disk": {
+        "path": "models/sharp-9b/adaptation/resource_snapshots/root_after_benchmark_cpu.txt",
+        "raw": "Filesystem      Size  Used Avail Use% Mounted on\noverlay          10G  7.0G  3.1G  70% /\n"
+      }
+    },
+    "npu_before": {
+      "npu": {
+        "path": "models/sharp-9b/adaptation/resource_snapshots/npu_before_benchmark_npu.txt",
+        "chip_count": 16,
+        "hbm_used_mb": [
+          60207,
+          59945,
+          60226,
+          59934,
+          60213,
+          59941,
+          60215,
+          59938,
+          60140,
+          59848,
+          60139,
+          59850,
+          60138,
+          59850,
+          60128,
+          59861
+        ],
+        "hbm_used_gib": [
+          58.796,
+          58.54,
+          58.814,
+          58.529,
+          58.802,
+          58.536,
+          58.804,
+          58.533,
+          58.73,
+          58.445,
+          58.729,
+          58.447,
+          58.729,
+          58.447,
+          58.719,
+          58.458
+        ],
+        "free_mb": [
+          5329,
+          5591,
+          5310,
+          5602,
+          5323,
+          5595,
+          5321,
+          5598,
+          5396,
+          5688,
+          5397,
+          5686,
+          5398,
+          5686,
+          5408,
+          5675
+        ],
+        "max_used_mb": 60226
+      },
+      "memory": {
+        "path": "models/sharp-9b/adaptation/resource_snapshots/memory_before_benchmark_npu.txt",
+        "raw": "               total        used        free      shared  buff/cache   available\nMem:           2.0Ti       1.3Ti       487Gi       622Gi       836Gi       690Gi\nSwap:             0B          0B          0B\n",
+        "mem_total": "2.0Ti",
+        "mem_used": "1.3Ti",
+        "mem_free": "487Gi",
+        "mem_available": "690Gi"
+      },
+      "disk": {
+        "path": "models/sharp-9b/adaptation/resource_snapshots/root_before_benchmark_npu.txt",
+        "raw": "Filesystem      Size  Used Avail Use% Mounted on\noverlay          10G  7.0G  3.1G  70% /\n"
+      }
+    },
+    "npu_after": {
+      "npu": {
+        "path": "models/sharp-9b/adaptation/resource_snapshots/npu_after_benchmark_npu.txt",
+        "chip_count": 16,
+        "hbm_used_mb": [
+          60206,
+          59946,
+          60226,
+          59935,
+          60214,
+          59941,
+          60215,
+          59938,
+          60141,
+          59848,
+          60139,
+          59850,
+          60138,
+          59850,
+          60129,
+          59861
+        ],
+        "hbm_used_gib": [
+          58.795,
+          58.541,
+          58.814,
+          58.53,
+          58.803,
+          58.536,
+          58.804,
+          58.533,
+          58.731,
+          58.445,
+          58.729,
+          58.447,
+          58.729,
+          58.447,
+          58.72,
+          58.458
+        ],
+        "free_mb": [
+          5330,
+          5590,
+          5310,
+          5601,
+          5322,
+          5595,
+          5321,
+          5598,
+          5395,
+          5688,
+          5397,
+          5686,
+          5398,
+          5686,
+          5407,
+          5675
+        ],
+        "max_used_mb": 60226
+      },
+      "memory": {
+        "path": "models/sharp-9b/adaptation/resource_snapshots/memory_after_benchmark_npu.txt",
+        "raw": "               total        used        free      shared  buff/cache   available\nMem:           2.0Ti       1.3Ti       488Gi       622Gi       836Gi       690Gi\nSwap:             0B          0B          0B\n",
+        "mem_total": "2.0Ti",
+        "mem_used": "1.3Ti",
+        "mem_free": "488Gi",
+        "mem_available": "690Gi"
+      },
+      "disk": {
+        "path": "models/sharp-9b/adaptation/resource_snapshots/root_after_benchmark_npu.txt",
+        "raw": "Filesystem      Size  Used Avail Use% Mounted on\noverlay          10G  7.0G  3.1G  70% /\n"
+      }
+    }
+  },
+  "profiling": {
+    "before": {
+      "npu": {
+        "path": "models/sharp-9b/adaptation/benchmark/resource_snapshots/npu_before_profiling.txt",
+        "chip_count": 16,
+        "hbm_used_mb": [
+          60206,
+          59945,
+          60225,
+          59933,
+          60213,
+          59941,
+          60214,
+          59938,
+          60141,
+          59848,
+          60139,
+          59850,
+          60138,
+          59850,
+          60128,
+          59861
+        ],
+        "hbm_used_gib": [
+          58.795,
+          58.54,
+          58.813,
+          58.528,
+          58.802,
+          58.536,
+          58.803,
+          58.533,
+          58.731,
+          58.445,
+          58.729,
+          58.447,
+          58.729,
+          58.447,
+          58.719,
+          58.458
+        ],
+        "free_mb": [
+          5330,
+          5591,
+          5311,
+          5603,
+          5323,
+          5595,
+          5322,
+          5598,
+          5395,
+          5688,
+          5397,
+          5686,
+          5398,
+          5686,
+          5408,
+          5675
+        ],
+        "max_used_mb": 60225
+      }
+    },
+    "after": {
+      "npu": {
+        "path": "models/sharp-9b/adaptation/benchmark/resource_snapshots/npu_after_profiling.txt",
+        "chip_count": 16,
+        "hbm_used_mb": [
+          60207,
+          59946,
+          60226,
+          59935,
+          60214,
+          59941,
+          60214,
+          59938,
+          60141,
+          59848,
+          60139,
+          59850,
+          60138,
+          59850,
+          60128,
+          59861
+        ],
+        "hbm_used_gib": [
+          58.796,
+          58.541,
+          58.814,
+          58.53,
+          58.803,
+          58.536,
+          58.803,
+          58.533,
+          58.731,
+          58.445,
+          58.729,
+          58.447,
+          58.729,
+          58.447,
+          58.719,
+          58.458
+        ],
+        "free_mb": [
+          5329,
+          5590,
+          5310,
+          5601,
+          5322,
+          5595,
+          5322,
+          5598,
+          5395,
+          5688,
+          5397,
+          5686,
+          5398,
+          5686,
+          5408,
+          5675
+        ],
+        "max_used_mb": 60226
+      },
+      "disk": {
+        "path": "models/sharp-9b/adaptation/benchmark/resource_snapshots/root_after_profiling.txt",
+        "raw": "Filesystem      Size  Used Avail Use% Mounted on\noverlay          10G  7.0G  3.1G  70% /\n"
+      }
+    }
+  },
+  "after_report": {
+    "memory": {
+      "path": "models/sharp-9b/adaptation/resource_snapshots/memory_after_report.txt",
+      "raw": "               total        used        free      shared  buff/cache   available\nMem:           2.0Ti       1.3Ti       486Gi       622Gi       839Gi       691Gi\nSwap:             0B          0B          0B\n",
+      "mem_total": "2.0Ti",
+      "mem_used": "1.3Ti",
+      "mem_free": "486Gi",
+      "mem_available": "691Gi"
+    },
+    "disk": {
+      "path": "models/sharp-9b/adaptation/resource_snapshots/disk_after_report.txt",
+      "raw": "Filesystem      Size  Used Avail Use% Mounted on\noverlay          10G  7.0G  3.1G  70% /\n/model         1000T  420T  581T  42% /home/work/user-job-dir/app/slai/user-fenfenhzong\nFilesystem            Inodes     IUsed         IFree IUse% Mounted on\noverlay            146484224   1749888     144734336    2% /\n/model         4294967296000 266220446 4294701075554    1% /home/work/user-job-dir/app/slai/user-fenfenhzong\n"
+    },
+    "npu": {
+      "path": "models/sharp-9b/adaptation/resource_snapshots/npu_after_report.txt",
+      "chip_count": 16,
+      "hbm_used_mb": [
+        60207,
+        59945,
+        60225,
+        59934,
+        60214,
+        59941,
+        60215,
+        59938,
+        60141,
+        59848,
+        60139,
+        59850,
+        60138,
+        59850,
+        60128,
+        59861
+      ],
+      "hbm_used_gib": [
+        58.796,
+        58.54,
+        58.813,
+        58.529,
+        58.803,
+        58.536,
+        58.804,
+        58.533,
+        58.731,
+        58.445,
+        58.729,
+        58.447,
+        58.729,
+        58.447,
+        58.719,
+        58.458
+      ],
+      "free_mb": [
+        5329,
+        5591,
+        5311,
+        5602,
+        5322,
+        5595,
+        5321,
+        5598,
+        5395,
+        5688,
+        5397,
+        5686,
+        5398,
+        5686,
+        5408,
+        5675
+      ],
+      "max_used_mb": 60225
+    }
+  },
+  "process_snapshots": {
+    "during_benchmark_cpu": "models/sharp-9b/adaptation/resource_snapshots/processes_20261028T184827Z.txt",
+    "after_report": "models/sharp-9b/adaptation/resource_snapshots/processes_after_report.txt"
+  },
+  "notes": [
+    "npu-smi snapshots show 8 logical NPUs / 16 physical Chips healthy with approximately 59.8-60.2 GiB HBM used per Chip; benchmark model process was absent from the after snapshot.",
+    "Process snapshots were recorded without terminating other users or system services.",
+    "HBM baseline was persistent pre-existing occupancy; this benchmark used four logical devices 0-3 and CPU/meta weight staging."
+  ]
+}

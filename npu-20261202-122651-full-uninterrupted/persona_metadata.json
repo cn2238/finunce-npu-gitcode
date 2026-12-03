@@ -1,0 +1,11 @@
+{
+  "revision": "consumer-credit-2m-20261013",
+  "persona_revision": "consumer-credit-2m-20261013",
+  "panel_rows": 2000000,
+  "selected_panel_method": "simple_random_without_replacement",
+  "selected_panel_seed": 20261013,
+  "language": "en",
+  "weight_kind": "uniform",
+  "row_number_policy": "preserve_original_source_row_number_and_sorted_panel_order",
+  "record_type": "fixed_experiment_persona_panel"
+}

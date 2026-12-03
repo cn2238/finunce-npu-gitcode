@@ -1,0 +1,77 @@
+{
+  "model": "ya9919/sharp-421m-3rounds",
+  "revision": "fa5e89a1de123ae8e064bdc836eecd6d7b631fc5",
+  "requests": [
+    {
+      "index": 0,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.004400000000000015,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "cpu_elapsed_ms": 11083.649389911443,
+      "npu_elapsed_ms": 524.860919918865,
+      "input_tokens_cpu": 81,
+      "input_tokens_npu": 81
+    },
+    {
+      "index": 1,
+      "cpu_choice": "C",
+      "npu_choice": "C",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.003400000000000014,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "cpu_elapsed_ms": 10127.09199031815,
+      "npu_elapsed_ms": 40.662460029125214,
+      "input_tokens_cpu": 91,
+      "input_tokens_npu": 91
+    },
+    {
+      "index": 2,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.0021999999999999797,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "cpu_elapsed_ms": 9898.105939850211,
+      "npu_elapsed_ms": 43.85339980944991,
+      "input_tokens_cpu": 70,
+      "input_tokens_npu": 70
+    },
+    {
+      "index": 3,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.00040000000000001146,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "cpu_elapsed_ms": 9919.219130184501,
+      "npu_elapsed_ms": 41.940680239349604,
+      "input_tokens_cpu": 66,
+      "input_tokens_npu": 66
+    },
+    {
+      "index": 4,
+      "cpu_choice": "1",
+      "npu_choice": "1",
+      "choice_match": true,
+      "max_probability_abs_diff": 0.0032999999999999696,
+      "cpu_finite": true,
+      "npu_finite": true,
+      "cpu_elapsed_ms": 10227.820499800146,
+      "npu_elapsed_ms": 44.02582999318838,
+      "input_tokens_cpu": 152,
+      "input_tokens_npu": 152
+    }
+  ],
+  "choice_match_count": 5,
+  "request_count": 5,
+  "finite_cpu": true,
+  "finite_npu": true,
+  "max_probability_abs_diff": 0.004400000000000015,
+  "numerical_acceptance": "误差已测量，数值验收尚未判定（无模型级阈值）"
+}

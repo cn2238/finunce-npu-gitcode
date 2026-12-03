@@ -1,0 +1,23 @@
+{
+  "policy_name": "financial_scenario_v2",
+  "economic_reference_year": 2022,
+  "open_bracket_lower_multiplier_bps": 12500,
+  "debt_bracket_position_bps": 5000,
+  "essential_consumption_share_bps": 7000,
+  "liquid_financial_asset_share_bps": 3910,
+  "mixed_housing_mortgage_share_bps": 5000,
+  "missing_annual_income_cents": 7200000,
+  "missing_consumption_income_ratio_bps": 8000,
+  "missing_assets_income_months": 1,
+  "missing_debt_principal_cents": 5000000,
+  "old_debt_contracts": {
+    "housing": {
+      "annual_rate_bps": 542,
+      "term_months": 240
+    },
+    "other": {
+      "annual_rate_bps": 768,
+      "term_months": 36
+    }
+  }
+}

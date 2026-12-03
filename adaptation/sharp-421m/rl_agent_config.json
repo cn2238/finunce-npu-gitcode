@@ -1,0 +1,25 @@
+{
+  "encoder": "answerdotai/ModernBERT-large",
+  "head_layers": 2,
+  "max_len": 512,
+  "head_max_len": 256,
+  "max_prefixes": 6,
+  "act_costs": {
+    "escalate": 0.5
+  },
+  "cost_wrong_act": 3.0,
+  "amp_dtype": "bf16",
+  "model_name": "fin-laya-6-rounds",
+  "temperature": [
+    1.0776201486587524,
+    1.0,
+    1.0
+  ],
+  "temperature_by_options": {
+    "choice:3-5": 1.0669360160827637,
+    "choice:2": 1.1027063131332397,
+    "choice:6-10": 1.0735206604003906,
+    "choice:11+": 1.1108461618423462
+  },
+  "fine_tuned": true
+}

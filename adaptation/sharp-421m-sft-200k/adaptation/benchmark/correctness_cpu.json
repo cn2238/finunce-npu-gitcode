@@ -1,0 +1,255 @@
+{
+  "model": "ya9919/sharp-421m-sft-200k",
+  "revision": "e911ddb292bf94fedfddf24af40a1f8192b714c2",
+  "device": "cpu",
+  "precision": "BF16 autocast",
+  "mha_fastpath": false,
+  "load_ms": 50328.51128978655,
+  "parameter_devices": [
+    "cpu"
+  ],
+  "parameter_dtype": "torch.float32",
+  "requests": [
+    {
+      "index": 0,
+      "request": {
+        "state": {
+          "Household": "Independent synthetic example",
+          "Monthly income": 8000,
+          "Available cash": 15000,
+          "Monthly essential spending": 4000
+        },
+        "questions": {
+          "decision01": {
+            "type": "choice",
+            "instructions": "Choose the spending plan most suitable for this synthetic household.",
+            "criteria": {
+              "1": "Spend 1000 now and retain the remaining cash",
+              "2": "Spend 2000 now and retain the remaining cash",
+              "3": "Postpone the purchase"
+            }
+          }
+        }
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3495,
+              "2": 0.3314,
+              "3": 0.3191
+            },
+            "confidence": 0.0006,
+            "answer_confidence": 0.3495,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "choice": "1",
+      "finite": true,
+      "elapsed_ms": 11362.475680187345,
+      "usage": {
+        "input_tokens": 81,
+        "output_tokens": 0,
+        "state_tokens": 32,
+        "state_tokens_dropped": 0,
+        "truncated": false,
+        "truncated_questions": []
+      },
+      "token_ids_sha256": null
+    },
+    {
+      "index": 1,
+      "request": {
+        "state": {
+          "household": {
+            "income_monthly": 5000,
+            "essential_spending": 3500,
+            "cash": 1500
+          },
+          "event": "A temporary expense reduces cash available this month."
+        },
+        "questions": {
+          "decision01": {
+            "type": "choice",
+            "instructions": "Choose the household discretionary spending plan for this month.",
+            "criteria": {
+              "A": "Spend 500 while maintaining essential spending.",
+              "B": "Spend 250 while maintaining essential spending.",
+              "C": "Defer discretionary spending while maintaining essential spending."
+            }
+          }
+        }
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "C",
+            "probabilities": {
+              "A": 0.2584,
+              "B": 0.2906,
+              "C": 0.451
+            },
+            "confidence": 0.0279,
+            "answer_confidence": 0.451,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 91,
+          "output_tokens": 0,
+          "state_tokens": 40,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "choice": "C",
+      "finite": true,
+      "elapsed_ms": 9836.909410078079,
+      "usage": {
+        "input_tokens": 91,
+        "output_tokens": 0,
+        "state_tokens": 40,
+        "state_tokens_dropped": 0,
+        "truncated": false,
+        "truncated_questions": []
+      },
+      "token_ids_sha256": null
+    },
+    {
+      "index": 2,
+      "request": {
+        "state": "A household earns 12000 monthly, has 45000 cash, and plans a necessary purchase after a temporary medical bill.",
+        "questions": {
+          "decision01": {
+            "type": "choice",
+            "instructions": "Which funding plan should the household choose?",
+            "criteria": {
+              "1": "Pay the full amount in cash",
+              "2": "Use a short term loan",
+              "3": "Postpone the purchase",
+              "4": "Use a credit card"
+            }
+          }
+        }
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3783,
+              "2": 0.2416,
+              "3": 0.2353,
+              "4": 0.1449
+            },
+            "confidence": 0.0397,
+            "answer_confidence": 0.3783,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 70,
+          "output_tokens": 0,
+          "state_tokens": 24,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "choice": "1",
+      "finite": true,
+      "elapsed_ms": 9493.641119915992,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 0,
+        "state_tokens": 24,
+        "state_tokens_dropped": 0,
+        "truncated": false,
+        "truncated_questions": []
+      },
+      "token_ids_sha256": null
+    },
+    {
+      "index": 3,
+      "request": {
+        "state": {
+          "Household": "A family has irregular income, 9000 available cash, and essential spending of 7000.",
+          "context": "A one-time repair is required this month."
+        },
+        "questions": {
+          "decision01": {
+            "type": "choice",
+            "instructions": "Select the most suitable response.",
+            "criteria": {
+              "1": "Pay now",
+              "2": "Borrow",
+              "3": "Delay"
+            }
+          }
+        }
+      },
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.5988,
+              "2": 0.2385,
+              "3": 0.1627
+            },
+            "confidence": 0.1403,
+            "answer_confidence": 0.5988,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 66,
+          "output_tokens": 0,
+          "state_tokens": 38,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "choice": "1",
+      "finite": true,
+      "elapsed_ms": 9260.902890004218,
+      "usage": {
+        "input_tokens": 66,
+        "output_tokens": 0,
+        "state_tokens": 38,
+        "state_tokens_dropped": 0,
+        "truncated": false,
+        "truncated_questions": []
+      },
+      "token_ids_sha256": null
+    }
+  ]
+}

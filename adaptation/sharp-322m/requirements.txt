@@ -1,0 +1,2 @@
+git+https://github.com/NandhaKishorM/laya.git@68804629e8ccd9d616d48a40e87de9fabbeae069
+huggingface_hub

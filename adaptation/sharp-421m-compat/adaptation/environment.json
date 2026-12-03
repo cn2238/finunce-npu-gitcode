@@ -1,0 +1,11 @@
+{
+  "python": "3.12.13 (main, Aug  3 2026, 02:43:47) [GCC 12.3.1 (openEuler 12.3.1-105.oe2403sp3)]",
+  "platform": "Linux-5.10.0-216.0.0.115.oe2203sp4.aarch64-aarch64-with-glibc2.38",
+  "cwd": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu",
+  "project_git": "Command '['git', 'rev-parse', 'HEAD']' returned non-zero exit status 128.",
+  "torch_system": "Command '['python', '-c', 'import torch; print(torch.__version__)']' returned non-zero exit status 1.",
+  "torch": "2.12.0+cpu",
+  "torch_npu": "2.12.0",
+  "npu_available": true,
+  "npu_count": 16
+}

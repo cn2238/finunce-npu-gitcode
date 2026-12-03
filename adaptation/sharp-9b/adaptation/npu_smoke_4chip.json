@@ -1,0 +1,40 @@
+{
+  "device": "npu:0,npu:1,npu:2,npu:3",
+  "visible_devices": "0,1,2,3",
+  "load_ms": 8397.302219644189,
+  "infer_ms": 10544.699749909341,
+  "output": {
+    "qid": "synthetic_active_credit_card",
+    "candidate_ids": [
+      "1",
+      "2"
+    ],
+    "logits": [
+      0.41960984468460083,
+      2.4864602088928223
+    ],
+    "probabilities": [
+      0.11236079037189484,
+      0.8876392245292664
+    ],
+    "prediction_index": 1,
+    "prediction": "2"
+  },
+  "parameter_devices": [
+    "meta",
+    "npu:0",
+    "npu:1",
+    "npu:2",
+    "npu:3"
+  ],
+  "head_device": "npu:3",
+  "backbone_dtypes": [
+    "torch.bfloat16",
+    "torch.float32"
+  ],
+  "head_dtype": "torch.float32",
+  "finite": true,
+  "mha_fastpath": false,
+  "compile": false,
+  "mode": "Eager"
+}

@@ -1,0 +1,10 @@
+{
+  "model_id": "ya9919/sharp-421m-sft-200k",
+  "revision": "e911ddb292bf94fedfddf24af40a1f8192b714c2",
+  "model_type": "Custom native Laya decision model",
+  "files": ["model.safetensors", "rl_agent_config.json", "encoder/config.json", "tokenizer/tokenizer.json"],
+  "architecture": {"encoder": "answerdotai/ModernBERT-large", "hidden_size": 1024, "layers": 28, "head_layers": 2, "parameters": 421293830},
+  "precision_source": "native BF16 per release_metadata.json",
+  "entry": "laya.agent.Agent(local_path, device, compile=False, fast=False)",
+  "adaptation": "Eager BF16 autocast with MHA Fast Path disabled"
+}

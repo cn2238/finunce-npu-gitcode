@@ -1,0 +1,153 @@
+{
+  "model": "ya9919/sharp-4b-head-200k",
+  "revision": "6cca82b31597b0cc56a1c4e0595d39794781ae95",
+  "protocol": {
+    "warmup": 10,
+    "formal": 100,
+    "input": "../example_request.json",
+    "candidate_count": 2,
+    "mode": "Eager",
+    "compile": false,
+    "mha_fastpath": false,
+    "cpu_threads": 4,
+    "npu_devices": "ASCEND_RT_VISIBLE_DEVICES=0,1; logical npu:0,npu:1; explicit sync on both"
+  },
+  "cpu": {
+    "loading_ms": 5128.280019853264,
+    "stage_stats": {
+      "preprocess_ms": {
+        "count": 100,
+        "mean_ms": 1.6762001905590296,
+        "std_ms": 0.13641104127466186,
+        "p50_ms": 1.6902352217584848,
+        "p95_ms": 1.8579560797661543,
+        "min_ms": 1.3841697946190834,
+        "max_ms": 1.888819970190525,
+        "total_ms": 167.62001905590296,
+        "throughput_req_per_s": 596.5874515659672
+      },
+      "forward_ms": {
+        "count": 100,
+        "mean_ms": 14964.155177692883,
+        "std_ms": 587.650693328488,
+        "p50_ms": 15063.443979946896,
+        "p95_ms": 15830.253388406709,
+        "min_ms": 13589.908309746534,
+        "max_ms": 15915.138400159776,
+        "total_ms": 1496415.5177692883,
+        "throughput_req_per_s": 0.06682635859662184
+      },
+      "postprocess_ms": {
+        "count": 100,
+        "mean_ms": 0.17367414198815823,
+        "std_ms": 0.016942668808770857,
+        "p50_ms": 0.1789748203009367,
+        "p95_ms": 0.19902463536709547,
+        "min_ms": 0.13962993398308754,
+        "max_ms": 0.21191034466028214,
+        "total_ms": 17.367414198815823,
+        "throughput_req_per_s": 5757.909545729518
+      },
+      "e2e_ms": {
+        "count": 100,
+        "mean_ms": 14966.016490287147,
+        "std_ms": 587.6554173347166,
+        "p50_ms": 15065.234675072134,
+        "p95_ms": 15832.300182571635,
+        "min_ms": 13591.565859969705,
+        "max_ms": 15916.880080010742,
+        "total_ms": 1496601.6490287147,
+        "throughput_req_per_s": 0.06681804745096959
+      }
+    },
+    "formal_completed": 100,
+    "warmup_completed": 10,
+    "errors": [],
+    "all_finite": true,
+    "choices": [
+      "2"
+    ],
+    "parameter_devices": [
+      "cpu"
+    ]
+  },
+  "npu": {
+    "loading_ms": 6896.082540042698,
+    "stage_stats": {
+      "preprocess_ms": {
+        "count": 100,
+        "mean_ms": 1.3750925054773688,
+        "std_ms": 0.4792640248703073,
+        "p50_ms": 1.3240352272987366,
+        "p95_ms": 1.4329979894682765,
+        "min_ms": 1.2291204184293747,
+        "max_ms": 6.093290168792009,
+        "total_ms": 137.50925054773688,
+        "throughput_req_per_s": 727.2238020473001
+      },
+      "forward_ms": {
+        "count": 100,
+        "mean_ms": 1012.5840040203184,
+        "std_ms": 2.002798653755779,
+        "p50_ms": 1012.3287900350988,
+        "p95_ms": 1013.5605337796733,
+        "min_ms": 1010.8642000705004,
+        "max_ms": 1031.4383199438453,
+        "total_ms": 101258.40040203184,
+        "throughput_req_per_s": 0.9875723851351045
+      },
+      "postprocess_ms": {
+        "count": 100,
+        "mean_ms": 0.6132603297010064,
+        "std_ms": 0.0967289534566644,
+        "p50_ms": 0.6069950759410858,
+        "p95_ms": 0.7785844616591929,
+        "min_ms": 0.46493997797369957,
+        "max_ms": 0.9843101724982262,
+        "total_ms": 61.32603297010064,
+        "throughput_req_per_s": 1630.6288725500108
+      },
+      "e2e_ms": {
+        "count": 100,
+        "mean_ms": 1014.5802410971373,
+        "std_ms": 2.112053592826158,
+        "p50_ms": 1014.3220901954919,
+        "p95_ms": 1015.4827546561137,
+        "min_ms": 1012.6804299652576,
+        "max_ms": 1033.3450301550329,
+        "total_ms": 101458.02410971373,
+        "throughput_req_per_s": 0.9856292873579219
+      }
+    },
+    "formal_completed": 100,
+    "warmup_completed": 10,
+    "errors": [],
+    "all_finite": true,
+    "choices": [
+      "2"
+    ],
+    "parameter_devices": [
+      "meta",
+      "npu:0",
+      "npu:1"
+    ],
+    "head_device": "npu:1"
+  },
+  "speedup_cpu_mean_over_npu_mean": {
+    "preprocess_ms": 1.2189726755707464,
+    "forward_ms": 14.778186420365982,
+    "postprocess_ms": 0.28319807034124095,
+    "e2e_ms": 14.750944167908628
+  },
+  "stability": {
+    "cpu_formal_choice_set": [
+      "2"
+    ],
+    "npu_formal_choice_set": [
+      "2"
+    ],
+    "cpu_all_finite": true,
+    "npu_all_finite": true,
+    "cpu_npu_formal_choice_match": true
+  }
+}

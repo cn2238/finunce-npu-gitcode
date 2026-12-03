@@ -1,0 +1,47 @@
+{
+  "source_dir": "models/sharp-421m-sft-50k/adaptation/benchmark/profiling",
+  "detected_files": [
+    "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1012550_20261029122441813_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db"
+  ],
+  "missing_inputs": [
+    "api_statistic.csv",
+    "step_trace_time.csv"
+  ],
+  "step_summary": {
+    "step_count": 0
+  },
+  "api_summary": {
+    "row_count": 0,
+    "total_api_calls": 0,
+    "top_by_total_time": []
+  },
+  "op_summary": {
+    "row_count": 0,
+    "total_api_calls": 0,
+    "top_by_total_time": []
+  },
+  "kernel_summary": {
+    "row_count": 0,
+    "top_by_total_time": []
+  },
+  "cluster_db": {
+    "db_path": "models/sharp-421m-sft-50k/adaptation/benchmark/profiling/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1012550_20261029122441813_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db",
+    "tables": [
+      "StepTraceTime"
+    ],
+    "npu_op_summary": {
+      "row_count": 0,
+      "total_calls": 0,
+      "top_by_total_time": []
+    },
+    "warnings": [
+      "Could not find operator table in analysis.db. Tables: StepTraceTime"
+    ]
+  },
+  "warnings": [
+    "api_statistic.csv missing",
+    "step_trace_time.csv missing",
+    "Could not find operator table in analysis.db. Tables: StepTraceTime"
+  ],
+  "_source_dir": "models/sharp-421m-sft-50k/adaptation/benchmark/profiling"
+}

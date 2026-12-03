@@ -1,0 +1,3105 @@
+{
+  "model": "ya9919/sharp-421m-3rounds-mlx",
+  "revision": "39ab3086ddf9069bc0cc1e06c767bb9cfa18870f",
+  "model_identity": "FinL three-rounds MLX checkpoint; converted to native PyTorch Laya",
+  "weights": {
+    "model": "ya9919/sharp-421m-3rounds-mlx",
+    "revision": "39ab3086ddf9069bc0cc1e06c767bb9cfa18870f",
+    "source_sha256": "c1ec4644c3ad6bf938a6ce88d05113045592bc911b03f28ff4e98b50650f5c0f",
+    "converted_sha256": "af285e056a9b604fe806ce764eed9cdb721da63bd46166ce260374762f892cb5",
+    "source_tensor_count": 206,
+    "converted_tensor_count": 206,
+    "parameter_elements": 421293830,
+    "source_dtypes": [
+      "torch.float16"
+    ],
+    "converted_dtypes": [
+      "torch.float16"
+    ],
+    "source_all_finite": true,
+    "converted_all_finite": true,
+    "conversion_max_abs_diff": 0.0,
+    "conversion_mismatches": [],
+    "native_3rounds_max_abs_diff": 0.0,
+    "native_3rounds_mismatches": [],
+    "model_state_key_count": 206,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "strict_load": "passed (Agent construction and key sets complete)",
+    "loaded_parameter_devices": [
+      "cpu"
+    ],
+    "loaded_parameter_dtype": "torch.float32",
+    "identity": "MLX 3-rounds tensors are elementwise identical to native 3-rounds after key remapping"
+  },
+  "protocol": {
+    "precision": "BF16 autocast",
+    "mode": "Eager",
+    "fast": false,
+    "compile": false,
+    "mha_fastpath": false,
+    "cpu_threads": 4,
+    "warmup": 10,
+    "formal": 100,
+    "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f"
+  },
+  "environment": {
+    "timestamp_utc": "2026-10-30T07:58:07Z",
+    "executable": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/bin/python",
+    "torch": "2.12.0+cpu",
+    "torch_npu": "2.12.0",
+    "npu_count": 16,
+    "npu_name": "Ascend910_9382",
+    "platform": "Linux-5.10.0-216.0.0.115.oe2203sp4.aarch64-aarch64-with-glibc2.38"
+  },
+  "correctness": {
+    "model": "ya9919/sharp-421m-3rounds-mlx",
+    "revision": "39ab3086ddf9069bc0cc1e06c767bb9cfa18870f",
+    "request_count": 5,
+    "choice_match_count": 5,
+    "finite_cpu": true,
+    "finite_npu": true,
+    "max_probability_abs_diff": 0.004400000000000015,
+    "requests": [
+      {
+        "index": 0,
+        "cpu_choice": "1",
+        "npu_choice": "1",
+        "choice_match": true,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "max_probability_abs_diff": 0.004400000000000015,
+        "cpu_output_sha256": "583c811ec3c22ff01b765a649930121f5313596fceaa87d0a08f76bb692f8af2",
+        "npu_output_sha256": "266540c1d3e405f2f3f7fd33c90c82d97fdf6d1fdc99ef82f30057fde42e1ce7",
+        "probabilities_cpu": {
+          "1": 0.383,
+          "2": 0.3347,
+          "3": 0.2823
+        },
+        "probabilities_npu": {
+          "1": 0.3874,
+          "2": 0.3342,
+          "3": 0.2784
+        }
+      },
+      {
+        "index": 1,
+        "cpu_choice": "C",
+        "npu_choice": "C",
+        "choice_match": true,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "max_probability_abs_diff": 0.003400000000000014,
+        "cpu_output_sha256": "d8d2f6aa60cbbd15ad845d5e5e92ac5aaaad64e645d4b739d2306d0cc45c2652",
+        "npu_output_sha256": "05b9e50f230a76c36288ec6ef792f840aebd88667fa452d79786e3d7167791bb",
+        "probabilities_cpu": {
+          "A": 0.2518,
+          "B": 0.286,
+          "C": 0.4622
+        },
+        "probabilities_npu": {
+          "A": 0.2484,
+          "B": 0.2873,
+          "C": 0.4643
+        }
+      },
+      {
+        "index": 2,
+        "cpu_choice": "1",
+        "npu_choice": "1",
+        "choice_match": true,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "max_probability_abs_diff": 0.0021999999999999797,
+        "cpu_output_sha256": "9d66ed1573356234156928852f4f1fdfd51f6a48dbcc16591d968ea8236d52d1",
+        "npu_output_sha256": "801dd58ab3989630561c24ea2c4d9b1929ae771874148401fa5fdae38d56e39a",
+        "probabilities_cpu": {
+          "1": 0.4879,
+          "2": 0.2105,
+          "3": 0.1727,
+          "4": 0.129
+        },
+        "probabilities_npu": {
+          "1": 0.4857,
+          "2": 0.212,
+          "3": 0.1733,
+          "4": 0.1289
+        }
+      },
+      {
+        "index": 3,
+        "cpu_choice": "1",
+        "npu_choice": "1",
+        "choice_match": true,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "max_probability_abs_diff": 0.00040000000000001146,
+        "cpu_output_sha256": "ec7dcc73988af5f0ee335d4d6623d02e6755765156ce5d0ea7a7bece794010d6",
+        "npu_output_sha256": "fcd23556ff654b3d36acfdf7e02b0720f3b593b378ee68e554673c87339a348f",
+        "probabilities_cpu": {
+          "1": 0.5994,
+          "2": 0.2058,
+          "3": 0.1948
+        },
+        "probabilities_npu": {
+          "1": 0.5994,
+          "2": 0.2054,
+          "3": 0.1952
+        }
+      },
+      {
+        "index": 4,
+        "cpu_choice": "1",
+        "npu_choice": "1",
+        "choice_match": true,
+        "cpu_finite": true,
+        "npu_finite": true,
+        "max_probability_abs_diff": 0.0032999999999999696,
+        "cpu_output_sha256": "1c33d1ce274b95014b422eb3b73efc2e2e55050d164cf12d6a4ab286f0bfff5b",
+        "npu_output_sha256": "e7d27e7e9094832befb78e48b3d9eca1e3528e5d5bf65550008ed20adecc3515",
+        "probabilities_cpu": {
+          "1": 0.317,
+          "2": 0.1173,
+          "3": 0.0684,
+          "4": 0.0598,
+          "5": 0.0536,
+          "6": 0.0761,
+          "7": 0.1515,
+          "8": 0.0494,
+          "9": 0.0606,
+          "10": 0.0264,
+          "11": 0.0199
+        },
+        "probabilities_npu": {
+          "1": 0.3203,
+          "2": 0.1155,
+          "3": 0.0679,
+          "4": 0.059,
+          "5": 0.0534,
+          "6": 0.0748,
+          "7": 0.1506,
+          "8": 0.0501,
+          "9": 0.0619,
+          "10": 0.0267,
+          "11": 0.0197
+        }
+      }
+    ]
+  },
+  "cpu": {
+    "model_loading_time_ms": 15173.88320993632,
+    "formal_completed": 100,
+    "e2e_ms_stats": {
+      "mean": 10262.244243621826,
+      "std": 448.7641086236364,
+      "p50": 10395.362520124763,
+      "p95": 10920.16587893013,
+      "min": 9418.57138974592,
+      "max": 11153.73620018363
+    },
+    "forward_ms_stats": {
+      "mean": 10258.596853190102,
+      "std": 448.6320883498841,
+      "p50": 10391.600179951638,
+      "p95": 10917.285466869362,
+      "min": 9411.889309994876,
+      "max": 11145.997419953346
+    },
+    "preprocess_ms_stats": {
+      "mean": 2.672186535783112,
+      "std": 1.5232304781364923,
+      "p50": 2.0906052086502314,
+      "p95": 6.584670837037265,
+      "min": 1.726479735225439,
+      "max": 8.366649970412254
+    },
+    "postprocess_ms_stats": {
+      "mean": 0.9652472613379359,
+      "std": 0.7107153876101485,
+      "p50": 0.6958900485187769,
+      "p95": 2.811363525688648,
+      "min": 0.5555301904678345,
+      "max": 3.793720155954361
+    },
+    "unattributed_ms_stats": {
+      "mean": 0.009956634603440762
+    },
+    "throughput_requests_per_s": 0.09744457218717226,
+    "outputs_finite": true,
+    "outputs_identical": true
+  },
+  "npu": {
+    "model_loading_time_ms": 4383.443760219961,
+    "formal_completed": 100,
+    "e2e_ms_stats": {
+      "mean": 35.44210889842361,
+      "std": 3.3698745232823297,
+      "p50": 33.282834803685546,
+      "p95": 40.00576166436076,
+      "min": 32.43613010272384,
+      "max": 50.16963975504041
+    },
+    "forward_ms_stats": {
+      "mean": 34.13799707777798,
+      "std": 3.211912488465697,
+      "p50": 32.04873506911099,
+      "p95": 38.36006345227361,
+      "min": 31.260660383850336,
+      "max": 47.407489735633135
+    },
+    "preprocess_ms_stats": {
+      "mean": 0.8572693122550845,
+      "std": 0.14939994411822322,
+      "p50": 0.8186702616512775,
+      "p95": 0.9383764816448091,
+      "min": 0.7609399035573006,
+      "max": 2.082920167595148
+    },
+    "postprocess_ms_stats": {
+      "mean": 0.3672132361680269,
+      "std": 0.16131891137067336,
+      "p50": 0.3375750966370106,
+      "p95": 0.42094956152141094,
+      "min": 0.3062700852751732,
+      "max": 1.8183300271630287
+    },
+    "unattributed_ms_stats": {
+      "mean": 0.07962927222251892
+    },
+    "throughput_requests_per_s": 28.21502532103776,
+    "outputs_finite": true,
+    "outputs_identical": true
+  },
+  "speedup": {
+    "e2e_mean": 289.54948118446384,
+    "forward_mean": 300.5037709100954,
+    "throughput_ratio": 289.54948118446384
+  },
+  "profiling": {
+    "metadata": {
+      "model": "SHARP-421M-3rounds-MLX",
+      "checkpoint_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-3rounds-mlx/adaptation/converted_checkpoint",
+      "request_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-3rounds-mlx/example_request.json",
+      "device": "npu:0",
+      "precision": "BF16 autocast with FP32 runtime parameters from FP16 MLX source",
+      "mode": "Eager",
+      "fast": false,
+      "compile": false,
+      "mha_fastpath_enabled": false,
+      "profiler_level": "L1",
+      "profile_dir": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-3rounds-mlx/adaptation/benchmark/profiling/l1_profile",
+      "warmup_count": 3,
+      "model_loading_time_ms": 54753.817540127784,
+      "warmup_latency_ms": [
+        705.4865900427103,
+        38.23890024796128,
+        37.089710123836994
+      ],
+      "profiled_request_latency_ms": 107.3814700357616,
+      "profile_wall_time_ms": 6038.96315023303,
+      "parameter_devices": [
+        "npu:0"
+      ],
+      "parameter_dtype": "torch.float32",
+      "output": {
+        "model": "laya-rl-agent",
+        "answers": {
+          "decision01": {
+            "type": "choice",
+            "choice": "1",
+            "probabilities": {
+              "1": 0.3874,
+              "2": 0.3342,
+              "3": 0.2784
+            },
+            "confidence": 0.0082,
+            "answer_confidence": 0.3874,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 81,
+          "output_tokens": 0,
+          "state_tokens": 32,
+          "state_tokens_dropped": 0,
+          "truncated": false,
+          "truncated_questions": []
+        }
+      },
+      "finite_output": true,
+      "resource_snapshots": {
+        "before": {
+          "smi": {
+            "returncode": 0,
+            "raw": "+------------------------------------------------------------------------------------------------+\n| npu-smi 25.5.2                   Version: 25.5.2                                               |\n+---------------------------+---------------+----------------------------------------------------+\n| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|\n| Chip  Phy-ID              | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |\n+===========================+===============+====================================================+\n| 0     Ascend910           | OK            | 190.7       44                0    / 0             |\n| 0     0                   | 0000:9D:00.0  | 0           0    / 0          60265/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 0     Ascend910           | OK            | -           43                0    / 0             |\n| 1     1                   | 0000:9F:00.0  | 0           0    / 0          59945/ 65536         |\n+===========================+===============+====================================================+\n| 1     Ascend910           | OK            | 177.4       43                0    / 0             |\n| 0     2                   | 0000:99:00.0  | 0           0    / 0          60225/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 1     Ascend910           | OK            | -           44                0    / 0             |\n| 1     3                   | 0000:9B:00.0  | 0           0    / 0          59934/ 65536         |\n+===========================+===============+====================================================+\n| 2     Ascend910           | OK            | 167.0       49                0    / 0             |\n| 0     4                   | 0000:95:00.0  | 0           0    / 0          60214/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 2     Ascend910           | OK            | -           47                0    / 0             |\n| 1     5                   | 0000:97:00.0  | 0           0    / 0          59941/ 65536         |\n+===========================+===============+====================================================+\n| 3     Ascend910           | OK            | 166.4       47                0    / 0             |\n| 0     6                   | 0000:91:00.0  | 0           0    / 0          60215/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 3     Ascend910           | OK            | -           48                0    / 0             |\n| 1     7                   | 0000:93:00.0  | 0           0    / 0          59938/ 65536         |\n+===========================+===============+====================================================+\n| 4     Ascend910           | OK            | 174.8       45                0    / 0             |\n| 0     8                   | 0000:8D:00.0  | 0           0    / 0          60141/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 4     Ascend910           | OK            | -           44                0    / 0             |\n| 1     9                   | 0000:8F:00.0  | 0           0    / 0          59848/ 65536         |\n+===========================+===============+====================================================+\n| 5     Ascend910           | OK            | 175.0       43                0    / 0             |\n| 0     10                  | 0000:89:00.0  | 0           0    / 0          60139/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 5     Ascend910           | OK            | -           44                0    / 0             |\n| 1     11                  | 0000:8B:00.0  | 0           0    / 0          59850/ 65536         |\n+===========================+===============+====================================================+\n| 6     Ascend910           | OK            | 170.0       47                0    / 0             |\n| 0     12                  | 0000:85:00.0  | 0           0    / 0          60138/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 6     Ascend910           | OK            | -           48                0    / 0             |\n| 1     13                  | 0000:87:00.0  | 0           0    / 0          59850/ 65536         |\n+===========================+===============+====================================================+\n| 7     Ascend910           | OK            | 163.4       48                0    / 0             |\n| 0     14                  | 0000:81:00.0  | 0           0    / 0          60128/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 7     Ascend910           | OK            | -           48                0    / 0             |\n| 1     15                  | 0000:83:00.0  | 0           0    / 0          59861/ 65536         |\n+===========================+===============+====================================================+\n+---------------------------+---------------+----------------------------------------------------+\n| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |\n+===========================+===============+====================================================+\n| 0       0                 | 2171941       | python                   | 113                     |\n+===========================+===============+====================================================+\n| No running processes found in NPU 1                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 2                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 3                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 4                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 5                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 6                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 7                                                            |\n+===========================+===============+====================================================+\n"
+          },
+          "disk": {
+            "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-3rounds-mlx/adaptation/benchmark/profiling",
+            "free_gib": 591977.2060050964,
+            "used_bytes": 463880942833664,
+            "free_bytes": 635630684942336,
+            "total_bytes": 1099511627776000
+          }
+        },
+        "after": {
+          "smi": {
+            "returncode": 0,
+            "raw": "+------------------------------------------------------------------------------------------------+\n| npu-smi 25.5.2                   Version: 25.5.2                                               |\n+---------------------------+---------------+----------------------------------------------------+\n| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|\n| Chip  Phy-ID              | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |\n+===========================+===============+====================================================+\n| 0     Ascend910           | OK            | 175.1       44                0    / 0             |\n| 0     0                   | 0000:9D:00.0  | 0           0    / 0          62961/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 0     Ascend910           | OK            | -           43                0    / 0             |\n| 1     1                   | 0000:9F:00.0  | 0           0    / 0          59945/ 65536         |\n+===========================+===============+====================================================+\n| 1     Ascend910           | OK            | 178.1       44                0    / 0             |\n| 0     2                   | 0000:99:00.0  | 0           0    / 0          60225/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 1     Ascend910           | OK            | -           45                0    / 0             |\n| 1     3                   | 0000:9B:00.0  | 0           0    / 0          59934/ 65536         |\n+===========================+===============+====================================================+\n| 2     Ascend910           | OK            | 884.6       79                0    / 0             |\n| 0     4                   | 0000:95:00.0  | 86          0    / 0          60454/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 2     Ascend910           | OK            | -           81                0    / 0             |\n| 1     5                   | 0000:97:00.0  | 86          0    / 0          60175/ 65536         |\n+===========================+===============+====================================================+\n| 3     Ascend910           | OK            | 952.5       82                0    / 0             |\n| 0     6                   | 0000:91:00.0  | 90          0    / 0          60454/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 3     Ascend910           | OK            | -           81                0    / 0             |\n| 1     7                   | 0000:93:00.0  | 88          0    / 0          60172/ 65536         |\n+===========================+===============+====================================================+\n| 4     Ascend910           | OK            | 932.3       73                0    / 0             |\n| 0     8                   | 0000:8D:00.0  | 90          0    / 0          60380/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 4     Ascend910           | OK            | -           72                0    / 0             |\n| 1     9                   | 0000:8F:00.0  | 91          0    / 0          60083/ 65536         |\n+===========================+===============+====================================================+\n| 5     Ascend910           | OK            | 896.1       66                0    / 0             |\n| 0     10                  | 0000:89:00.0  | 84          0    / 0          60379/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 5     Ascend910           | OK            | -           71                0    / 0             |\n| 1     11                  | 0000:8B:00.0  | 88          0    / 0          60084/ 65536         |\n+===========================+===============+====================================================+\n| 6     Ascend910           | OK            | 942.3       83                0    / 0             |\n| 0     12                  | 0000:85:00.0  | 90          0    / 0          60377/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 6     Ascend910           | OK            | -           78                0    / 0             |\n| 1     13                  | 0000:87:00.0  | 90          0    / 0          60084/ 65536         |\n+===========================+===============+====================================================+\n| 7     Ascend910           | OK            | 934.5       83                0    / 0             |\n| 0     14                  | 0000:81:00.0  | 91          0    / 0          60367/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 7     Ascend910           | OK            | -           81                0    / 0             |\n| 1     15                  | 0000:83:00.0  | 87          0    / 0          60095/ 65536         |\n+===========================+===============+====================================================+\n+---------------------------+---------------+----------------------------------------------------+\n| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |\n+===========================+===============+====================================================+\n| 0       0                 | 2171941       | python                   | 2809                    |\n+===========================+===============+====================================================+\n| No running processes found in NPU 1                                                            |\n+===========================+===============+====================================================+\n| 2       0                 | 2173284       | python3                  | 291                     |\n| 2       1                 | 2173285       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 3       0                 | 2173286       | python3                  | 291                     |\n| 3       1                 | 2173287       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 4       0                 | 2173288       | python3                  | 291                     |\n| 4       1                 | 2173289       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 5       0                 | 2173290       | python3                  | 291                     |\n| 5       1                 | 2173291       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 6       0                 | 2173292       | python3                  | 291                     |\n| 6       1                 | 2173293       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 7       0                 | 2173294       | python3                  | 291                     |\n| 7       1                 | 2173295       | python3                  | 291                     |\n+===========================+===============+====================================================+\n"
+          },
+          "disk": {
+            "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-3rounds-mlx/adaptation/benchmark/profiling",
+            "free_gib": 591942.7091369629,
+            "used_bytes": 463917983563776,
+            "free_bytes": 635593644212224,
+            "total_bytes": 1099511627776000
+          }
+        }
+      }
+    },
+    "analysis": {
+      "source_dir": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_2171941_20261030154923556_ascend_pt/ASCEND_PROFILER_OUTPUT",
+      "detected_files": [
+        "api_statistic.csv",
+        "step_trace_time.csv",
+        "op_statistic.csv",
+        "kernel_details.csv",
+        "trace_view.json",
+        "analysis.db"
+      ],
+      "missing_inputs": [],
+      "step_summary": {
+        "step_count": 1,
+        "total_time_ms": 103.141,
+        "avg_time_ms": 103.141,
+        "compute_time_ms": 19.0179,
+        "communication_time_ms": 0.0
+      },
+      "api_summary": {
+        "row_count": 54,
+        "total_api_calls": 7586,
+        "top_by_total_time": [
+          {
+            "name": "launch",
+            "count": 2175,
+            "total_time_ms": 17.3688,
+            "avg_time_ms": 0.008
+          },
+          {
+            "name": "aclrtLaunchKernelWithHostArgs",
+            "count": 2175,
+            "total_time_ms": 13.8466,
+            "avg_time_ms": 0.0064
+          },
+          {
+            "name": "aclnnInplaceCopy",
+            "count": 501,
+            "total_time_ms": 6.6481,
+            "avg_time_ms": 0.0133
+          },
+          {
+            "name": "aclnnMatmul",
+            "count": 196,
+            "total_time_ms": 2.9291,
+            "avg_time_ms": 0.0149
+          },
+          {
+            "name": "aclnnCat",
+            "count": 85,
+            "total_time_ms": 2.8306,
+            "avg_time_ms": 0.0333
+          },
+          {
+            "name": "aclnnMul",
+            "count": 141,
+            "total_time_ms": 2.5148,
+            "avg_time_ms": 0.0178
+          },
+          {
+            "name": "aclnnNeg",
+            "count": 57,
+            "total_time_ms": 2.0852,
+            "avg_time_ms": 0.0366
+          },
+          {
+            "name": "aclnnMuls",
+            "count": 112,
+            "total_time_ms": 1.574,
+            "avg_time_ms": 0.0141
+          },
+          {
+            "name": "aclnnAdd",
+            "count": 117,
+            "total_time_ms": 1.5015,
+            "avg_time_ms": 0.0128
+          },
+          {
+            "name": "aclnnLayerNorm",
+            "count": 62,
+            "total_time_ms": 1.1574,
+            "avg_time_ms": 0.0187
+          }
+        ]
+      },
+      "op_summary": {
+        "row_count": 37,
+        "total_api_calls": 2175,
+        "top_by_total_time": [
+          {
+            "name": "Transpose",
+            "count": 291,
+            "total_time_ms": 5.0011,
+            "avg_time_ms": 0.0172
+          },
+          {
+            "name": "Cast",
+            "count": 492,
+            "total_time_ms": 3.7015,
+            "avg_time_ms": 0.0075
+          },
+          {
+            "name": "Mul",
+            "count": 281,
+            "total_time_ms": 1.8074,
+            "avg_time_ms": 0.0064
+          },
+          {
+            "name": "MatMulV2",
+            "count": 128,
+            "total_time_ms": 1.2045,
+            "avg_time_ms": 0.0094
+          },
+          {
+            "name": "Add",
+            "count": 145,
+            "total_time_ms": 1.0431,
+            "avg_time_ms": 0.0072
+          },
+          {
+            "name": "LayerNormV3",
+            "count": 62,
+            "total_time_ms": 1.0367,
+            "avg_time_ms": 0.0167
+          },
+          {
+            "name": "SoftmaxV2",
+            "count": 30,
+            "total_time_ms": 0.8652,
+            "avg_time_ms": 0.0288
+          },
+          {
+            "name": "SelectV2",
+            "count": 28,
+            "total_time_ms": 0.6507,
+            "avg_time_ms": 0.0232
+          },
+          {
+            "name": "Slice",
+            "count": 168,
+            "total_time_ms": 0.612,
+            "avg_time_ms": 0.0036
+          },
+          {
+            "name": "AsStrided",
+            "count": 84,
+            "total_time_ms": 0.505,
+            "avg_time_ms": 0.006
+          }
+        ]
+      },
+      "kernel_summary": {
+        "row_count": 2175,
+        "top_by_total_time": [
+          {
+            "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+            "step": "0",
+            "input_shape": "\"16,81,64;3\"",
+            "total_time_ms": 0.0351
+          },
+          {
+            "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+            "step": "0",
+            "input_shape": "\"16,81,64;3\"",
+            "total_time_ms": 0.0349
+          },
+          {
+            "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+            "step": "0",
+            "input_shape": "\"16,81,64;3\"",
+            "total_time_ms": 0.0347
+          },
+          {
+            "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+            "step": "0",
+            "input_shape": "\"16,81,64;3\"",
+            "total_time_ms": 0.0347
+          },
+          {
+            "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+            "step": "0",
+            "input_shape": "\"16,81,64;3\"",
+            "total_time_ms": 0.0347
+          },
+          {
+            "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+            "step": "0",
+            "input_shape": "\"16,81,64;3\"",
+            "total_time_ms": 0.0334
+          },
+          {
+            "name": "aclnnInplaceCopy_CastAiCore_Cast",
+            "step": "0",
+            "input_shape": "\"5248,1024\"",
+            "total_time_ms": 0.0331
+          },
+          {
+            "name": "aclnnInplaceCopy_CastAiCore_Cast",
+            "step": "0",
+            "input_shape": "\"5248,1024\"",
+            "total_time_ms": 0.0331
+          },
+          {
+            "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+            "step": "0",
+            "input_shape": "\"16,81,64;3\"",
+            "total_time_ms": 0.033
+          },
+          {
+            "name": "aclnnInplaceCopy_CastAiCore_Cast",
+            "step": "0",
+            "input_shape": "\"5248,1024\"",
+            "total_time_ms": 0.0326
+          }
+        ]
+      },
+      "cluster_db": {
+        "db_path": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_2171941_20261030154923556_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db",
+        "tables": [
+          "StepTraceTime"
+        ],
+        "npu_op_summary": {
+          "row_count": 0,
+          "total_calls": 0,
+          "top_by_total_time": []
+        },
+        "warnings": [
+          "Could not find operator table in analysis.db. Tables: StepTraceTime"
+        ]
+      },
+      "warnings": [
+        "Could not find operator table in analysis.db. Tables: StepTraceTime"
+      ],
+      "_source_dir": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_2171941_20261030154923556_ascend_pt/ASCEND_PROFILER_OUTPUT"
+    },
+    "trace_analysis": {
+      "total_events": 38525,
+      "cpu_op_types": 79,
+      "npu_op_types": 101,
+      "d2h_count": 0,
+      "h2d_count": 3,
+      "fallback_ops": [],
+      "suspected_fallback_ops": [],
+      "fallback_evidence": {},
+      "compute_on_npu": [
+        "abs",
+        "add",
+        "addmm",
+        "all",
+        "as_strided",
+        "bitwise_not",
+        "cat",
+        "chunk",
+        "clamp",
+        "clamp_min",
+        "copy",
+        "cos",
+        "div",
+        "dropout",
+        "embedding",
+        "empty_like",
+        "empty_strided",
+        "eq",
+        "fill",
+        "flatten",
+        "gather",
+        "gelu",
+        "is_pinned",
+        "isneginf",
+        "layernorm",
+        "le",
+        "lift_fresh",
+        "local_scalar_dense",
+        "log",
+        "logical_not",
+        "masked_fill",
+        "matmul",
+        "mul",
+        "neg",
+        "numpy_t",
+        "pin_memory",
+        "relu",
+        "resize",
+        "resolve_conj",
+        "resolve_neg",
+        "safe_softmax",
+        "scalar_tensor",
+        "scaled_dot_product_attention_math",
+        "set",
+        "sin",
+        "softmax",
+        "split",
+        "stack",
+        "sub",
+        "sum",
+        "t",
+        "to_copy",
+        "topk",
+        "unbind",
+        "unflatten",
+        "unsafe_view",
+        "where",
+        "zero",
+        "zeros_like"
+      ],
+      "dispatch_on_cpu": [
+        "linear",
+        "scaled_dot_product_attention"
+      ],
+      "lightweight_on_cpu": [
+        "arange",
+        "clone",
+        "contiguous",
+        "detach",
+        "empty",
+        "expand",
+        "full",
+        "item",
+        "narrow",
+        "permute",
+        "select",
+        "slice",
+        "squeeze",
+        "to",
+        "transpose",
+        "unsqueeze",
+        "view",
+        "zeros"
+      ],
+      "has_fallback": false,
+      "fallback_confidence": "none",
+      "fallback_applicable": false,
+      "has_data_transfer": true,
+      "npu_ops": 3765,
+      "cpu_ops": 6016,
+      "fallback_ratio": 0.0,
+      "fallback_invocations": 0,
+      "top_cpu_ops": [
+        [
+          "as_strided",
+          716
+        ],
+        [
+          "to",
+          599
+        ],
+        [
+          "copy",
+          516
+        ],
+        [
+          "empty_strided",
+          480
+        ],
+        [
+          "to_copy",
+          478
+        ],
+        [
+          "linear",
+          256
+        ],
+        [
+          "mul",
+          253
+        ],
+        [
+          "transpose",
+          248
+        ],
+        [
+          "matmul",
+          196
+        ],
+        [
+          "layernorm",
+          186
+        ]
+      ],
+      "_file": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_2171941_20261030154923556_ascend_pt/ASCEND_PROFILER_OUTPUT/trace_view.json"
+    },
+    "manual_summary": {
+      "profile_output": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-3rounds-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_2171941_20261030154923556_ascend_pt/ASCEND_PROFILER_OUTPUT",
+      "files": {
+        "api_statistic.csv": true,
+        "op_statistic.csv": true,
+        "operator_details.csv": true,
+        "kernel_details.csv": true,
+        "task_time.csv": true,
+        "step_trace_time.csv": true,
+        "trace_view.json": true,
+        "analysis.db": true
+      },
+      "kernel_rows": 2175,
+      "top_kernels": [
+        {
+          "name": "aclnnInplaceCopy_CastAiCore_Cast",
+          "count": 468,
+          "total_us": 3653.96,
+          "mean_us": 7.808,
+          "min_us": 1.18,
+          "max_us": 33.12,
+          "type": "Cast",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnCat_TransposeAiCore_Transpose",
+          "count": 112,
+          "total_us": 1567.44,
+          "mean_us": 13.995,
+          "min_us": 10.16,
+          "max_us": 22.34,
+          "type": "Transpose",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+          "count": 58,
+          "total_us": 1281.02,
+          "mean_us": 22.087,
+          "min_us": 14.98,
+          "max_us": 35.08,
+          "type": "Transpose",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+          "count": 112,
+          "total_us": 1053.06,
+          "mean_us": 9.402,
+          "min_us": 6.84,
+          "max_us": 13.58,
+          "type": "MatMulV2",
+          "accelerator_core": "AI_CORE"
+        },
+        {
+          "name": "aclnnMul_MulAiCore_Mul",
+          "count": 141,
+          "total_us": 1044.86,
+          "mean_us": 7.41,
+          "min_us": 1.48,
+          "max_us": 14.7,
+          "type": "Mul",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnAdd_AddAiCore_Add",
+          "count": 145,
+          "total_us": 1043.08,
+          "mean_us": 7.194,
+          "min_us": 3.28,
+          "max_us": 12.38,
+          "type": "Add",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnLayerNormWithImplMode_LayerNormV3WithImplMode_LayerNormV3",
+          "count": 62,
+          "total_us": 1036.7,
+          "mean_us": 16.721,
+          "min_us": 5.48,
+          "max_us": 19.0,
+          "type": "LayerNormV3",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnNeg_TransposeAiCore_Transpose",
+          "count": 56,
+          "total_us": 1021.48,
+          "mean_us": 18.241,
+          "min_us": 13.58,
+          "max_us": 23.46,
+          "type": "Transpose",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+          "count": 30,
+          "total_us": 865.16,
+          "mean_us": 28.839,
+          "min_us": 2.88,
+          "max_us": 31.7,
+          "type": "SoftmaxV2",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnSWhere_SelectV2AiCore_SelectV2",
+          "count": 28,
+          "total_us": 650.68,
+          "mean_us": 23.239,
+          "min_us": 20.94,
+          "max_us": 25.62,
+          "type": "SelectV2",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnMatmul_TransposeAiCore_Transpose",
+          "count": 28,
+          "total_us": 567.94,
+          "mean_us": 20.284,
+          "min_us": 17.34,
+          "max_us": 31.26,
+          "type": "Transpose",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnMuls_MulAiCore_Mul",
+          "count": 112,
+          "total_us": 475.8,
+          "mean_us": 4.248,
+          "min_us": 1.84,
+          "max_us": 7.74,
+          "type": "Mul",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnAll_ReduceAll_ReduceAll",
+          "count": 28,
+          "total_us": 419.98,
+          "mean_us": 14.999,
+          "min_us": 14.24,
+          "max_us": 15.46,
+          "type": "ReduceAll",
+          "accelerator_core": "MIX_AIV"
+        },
+        {
+          "name": "aclnnMuls_TransposeAiCore_Transpose",
+          "count": 28,
+          "total_us": 415.44,
+          "mean_us": 14.837,
+          "min_us": 13.24,
+          "max_us": 16.92,
+          "type": "Transpose",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnNeg_NegAiCore_Neg",
+          "count": 57,
+          "total_us": 410.28,
+          "mean_us": 7.198,
+          "min_us": 1.36,
+          "max_us": 11.86,
+          "type": "Neg",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnMatmul_BatchMatMulNd_BatchMatMulV2",
+          "count": 56,
+          "total_us": 382.74,
+          "mean_us": 6.835,
+          "min_us": 5.9,
+          "max_us": 10.08,
+          "type": "BatchMatMulV2",
+          "accelerator_core": "AI_CORE"
+        },
+        {
+          "name": "aclnnMul_AsStridedAiCore_AsStrided",
+          "count": 56,
+          "total_us": 344.26,
+          "mean_us": 6.147,
+          "min_us": 5.74,
+          "max_us": 7.8,
+          "type": "AsStrided",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnMatmul_MulAiCore_Mul",
+          "count": 28,
+          "total_us": 286.74,
+          "mean_us": 10.241,
+          "min_us": 9.18,
+          "max_us": 13.36,
+          "type": "Mul",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnCat_ConcatD_ConcatD",
+          "count": 85,
+          "total_us": 286.42,
+          "mean_us": 3.37,
+          "min_us": 1.94,
+          "max_us": 4.04,
+          "type": "ConcatD",
+          "accelerator_core": "AI_VECTOR_CORE"
+        },
+        {
+          "name": "aclnnGelu_Gelu_Gelu",
+          "count": 30,
+          "total_us": 283.58,
+          "mean_us": 9.453,
+          "min_us": 1.42,
+          "max_us": 15.1,
+          "type": "Gelu",
+          "accelerator_core": "AI_VECTOR_CORE"
+        }
+      ],
+      "task_type_summary": [
+        {
+          "kernel_type": "AI_VECTOR_CORE",
+          "count": 1957,
+          "total_us": 16937.0,
+          "mean_us": 8.655
+        },
+        {
+          "kernel_type": "AI_CORE",
+          "count": 184,
+          "total_us": 1587.2,
+          "mean_us": 8.626
+        },
+        {
+          "kernel_type": "MIX_AIV",
+          "count": 32,
+          "total_us": 434.04,
+          "mean_us": 13.564
+        },
+        {
+          "kernel_type": "MIX_AIC",
+          "count": 2,
+          "total_us": 59.62,
+          "mean_us": 29.81
+        },
+        {
+          "kernel_type": "EVENT_WAIT",
+          "count": 2,
+          "total_us": 44.72,
+          "mean_us": 22.36
+        },
+        {
+          "kernel_type": "MEMCPY_ASYNC",
+          "count": 4,
+          "total_us": 4.76,
+          "mean_us": 1.19
+        },
+        {
+          "kernel_type": "EVENT_RECORD",
+          "count": 3,
+          "total_us": 0.02,
+          "mean_us": 0.007
+        },
+        {
+          "kernel_type": "PROFILING_DISABLE",
+          "count": 1,
+          "total_us": 0.02,
+          "mean_us": 0.02
+        },
+        {
+          "kernel_type": "PROFILING_ENABLE",
+          "count": 1,
+          "total_us": 0.02,
+          "mean_us": 0.02
+        }
+      ],
+      "api_rows": 54,
+      "total_api_calls": 7586,
+      "top_apis": [
+        {
+          "name": "launch",
+          "count": 2175,
+          "total_us": 17368.76,
+          "avg_us": 7.986
+        },
+        {
+          "name": "aclrtLaunchKernelWithHostArgs",
+          "count": 2175,
+          "total_us": 13846.56,
+          "avg_us": 6.366
+        },
+        {
+          "name": "aclnnInplaceCopy",
+          "count": 501,
+          "total_us": 6648.11,
+          "avg_us": 13.27
+        },
+        {
+          "name": "aclnnMatmul",
+          "count": 196,
+          "total_us": 2929.13,
+          "avg_us": 14.945
+        },
+        {
+          "name": "aclnnCat",
+          "count": 85,
+          "total_us": 2830.64,
+          "avg_us": 33.302
+        },
+        {
+          "name": "aclnnMul",
+          "count": 141,
+          "total_us": 2514.77,
+          "avg_us": 17.835
+        },
+        {
+          "name": "aclnnNeg",
+          "count": 57,
+          "total_us": 2085.18,
+          "avg_us": 36.582
+        },
+        {
+          "name": "aclnnMuls",
+          "count": 112,
+          "total_us": 1573.98,
+          "avg_us": 14.053
+        },
+        {
+          "name": "aclnnAdd",
+          "count": 117,
+          "total_us": 1501.51,
+          "avg_us": 12.833
+        },
+        {
+          "name": "aclnnLayerNorm",
+          "count": 62,
+          "total_us": 1157.37,
+          "avg_us": 18.667
+        },
+        {
+          "name": "aclrtGetStreamAttribute",
+          "count": 1578,
+          "total_us": 777.92,
+          "avg_us": 0.493
+        },
+        {
+          "name": "aclnnGelu",
+          "count": 30,
+          "total_us": 608.56,
+          "avg_us": 20.285
+        },
+        {
+          "name": "aclnnAll",
+          "count": 28,
+          "total_us": 484.53,
+          "avg_us": 17.305
+        },
+        {
+          "name": "aclnnSoftmax",
+          "count": 30,
+          "total_us": 396.8,
+          "avg_us": 13.227
+        },
+        {
+          "name": "aclnnSWhere",
+          "count": 28,
+          "total_us": 367.74,
+          "avg_us": 13.134
+        },
+        {
+          "name": "aclnnInplaceAdd",
+          "count": 28,
+          "total_us": 363.25,
+          "avg_us": 12.973
+        },
+        {
+          "name": "aclnnIsNegInf",
+          "count": 28,
+          "total_us": 350.32,
+          "avg_us": 12.511
+        },
+        {
+          "name": "aclnnCos",
+          "count": 28,
+          "total_us": 348.46,
+          "avg_us": 12.445
+        },
+        {
+          "name": "aclnnSin",
+          "count": 28,
+          "total_us": 337.25,
+          "avg_us": 12.045
+        },
+        {
+          "name": "aclnnInplaceFillScalar",
+          "count": 28,
+          "total_us": 331.37,
+          "avg_us": 11.835
+        }
+      ],
+      "op_rows": 37,
+      "top_operators": [
+        {
+          "name": "Transpose",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 291,
+          "total_us": 5001.14,
+          "avg_us": 17.186,
+          "ratio_pct": 26.297
+        },
+        {
+          "name": "Cast",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 492,
+          "total_us": 3701.48,
+          "avg_us": 7.523,
+          "ratio_pct": 19.463
+        },
+        {
+          "name": "Mul",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 281,
+          "total_us": 1807.4,
+          "avg_us": 6.432,
+          "ratio_pct": 9.504
+        },
+        {
+          "name": "MatMulV2",
+          "core_type": "AI_CORE",
+          "count": 128,
+          "total_us": 1204.46,
+          "avg_us": 9.409,
+          "ratio_pct": 6.333
+        },
+        {
+          "name": "Add",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 145,
+          "total_us": 1043.08,
+          "avg_us": 7.193,
+          "ratio_pct": 5.485
+        },
+        {
+          "name": "LayerNormV3",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 62,
+          "total_us": 1036.7,
+          "avg_us": 16.72,
+          "ratio_pct": 5.451
+        },
+        {
+          "name": "SoftmaxV2",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 30,
+          "total_us": 865.16,
+          "avg_us": 28.838,
+          "ratio_pct": 4.549
+        },
+        {
+          "name": "SelectV2",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 28,
+          "total_us": 650.68,
+          "avg_us": 23.238,
+          "ratio_pct": 3.421
+        },
+        {
+          "name": "Slice",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 168,
+          "total_us": 612.0,
+          "avg_us": 3.642,
+          "ratio_pct": 3.218
+        },
+        {
+          "name": "AsStrided",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 84,
+          "total_us": 504.98,
+          "avg_us": 6.011,
+          "ratio_pct": 2.655
+        },
+        {
+          "name": "ReduceAll",
+          "core_type": "MIX_AIV",
+          "count": 28,
+          "total_us": 419.98,
+          "avg_us": 14.999,
+          "ratio_pct": 2.208
+        },
+        {
+          "name": "Neg",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 57,
+          "total_us": 410.28,
+          "avg_us": 7.197,
+          "ratio_pct": 2.157
+        },
+        {
+          "name": "BatchMatMulV2",
+          "core_type": "AI_CORE",
+          "count": 56,
+          "total_us": 382.74,
+          "avg_us": 6.834,
+          "ratio_pct": 2.013
+        },
+        {
+          "name": "ConcatD",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 85,
+          "total_us": 286.42,
+          "avg_us": 3.369,
+          "ratio_pct": 1.506
+        },
+        {
+          "name": "Gelu",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 30,
+          "total_us": 283.58,
+          "avg_us": 9.452,
+          "ratio_pct": 1.491
+        },
+        {
+          "name": "IsNegInf",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 28,
+          "total_us": 251.92,
+          "avg_us": 8.997,
+          "ratio_pct": 1.325
+        },
+        {
+          "name": "Fill",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 85,
+          "total_us": 119.66,
+          "avg_us": 1.407,
+          "ratio_pct": 0.629
+        },
+        {
+          "name": "Cos",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 28,
+          "total_us": 91.7,
+          "avg_us": 3.275,
+          "ratio_pct": 0.482
+        },
+        {
+          "name": "Sin",
+          "core_type": "AI_VECTOR_CORE",
+          "count": 28,
+          "total_us": 89.84,
+          "avg_us": 3.208,
+          "ratio_pct": 0.472
+        },
+        {
+          "name": "FlashAttentionScore",
+          "core_type": "MIX_AIC",
+          "count": 2,
+          "total_us": 59.62,
+          "avg_us": 29.81,
+          "ratio_pct": 0.313
+        }
+      ],
+      "steps": [
+        {
+          "device_id": "0",
+          "step": "0",
+          "computing_us": 19017.860000000015,
+          "communication_not_overlapped_us": 0.0,
+          "overlapped_us": 0.0,
+          "communication_us": 0.0,
+          "free_us": 84123.07999999965,
+          "stage_us": 103141.0,
+          "bubble_us": 0.0,
+          "preparing_us": 5352.0
+        }
+      ],
+      "trace": {
+        "event_count": 38525,
+        "category_summary": [
+          {
+            "category": "cpu_op",
+            "count": 9278,
+            "total_us": 388275.59,
+            "mean_us": 41.849
+          },
+          {
+            "category": "<none>",
+            "count": 14167,
+            "total_us": 180733.0,
+            "mean_us": 12.757
+          },
+          {
+            "category": "dequeue",
+            "count": 1586,
+            "total_us": 32901.47,
+            "mean_us": 20.745
+          },
+          {
+            "category": "enqueue",
+            "count": 1586,
+            "total_us": 13157.83,
+            "mean_us": 8.296
+          },
+          {
+            "category": "async_task_queue",
+            "count": 3172,
+            "total_us": 0.0,
+            "mean_us": 0.0
+          },
+          {
+            "category": "HostToDevice",
+            "count": 4368,
+            "total_us": 0.0,
+            "mean_us": 0.0
+          },
+          {
+            "category": "async_npu",
+            "count": 4368,
+            "total_us": 0.0,
+            "mean_us": 0.0
+          }
+        ],
+        "top_event_names": [
+          {
+            "name": "ProfilerStep#0",
+            "count": 1,
+            "total_us": 110333.97,
+            "mean_us": 110333.97
+          },
+          {
+            "name": "Free",
+            "count": 2174,
+            "total_us": 84123.08,
+            "mean_us": 38.695
+          },
+          {
+            "name": "aten::scaled_dot_product_attention",
+            "count": 60,
+            "total_us": 42504.5,
+            "mean_us": 708.408
+          },
+          {
+            "name": "aten::to",
+            "count": 599,
+            "total_us": 27944.13,
+            "mean_us": 46.651
+          },
+          {
+            "name": "aten::linear",
+            "count": 256,
+            "total_us": 27486.63,
+            "mean_us": 107.37
+          },
+          {
+            "name": "aten::_to_copy",
+            "count": 478,
+            "total_us": 24431.59,
+            "mean_us": 51.112
+          },
+          {
+            "name": "Computing",
+            "count": 2175,
+            "total_us": 19017.86,
+            "mean_us": 8.744
+          },
+          {
+            "name": "aten::_scaled_dot_product_attention_math",
+            "count": 28,
+            "total_us": 18993.85,
+            "mean_us": 678.352
+          },
+          {
+            "name": "Node@launch",
+            "count": 2175,
+            "total_us": 17368.76,
+            "mean_us": 7.986
+          },
+          {
+            "name": "AscendCL@aclrtLaunchKernelWithHostArgs",
+            "count": 2175,
+            "total_us": 13846.56,
+            "mean_us": 6.366
+          },
+          {
+            "name": "aten::copy_",
+            "count": 516,
+            "total_us": 13760.18,
+            "mean_us": 26.667
+          },
+          {
+            "name": "empty_tensor",
+            "count": 1655,
+            "total_us": 9529.73,
+            "mean_us": 5.758
+          },
+          {
+            "name": "Dequeue@aclnnInplaceCopy",
+            "count": 501,
+            "total_us": 8810.59,
+            "mean_us": 17.586
+          },
+          {
+            "name": "aten::layer_norm",
+            "count": 124,
+            "total_us": 8184.01,
+            "mean_us": 66.0
+          },
+          {
+            "name": "aten::mul",
+            "count": 253,
+            "total_us": 8069.71,
+            "mean_us": 31.896
+          },
+          {
+            "name": "aclnnInplaceCopy",
+            "count": 501,
+            "total_us": 7161.51,
+            "mean_us": 14.294
+          },
+          {
+            "name": "AscendCL@aclnnInplaceCopy",
+            "count": 501,
+            "total_us": 6648.11,
+            "mean_us": 13.27
+          },
+          {
+            "name": "aten::empty_strided",
+            "count": 480,
+            "total_us": 6469.56,
+            "mean_us": 13.478
+          },
+          {
+            "name": "aten::_safe_softmax",
+            "count": 28,
+            "total_us": 6347.32,
+            "mean_us": 226.69
+          },
+          {
+            "name": "aten::matmul",
+            "count": 196,
+            "total_us": 5733.64,
+            "mean_us": 29.253
+          },
+          {
+            "name": "aten::as_strided",
+            "count": 716,
+            "total_us": 4691.36,
+            "mean_us": 6.552
+          },
+          {
+            "name": "Enqueue@aclnnInplaceCopy",
+            "count": 501,
+            "total_us": 4541.51,
+            "mean_us": 9.065
+          },
+          {
+            "name": "aten::transpose",
+            "count": 248,
+            "total_us": 3957.16,
+            "mean_us": 15.956
+          },
+          {
+            "name": "Dequeue@aclnnMatmul",
+            "count": 196,
+            "total_us": 3772.26,
+            "mean_us": 19.246
+          },
+          {
+            "name": "aclnnInplaceCopy_CastAiCore_Cast",
+            "count": 468,
+            "total_us": 3653.96,
+            "mean_us": 7.808
+          },
+          {
+            "name": "aten::cat",
+            "count": 85,
+            "total_us": 3517.01,
+            "mean_us": 41.377
+          },
+          {
+            "name": "aten::add",
+            "count": 117,
+            "total_us": 3454.81,
+            "mean_us": 29.528
+          },
+          {
+            "name": "aten::native_layer_norm",
+            "count": 62,
+            "total_us": 3369.43,
+            "mean_us": 54.346
+          },
+          {
+            "name": "Dequeue@aclnnCat",
+            "count": 85,
+            "total_us": 3229.94,
+            "mean_us": 37.999
+          },
+          {
+            "name": "aten::slice",
+            "count": 181,
+            "total_us": 3067.46,
+            "mean_us": 16.947
+          }
+        ]
+      }
+    },
+    "profile_size_bytes": 16227142
+  },
+  "temperature": {
+    "raw_temperature": [
+      2.1785290241241455,
+      1.0,
+      1.0
+    ],
+    "raw_temperature_by_options": {
+      "choice:3-5": 3.858499526977539,
+      "choice:2": 1.4353909492492676,
+      "choice:6-10": 2.69903826713562,
+      "choice:11+": 1.1909008026123047
+    },
+    "effective_temperature": [
+      2.1785290241241455,
+      1.0,
+      1.0
+    ],
+    "effective_temperature_by_options": {
+      "choice:3-5": 3.858499526977539,
+      "choice:2": 1.4353909492492676,
+      "choice:6-10": 2.69903826713562,
+      "choice:11+": 1.1909008026123047
+    },
+    "clamp_range": [
+      0.5,
+      5.0
+    ],
+    "warnings": [],
+    "runtime": "laya.agent.Agent"
+  },
+  "historical": {
+    "native_3rounds": {
+      "model": "ya9919/sharp-421m-3rounds",
+      "revision": "fa5e89a1de123ae8e064bdc836eecd6d7b631fc5",
+      "model_identity": "FinL three-round comparator / native PyTorch",
+      "weights": {
+        "model": "ya9919/sharp-421m-3rounds",
+        "revision": "fa5e89a1de123ae8e064bdc836eecd6d7b631fc5",
+        "weights_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-3rounds/model.safetensors",
+        "sha256": "891102d372688fc2a094dac56a384bc537b87c63f21f9f3dac0be2b7cbc8d86c",
+        "tensor_count": 206,
+        "parameter_elements": 421293830,
+        "storage_dtype_counts": {
+          "torch.float16": 421293827,
+          "torch.float32": 3
+        },
+        "all_storage_finite": true,
+        "model_state_keys": 206,
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "strict_load": "passed (Laya Agent strict=True)",
+        "loaded_parameter_devices": [
+          "cpu"
+        ],
+        "loaded_parameter_dtype": "torch.float32"
+      },
+      "protocol": {
+        "precision": "BF16 autocast",
+        "mode": "Eager",
+        "compile": false,
+        "fast": false,
+        "mha_fastpath": false,
+        "cpu_threads": 4,
+        "warmup": 10,
+        "formal": 100,
+        "npu": "npu:0",
+        "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f"
+      },
+      "environment": {
+        "timestamp_utc": "2026-10-30T05:55:34Z",
+        "python": "3.12.13 (main, Aug  3 2026, 02:43:47) [GCC 12.3.1 (openEuler 12.3.1-105.oe2403sp3)]",
+        "executable": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/bin/python",
+        "torch": "2.12.0+cpu",
+        "torch_npu": "2.12.0",
+        "npu_count": 16,
+        "npu_name": "Ascend910_9382",
+        "platform": "Linux-5.10.0-216.0.0.115.oe2203sp4.aarch64-aarch64-with-glibc2.38"
+      },
+      "correctness": {
+        "model": "ya9919/sharp-421m-3rounds",
+        "revision": "fa5e89a1de123ae8e064bdc836eecd6d7b631fc5",
+        "requests": [
+          {
+            "index": 0,
+            "cpu_choice": "1",
+            "npu_choice": "1",
+            "choice_match": true,
+            "max_probability_abs_diff": 0.004400000000000015,
+            "cpu_finite": true,
+            "npu_finite": true,
+            "cpu_elapsed_ms": 11083.649389911443,
+            "npu_elapsed_ms": 524.860919918865,
+            "input_tokens_cpu": 81,
+            "input_tokens_npu": 81
+          },
+          {
+            "index": 1,
+            "cpu_choice": "C",
+            "npu_choice": "C",
+            "choice_match": true,
+            "max_probability_abs_diff": 0.003400000000000014,
+            "cpu_finite": true,
+            "npu_finite": true,
+            "cpu_elapsed_ms": 10127.09199031815,
+            "npu_elapsed_ms": 40.662460029125214,
+            "input_tokens_cpu": 91,
+            "input_tokens_npu": 91
+          },
+          {
+            "index": 2,
+            "cpu_choice": "1",
+            "npu_choice": "1",
+            "choice_match": true,
+            "max_probability_abs_diff": 0.0021999999999999797,
+            "cpu_finite": true,
+            "npu_finite": true,
+            "cpu_elapsed_ms": 9898.105939850211,
+            "npu_elapsed_ms": 43.85339980944991,
+            "input_tokens_cpu": 70,
+            "input_tokens_npu": 70
+          },
+          {
+            "index": 3,
+            "cpu_choice": "1",
+            "npu_choice": "1",
+            "choice_match": true,
+            "max_probability_abs_diff": 0.00040000000000001146,
+            "cpu_finite": true,
+            "npu_finite": true,
+            "cpu_elapsed_ms": 9919.219130184501,
+            "npu_elapsed_ms": 41.940680239349604,
+            "input_tokens_cpu": 66,
+            "input_tokens_npu": 66
+          },
+          {
+            "index": 4,
+            "cpu_choice": "1",
+            "npu_choice": "1",
+            "choice_match": true,
+            "max_probability_abs_diff": 0.0032999999999999696,
+            "cpu_finite": true,
+            "npu_finite": true,
+            "cpu_elapsed_ms": 10227.820499800146,
+            "npu_elapsed_ms": 44.02582999318838,
+            "input_tokens_cpu": 152,
+            "input_tokens_npu": 152
+          }
+        ],
+        "choice_match_count": 5,
+        "request_count": 5,
+        "finite_cpu": true,
+        "finite_npu": true,
+        "max_probability_abs_diff": 0.004400000000000015,
+        "numerical_acceptance": "误差已测量，数值验收尚未判定（无模型级阈值）"
+      },
+      "cpu": {
+        "model_loading_time_ms": 15614.125970285386,
+        "formal_completed": 100,
+        "e2e_ms_stats": {
+          "mean": 10565.387637913227,
+          "std": 404.7738413564045,
+          "p50": 10690.677399979904,
+          "p95": 11082.417232822627,
+          "min": 9743.662539869547,
+          "max": 11221.257919911295
+        },
+        "forward_ms_stats": {
+          "mean": 10545.648610615171,
+          "std": 404.6955839570559,
+          "p50": 10664.679480018094,
+          "p95": 11063.491096999496,
+          "min": 9728.728730231524,
+          "max": 11209.37211997807
+        },
+        "preprocess_ms_stats": {
+          "mean": 3.173227272927761,
+          "std": 1.7656324793587146,
+          "p50": 2.405985025689006,
+          "p95": 7.376850303262471,
+          "min": 1.9055800512433052,
+          "max": 8.157409727573395
+        },
+        "postprocess_ms_stats": {
+          "mean": 0.7655481109395623,
+          "std": 0.6319618124313802,
+          "p50": 0.4991847090423107,
+          "p95": 2.3539062589406963,
+          "min": 0.38927001878619194,
+          "max": 3.085679840296507
+        },
+        "unattributed_ms_stats": {
+          "mean": 15.800251914188266,
+          "std": 6.96393723457036,
+          "p50": 13.936894945800304,
+          "p95": 30.057323048822568,
+          "min": 8.263200055807829,
+          "max": 43.07605931535363
+        },
+        "throughput_requests_per_s": 0.094648680604161,
+        "forward_throughput_requests_per_s": 0.09482584115247378,
+        "outputs_finite": true,
+        "outputs_identical": true,
+        "choice_sequence": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "npu": {
+        "model_loading_time_ms": 14241.049170028418,
+        "formal_completed": 100,
+        "e2e_ms_stats": {
+          "mean": 39.95863629505038,
+          "std": 7.413530885357535,
+          "p50": 41.41338495537639,
+          "p95": 49.23492218367754,
+          "min": 32.372110057622194,
+          "max": 59.228249825537205
+        },
+        "forward_ms_stats": {
+          "mean": 38.40229101013392,
+          "std": 7.135677620702299,
+          "p50": 39.85489998012781,
+          "p95": 47.32537744566797,
+          "min": 31.101449858397245,
+          "max": 56.92284973338246
+        },
+        "preprocess_ms_stats": {
+          "mean": 0.9428961016237736,
+          "std": 0.230857686631703,
+          "p50": 0.8899248205125332,
+          "p95": 1.1677455622702837,
+          "min": 0.7887701503932476,
+          "max": 2.40846024826169
+        },
+        "postprocess_ms_stats": {
+          "mean": 0.12601591181010008,
+          "std": 0.09429428926753385,
+          "p50": 0.11274521239101887,
+          "p95": 0.159635953605175,
+          "min": 0.08972035720944405,
+          "max": 0.9952401742339134
+        },
+        "unattributed_ms_stats": {
+          "mean": 0.48743327148258686,
+          "std": 0.12900177992122655,
+          "p50": 0.49243983812630177,
+          "p95": 0.6216773996129632,
+          "min": 0.38123922422528267,
+          "max": 1.211350318044424
+        },
+        "throughput_requests_per_s": 25.0258790769561,
+        "forward_throughput_requests_per_s": 26.04011306867373,
+        "outputs_finite": true,
+        "outputs_identical": true,
+        "choice_sequence": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "resource_end": {
+          "smi": {
+            "returncode": 0,
+            "stdout": "+------------------------------------------------------------------------------------------------+\n| npu-smi 25.5.2                   Version: 25.5.2                                               |\n+---------------------------+---------------+----------------------------------------------------+\n| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|\n| Chip  Phy-ID              | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |\n+===========================+===============+====================================================+\n| 0     Ascend910           | OK            | 191.8       46                0    / 0             |\n| 0     0                   | 0000:9D:00.0  | 0           0    / 0          62958/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 0     Ascend910           | OK            | -           45                0    / 0             |\n| 1     1                   | 0000:9F:00.0  | 0           0    / 0          59945/ 65536         |\n+===========================+===============+====================================================+\n| 1     Ascend910           | OK            | 180.2       45                0    / 0             |\n| 0     2                   | 0000:99:00.0  | 0           0    / 0          60225/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 1     Ascend910           | OK            | -           46                0    / 0             |\n| 1     3                   | 0000:9B:00.0  | 0           0    / 0          59934/ 65536         |\n+===========================+===============+====================================================+\n| 2     Ascend910           | OK            | 948.2       84                0    / 0             |\n| 0     4                   | 0000:95:00.0  | 91          0    / 0          60453/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 2     Ascend910           | OK            | -           86                0    / 0             |\n| 1     5                   | 0000:97:00.0  | 90          0    / 0          60175/ 65536         |\n+===========================+===============+====================================================+\n| 3     Ascend910           | OK            | 924.8       85                0    / 0             |\n| 0     6                   | 0000:91:00.0  | 90          0    / 0          60454/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 3     Ascend910           | OK            | -           85                0    / 0             |\n| 1     7                   | 0000:93:00.0  | 91          0    / 0          60172/ 65536         |\n+===========================+===============+====================================================+\n| 4     Ascend910           | OK            | 939.9       73                0    / 0             |\n| 0     8                   | 0000:8D:00.0  | 90          0    / 0          60380/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 4     Ascend910           | OK            | -           74                0    / 0             |\n| 1     9                   | 0000:8F:00.0  | 89          0    / 0          60083/ 65536         |\n+===========================+===============+====================================================+\n| 5     Ascend910           | OK            | 937.0       73                0    / 0             |\n| 0     10                  | 0000:89:00.0  | 90          0    / 0          60378/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 5     Ascend910           | OK            | -           74                0    / 0             |\n| 1     11                  | 0000:8B:00.0  | 88          0    / 0          60084/ 65536         |\n+===========================+===============+====================================================+\n| 6     Ascend910           | OK            | 940.7       89                0    / 0             |\n| 0     12                  | 0000:85:00.0  | 91          0    / 0          60376/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 6     Ascend910           | OK            | -           83                0    / 0             |\n| 1     13                  | 0000:87:00.0  | 90          0    / 0          60084/ 65536         |\n+===========================+===============+====================================================+\n| 7     Ascend910           | OK            | 937.2       88                0    / 0             |\n| 0     14                  | 0000:81:00.0  | 91          0    / 0          60367/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 7     Ascend910           | OK            | -           86                0    / 0             |\n| 1     15                  | 0000:83:00.0  | 89          0    / 0          60095/ 65536         |\n+===========================+===============+====================================================+\n+---------------------------+---------------+----------------------------------------------------+\n| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |\n+===========================+===============+====================================================+\n| 0       0                 | 1280692       | python                   | 2805                    |\n+===========================+===============+====================================================+\n| No running processes found in NPU 1                                                            |\n+===========================+===============+====================================================+\n| 2       0                 | 1277996       | python3                  | 291                     |\n| 2       1                 | 1277997       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 3       0                 | 1277998       | python3                  | 291                     |\n| 3       1                 | 1277999       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 4       0                 | 1278000       | python3                  | 291                     |\n| 4       1                 | 1278001       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 5       0                 | 1278002       | python3                  | 291                     |\n| 5       1                 | 1278003       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 6       0                 | 1278004       | python3                  | 291                     |\n| 6       1                 | 1278005       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 7       0                 | 1278006       | python3                  | 291                     |\n| 7       1                 | 1278007       | python3                  | 291                     |\n+===========================+===============+====================================================+\n",
+            "stderr": ""
+          },
+          "runtime_mem": {
+            "free_mib": 2578.171875,
+            "total_mib": 62740.0,
+            "used_mib": 60161.828125
+          },
+          "processes": "USER         PID     ELAPSED %CPU %MEM CMD\nnaie           1 36-21:54:44  0.0  0.0 bash /home/naie/notebook_bin/launch_entry.sh --NotebookApp.token=\nnaie         486 36-21:54:41  0.7  0.0 /home/naie/jpt_python/bin/python /home/naie/jpt_python/lib/python3.12/site-packages/naie/file_synchronization/log_synchronizer.py --src=/home/naie/logs --dest=s3://mm-acc-1787216046038-2002/1787216306000301971/4ba29b9f9e5732ed33761840f4ba6c53/workspace/notebook/a97cf77c-a322-4750-8861-f9b018b8510f/log --watch --interval=5\nnaie        1551 36-21:54:31  2.2  0.0 /home/naie/jpt_python/bin/python /home/naie/jpt_python/lib/python3.12/site-packages/naie/file_synchronization/file_system_watcher.py /home/work/user-job-dir/app --log /home/naie/logs/sync/code_sync.log --record\nnaie        1597 36-21:54:30  0.1  0.0 java --add-opens java.base/javax.crypto.spec=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED -Xms128M -Xmx512M -jar /home/naie/sshd/naie_sshd_1.0_SNAPSHOT.jar -p 2222 -h 172.16.23.204 -o /home/naie/sshd_config -k /home/naie/.ssh/authorized_keys\nnaie        1849 36-21:54:25  0.0  0.0 sh /home/naie/notebook_bin/health_check_sync.sh\nnaie        1850 36-21:54:25  0.0  0.0 bash /home/naie/notebook_bin/launch_entry.sh --NotebookApp.token=\nnaie        1881 36-21:54:25  0.1  0.0 /home/naie/jpt_python/bin/python3 /home/naie/jpt_python/bin/jupyter-lab --NotebookApp.token=\nnaie        1883 36-21:54:25  0.0  0.0 /home/naie/code-server/usr/lib/code-server/lib/node /home/naie/code-server/usr/lib/code-server --auth=none\nnaie        2083 36-21:54:25  0.0  0.0 /home/naie/code-server/usr/lib/code-server/lib/node /home/naie/code-server/usr/lib/code-server/out/node/entry\nnaie       12789 36-21:53:14  0.0  0.0 /usr/bin/sh -l\nroot       67191 36-20:39:14  0.0  0.0 bash\nnaie       92058 36-20:06:52  0.0  0.0 kerminal -a never\nnaie       92682 36-20:06:19  0.0  0.0 /usr/bin/sh -l\nnaie      142454 36-19:26:30  0.0  0.0 /usr/bin/sh -l\nnaie      146273 36-19:22:13  0.0  0.0 /usr/bin/sh -l\nnaie      155752 36-19:11:45  0.0  0.0 /usr/bin/sh -l\nnaie      237855 36-18:41:06  0.0  0.0 /usr/bin/sh -l\nnaie      298821 36-18:08:27  0.0  0.0 /usr/bin/sh -l\nnaie      315676 36-18:02:40  0.0  0.0 /usr/bin/sh -l\nnaie      319442 36-18:00:27  0.0  0.0 /usr/bin/sh -l\nnaie      341050 10-21:36:01  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nnaie      343722 10-21:34:40  0.0  0.0 kerminal -a never\nroot      375744 10-21:01:03  2.4  0.0 tmux new -s data1\nroot      375745 10-21:01:03  0.0  0.0 -bash\nroot      376627 10-21:00:26  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      376632 10-21:00:26  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      397355 10-20:42:26  0.0  0.0 -bash\nroot      398464 10-20:41:33  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      398469 10-20:41:33  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      410593 10-20:34:06  0.0  0.0 -bash\nroot      411272 10-20:33:56  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      411277 10-20:33:56  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nnaie      426043    01:07:08  0.0  0.0 bash\nroot      450207 10-20:21:22  0.0  0.0 -bash\nroot      450697 10-20:21:12  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      450702 10-20:21:12  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nnaie      452848       40:42  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nnaie      453160       40:31  0.2  0.0 kerminal -a never\nnaie      458267       37:18  0.0  0.0 /bin/bash -c if . '/home/work/user-job-dir/app/slai/user-fenfenhzong/.kerminal/shell_snapshots/01a18b50-b6cd-71f1-8981-f236eb2bb9aa.1793338685142460525.sh' >/dev/null 2>&1; then :; fi shopt -u extglob eval 'cd /home/naie/work/slai/user-fenfenhzong/npu_scheduler && nohup python3 npu_scheduler.py --devices 4,5,6,7,8,9,10,11,12,13,14,15 --interval 300 --op-duration 180 > scheduler.log 2>&1 & echo \"Scheduler PID: $!\" sleep 2 head -10 scheduler.log'\nnaie      458269       37:18  0.0  0.0 python3 npu_scheduler.py --devices 4,5,6,7,8,9,10,11,12,13,14,15 --interval 300 --op-duration 180\nroot      461393 10-20:18:59  0.0  0.0 -bash\nroot      462225 10-20:18:50  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      462230 10-20:18:50  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      468810 10-20:17:38  0.0  0.0 -bash\nroot      470415 10-20:17:28  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      470420 10-20:17:28  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      476987 10-20:16:29  0.0  0.0 -bash\nroot      478921 10-20:16:17  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      478926 10-20:16:17  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      485381 10-20:15:17  0.0  0.0 -bash\nroot      486182 10-20:15:09  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      486188 10-20:15:09  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      492804 10-20:14:15  0.0  0.0 -bash\nroot      493804 10-20:14:06  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      493810 10-20:14:06  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      500329 10-20:13:04  0.0  0.0 -bash\nroot      501597 10-20:12:54  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      501602 10-20:12:54  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      509247 10-20:11:58  0.0  0.0 -bash\nroot      511361 10-20:11:46  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      511368 10-20:11:46  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      517836 10-20:10:54  0.0  0.0 -bash\nroot      518977 10-20:10:45  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      518989 10-20:10:45  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nroot      529643 10-20:09:41  0.0  0.0 -bash\nroot      530636 10-20:09:33  0.0  0.0 bash /host-model/corlorlight_models/userdata/lizibo/kerminal_tmux.sh __run start\nroot      530646 10-20:09:33  0.1  0.0 /host-model/corlorlight_models/userdata/lizibo/kerminal\nnaie      716808  7-23:02:57  0.0  0.0 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex-code-mode-host\nnaie      765918 31-04:58:08  0.0  0.0 /usr/bin/sh -l\nnaie      813871 22-04:58:03  0.0  0.0 tail -f /tmp/cc-proxy.812754.log\nnaie     1055352 14-02:02:15  0.2  0.0 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server --listen unix:// --analytics-default-enabled --managed-daemon\nnaie     1055768 14-02:02:15  0.0  0.0 /home/naie/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server daemon pid-update-loop\nnaie     1277996       01:37  147  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 4 --duration 180\nnaie     1277997       01:37  153  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 5 --duration 180\nnaie     1277998       01:37  149  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 6 --duration 180\nnaie     1277999       01:37  147  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 7 --duration 180\nnaie     1278000       01:37  148  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 8 --duration 180\nnaie     1278001       01:37 79.2  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 9 --duration 180\nnaie     1278002       01:37 78.6  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 10 --duration 180\nnaie     1278003       01:37 78.9  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 11 --duration 180\nnaie     1278004       01:37  147  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 12 --duration 180\nnaie     1278005       01:37  148  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 13 --duration 180\nnaie     1278006       01:37  149  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 14 --duration 180\nnaie     1278007       01:37 81.6  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.venv/bin/python3 /home/work/user-job-dir/app/slai/user-fenfenhzong/npu_scheduler/long_running_op.py --device 15 --duration 180\nnaie     1280626       00:30  0.0  0.0 /bin/bash -c set -o pipefail; source .venvs/sharp-laya-npu/bin/activate; source /usr/local/Ascend/cann-9.1.0/set_env.sh >/dev/null 2>&1 || true; export PYTHONPATH=$PWD/src/laya; export TOKENIZERS_PARALLELISM=false; python models/sharp-421m-3rounds/adaptation/benchmark/benchmark.py --device npu:0 --precision bf16 --warmup 10 --repeats 100 --cpu-threads 4 --output models/sharp-421m-3rounds/adaptation/benchmark/npu.json --progress models/sharp-421m-3rounds/adaptation/benchmark/npu_progress.json 2>&1 | tee models/sharp-421m-3rounds/adaptation/benchmark/npu_run.log\nnaie     1280692       00:29  112  0.1 python models/sharp-421m-3rounds/adaptation/benchmark/benchmark.py --device npu:0 --precision bf16 --warmup 10 --repeats 100 --cpu-threads 4 --output models/sharp-421m-3rounds/adaptation/benchmark/npu.json --progress models/sharp-421m-3rounds/adaptation/benchmark/npu_progress.json\nnaie     1280693       00:29  0.0  0.0 tee models/sharp-421m-3rounds/adaptation/benchmark/npu_run.log\nnaie     1281169       00:08  0.0  0.0 sleep 30\nnaie     1281188       00:06  0.0  0.0 sleep 10\nnaie     1281387       00:00  0.0  0.0 ps -eo user,pid,etime,%cpu,%mem,cmd\nnaie     1910686 30-19:40:18  0.0  0.0 /usr/bin/sh -l\nnaie     1955859 27-05:11:33  0.0  0.0 tmux a -t data\nroot     2048188 10-05:34:10  0.0  0.0 su - root\nroot     2048214 10-05:34:05  0.0  0.0 -bash\nnaie     2138721 10-03:47:06  0.0  0.0 bash --noprofile --norc\nnaie     2139498 10-03:46:45  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2140222 10-03:45:53  0.0  0.0 su - root\nroot     2140416 10-03:45:48  0.0  0.0 -bash\nroot     2140833 10-03:45:28  0.0  0.0 tmux -u attach-session -d -t =km_data7\nnaie     2143917 10-03:42:28  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2144021 10-03:42:20  0.0  0.0 su - root\nroot     2144059 10-03:42:16  0.0  0.0 -bash\nroot     2144893 10-03:41:45  0.0  0.0 tmux -u attach-session -d -t =km_data8\nroot     2145299 10-03:41:34  0.0  0.0 su - root\nroot     2145339 10-03:41:29  0.0  0.0 -bash\nnaie     2146725 10-03:40:43  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2147730 10-03:40:05  0.0  0.0 su - root\nroot     2148037 10-03:40:00  0.0  0.0 -bash\nroot     2148778 10-03:39:37  0.0  0.0 tmux -u attach-session -d -t =km_data9\nnaie     2149569 10-03:39:05  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2149840 10-03:38:58  0.0  0.0 su - root\nroot     2150340 10-03:38:49  0.0  0.0 -bash\nnaie     2150375 30-18:44:43  0.0  0.0 tmux new -s data\nnaie     2150378 30-18:44:43  0.0  0.0 -bash\nnaie     2151496 10-03:38:27  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2151786 10-03:38:16  0.0  0.0 su - root\nroot     2152143 10-03:38:09  0.0  0.0 -bash\nroot     2153581 10-03:37:23  0.0  0.0 tmux -u attach-session -d -t =km_data11\nnaie     2153722 10-03:37:11  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2153975 10-03:37:05  0.0  0.0 su - root\nroot     2154019 10-03:36:59  0.0  0.0 -bash\nroot     2154559 10-03:36:46  0.0  0.0 tmux -u attach-session -d -t =km_data12\nnaie     2154716 10-03:36:39  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2154821 10-03:36:34  0.0  0.0 su - root\nroot     2154870 10-03:36:29  0.0  0.0 -bash\nroot     2155648 10-03:36:08  0.0  0.0 tmux -u attach-session -d -t =km_data13\nnaie     2156173 10-03:35:50  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2156283 10-03:35:44  0.0  0.0 su - root\nroot     2156505 10-03:35:37  0.0  0.0 -bash\nroot     2157288 10-03:35:15  0.0  0.0 tmux -u attach-session -d -t =km_data14\nnaie     2157458 10-03:35:01  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2157718 10-03:34:55  0.0  0.0 su - root\nroot     2157986 10-03:34:46  0.0  0.0 -bash\nroot     2158431 10-03:34:32  0.0  0.0 tmux -u attach-session -d -t =km_data15\nroot     2161345 10-03:32:53  0.0  0.0 tmux -u attach-session -d -t =km_data10\nnaie     2166902 10-03:30:32  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2167537 10-03:30:14  0.0  0.0 su - root\nroot     2167596 10-03:30:09  0.0  0.0 -bash\nroot     2168159 10-03:29:55  0.0  0.0 tmux -u attach-session -d -t =km_data4\nnaie     2169294 10-03:29:24  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2170111 10-03:29:08  0.0  0.0 su - root\nroot     2170405 10-03:29:01  0.0  0.0 -bash\nroot     2171392 10-03:28:45  0.0  0.0 tmux -u attach-session -d -t =km_data6\nnaie     2177822 10-03:26:48  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2178317 10-03:26:40  0.0  0.0 su - root\nroot     2178530 10-03:26:35  0.0  0.0 -bash\nroot     2180062 10-03:26:21  0.0  0.0 tmux -u attach-session -d -t =km_data1\nnaie     2180448 10-03:26:12  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/f0df777c412b670d09e3eaf214967d779e67c080/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2180958 10-03:26:05  0.0  0.0 su - root\nroot     2181242 10-03:26:00  0.0  0.0 -bash\nroot     2182509 10-03:25:43  0.0  0.0 tmux -u attach-session -d -t =km_data2\nnaie     2537566  3-02:10:58  0.0  0.0 sh /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/bin/cursor-server --start-server --host 127.0.0.1 --port 0 --connection-token-file /tmp/cursor-remote-code.token.872dc2016dfe690b3bb081ac949e98ee --telemetry-level off --enable-remote-auto-shutdown --accept-server-license-terms\nnaie     2537578  3-02:10:58  0.2  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/server-main.js --start-server --host 127.0.0.1 --port 0 --connection-token-file /tmp/cursor-remote-code.token.872dc2016dfe690b3bb081ac949e98ee --telemetry-level off --enable-remote-auto-shutdown --accept-server-license-terms\nnaie     2537654  3-02:10:57  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=fileWatcher\nnaie     2537748  3-02:10:57  6.8  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node --dns-result-order=ipv4first --inspect-port=0 --experimental-network-inspection /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false\nnaie     2537760  3-02:10:56  0.1  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/bootstrap-fork --type=ptyHost --logsPath /home/naie/.cursor-server/data/logs/20261027T120737\nnaie     2537772  3-02:10:56  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nnaie     2537994  3-02:10:55  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/extensions/markdown-language-features/dist/serverWorkerMain --node-ipc --clientProcessId=2537748\nnaie     2549933 36-05:27:09  0.0  0.0 tail -f /tmp/cc-proxy.2545936.log\nnaie     2565480  3-01:38:30  0.0  0.0 node /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.local/node/bin/codex --dangerously-bypass-approvals-and-sandbox\nnaie     2565491  3-01:38:30  0.7  0.0 /home/work/user-job-dir/app/slai/user-fenfenhzong/AscendOpGenSFT/.local/node/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/bin/codex --dangerously-bypass-approvals-and-sandbox\nnaie     2574010  3-01:29:59  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/extensions/json-language-features/server/dist/node/jsonServerMain --node-ipc --clientProcessId=2537748\nnaie     2575877  3-01:28:27  0.0  0.0 /bin/bash --init-file /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\nroot     2582974  3-01:22:53  0.0  0.0 su - root\nroot     2582999  3-01:22:47  0.0  0.0 -bash\nnaie     2904820 36-01:59:01  0.0  0.0 /usr/bin/sh -l\nnaie     2915269 36-01:46:20  0.0  0.0 /usr/bin/sh -l\nnaie     2915534 36-01:46:18  0.0  0.0 tail -f /home/work/user-job-dir/app/slai/user-fenfenhzong/trail-data/auto_next_batch.log\nnaie     2916375 36-01:44:58  0.0  0.0 /usr/bin/sh -l\nroot     3890646  9-22:40:25  0.0  0.0 /host-model/corlorlight_models/userdata/lizibo/vpn/mihomo -d /host-model/corlorlight_models/userdata/lizibo/vpn/config\nroot     3894684  9-22:39:59  0.0  0.0 /host-model/corlorlight_models/userdata/lizibo/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server --listen unix:// --analytics-default-enabled --managed-daemon\nroot     3895302  9-22:39:58  0.0  0.0 /host-model/corlorlight_models/userdata/lizibo/.codex/packages/app-server-daemon/releases/0.163.0-aarch64-unknown-linux-musl/bin/codex app-server daemon pid-update-loop\nnaie     3935248  4-03:22:17  0.0  0.0 kerminal -a never\nnaie     3937263 31-19:54:43  0.0  0.0 /usr/bin/sh -l\nnaie     3971745 31-19:11:31  0.0  0.0 /usr/bin/sh -l\nnaie     3973804 31-19:09:10  0.0  0.0 /usr/bin/sh -l\nnaie     3973923 31-19:09:06  1.1  0.0 kerminal\nnaie     3974598 31-19:08:28  0.0  0.0 /usr/bin/sh -l\nnaie     3974868 31-19:08:21  0.0  0.0 kerminal -a never\nnaie     4142748  1-14:56:15  0.0  0.0 /home/naie/.cursor-server/bin/linux-arm64/69b724ebc67ec522c1b5d287a5025f7a7e81be90/node /home/naie/.cursor-server/bin/multiplex-server/e0e6952a313d583840d50b387ab40c7bba7e66b79d95be1f22b3e7fc0706ae74.js 693cbee1-3b2b-4410-8629-fe721cc77d1b 0\n",
+          "disk": {
+            "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu",
+            "total_bytes": 1099511627776000,
+            "used_bytes": 463513086914560,
+            "free_bytes": 635998540861440
+          }
+        },
+        "npu_monitor": [
+          {
+            "time": 1793341108.646857,
+            "smi": {
+              "returncode": 0,
+              "stdout": "+------------------------------------------------------------------------------------------------+\n| npu-smi 25.5.2                   Version: 25.5.2                                               |\n+---------------------------+---------------+----------------------------------------------------+\n| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|\n| Chip  Phy-ID              | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |\n+===========================+===============+====================================================+\n| 0     Ascend910           | OK            | 201.8       45                0    / 0             |\n| 0     0                   | 0000:9D:00.0  | 35          0    / 0          62961/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 0     Ascend910           | OK            | -           45                0    / 0             |\n| 1     1                   | 0000:9F:00.0  | 0           0    / 0          59945/ 65536         |\n+===========================+===============+====================================================+\n| 1     Ascend910           | OK            | 177.7       44                0    / 0             |\n| 0     2                   | 0000:99:00.0  | 0           0    / 0          60225/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 1     Ascend910           | OK            | -           46                0    / 0             |\n| 1     3                   | 0000:9B:00.0  | 0           0    / 0          59934/ 65536         |\n+===========================+===============+====================================================+\n| 2     Ascend910           | OK            | 922.3       85                0    / 0             |\n| 0     4                   | 0000:95:00.0  | 90          0    / 0          60452/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 2     Ascend910           | OK            | -           86                0    / 0             |\n| 1     5                   | 0000:97:00.0  | 90          0    / 0          60175/ 65536         |\n+===========================+===============+====================================================+\n| 3     Ascend910           | OK            | 936.0       87                0    / 0             |\n| 0     6                   | 0000:91:00.0  | 90          0    / 0          60454/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 3     Ascend910           | OK            | -           85                0    / 0             |\n| 1     7                   | 0000:93:00.0  | 91          0    / 0          60172/ 65536         |\n+===========================+===============+====================================================+\n| 4     Ascend910           | OK            | 951.1       74                0    / 0             |\n| 0     8                   | 0000:8D:00.0  | 91          0    / 0          60380/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 4     Ascend910           | OK            | -           73                0    / 0             |\n| 1     9                   | 0000:8F:00.0  | 89          0    / 0          60083/ 65536         |\n+===========================+===============+====================================================+\n| 5     Ascend910           | OK            | 948.2       73                0    / 0             |\n| 0     10                  | 0000:89:00.0  | 90          0    / 0          60378/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 5     Ascend910           | OK            | -           72                0    / 0             |\n| 1     11                  | 0000:8B:00.0  | 89          0    / 0          60084/ 65536         |\n+===========================+===============+====================================================+\n| 6     Ascend910           | OK            | 947.5       88                0    / 0             |\n| 0     12                  | 0000:85:00.0  | 90          0    / 0          60377/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 6     Ascend910           | OK            | -           83                0    / 0             |\n| 1     13                  | 0000:87:00.0  | 91          0    / 0          60084/ 65536         |\n+===========================+===============+====================================================+\n| 7     Ascend910           | OK            | 936.1       88                0    / 0             |\n| 0     14                  | 0000:81:00.0  | 91          0    / 0          60367/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 7     Ascend910           | OK            | -           85                0    / 0             |\n| 1     15                  | 0000:83:00.0  | 89          0    / 0          60095/ 65536         |\n+===========================+===============+====================================================+\n+---------------------------+---------------+----------------------------------------------------+\n| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |\n+===========================+===============+====================================================+\n| 0       0                 | 1280692       | python                   | 2805                    |\n+===========================+===============+====================================================+\n| No running processes found in NPU 1                                                            |\n+===========================+===============+====================================================+\n| 2       0                 | 1277996       | python3                  | 291                     |\n| 2       1                 | 1277997       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 3       0                 | 1277998       | python3                  | 291                     |\n| 3       1                 | 1277999       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 4       0                 | 1278000       | python3                  | 291                     |\n| 4       1                 | 1278001       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 5       0                 | 1278002       | python3                  | 291                     |\n| 5       1                 | 1278003       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 6       0                 | 1278004       | python3                  | 291                     |\n| 6       1                 | 1278005       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 7       0                 | 1278006       | python3                  | 291                     |\n| 7       1                 | 1278007       | python3                  | 291                     |\n+===========================+===============+====================================================+\n",
+              "stderr": ""
+            },
+            "runtime_mem": {
+              "free_mib": 2578.359375,
+              "total_mib": 62740.0,
+              "used_mib": 60161.640625
+            }
+          },
+          {
+            "time": 1793341111.5029712,
+            "smi": {
+              "returncode": 0,
+              "stdout": "+------------------------------------------------------------------------------------------------+\n| npu-smi 25.5.2                   Version: 25.5.2                                               |\n+---------------------------+---------------+----------------------------------------------------+\n| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|\n| Chip  Phy-ID              | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |\n+===========================+===============+====================================================+\n| 0     Ascend910           | OK            | 199.0       46                0    / 0             |\n| 0     0                   | 0000:9D:00.0  | 24          0    / 0          62957/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 0     Ascend910           | OK            | -           44                0    / 0             |\n| 1     1                   | 0000:9F:00.0  | 0           0    / 0          59945/ 65536         |\n+===========================+===============+====================================================+\n| 1     Ascend910           | OK            | 179.1       45                0    / 0             |\n| 0     2                   | 0000:99:00.0  | 0           0    / 0          60225/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 1     Ascend910           | OK            | -           46                0    / 0             |\n| 1     3                   | 0000:9B:00.0  | 0           0    / 0          59934/ 65536         |\n+===========================+===============+====================================================+\n| 2     Ascend910           | OK            | 932.7       85                0    / 0             |\n| 0     4                   | 0000:95:00.0  | 90          0    / 0          60453/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 2     Ascend910           | OK            | -           86                0    / 0             |\n| 1     5                   | 0000:97:00.0  | 90          0    / 0          60175/ 65536         |\n+===========================+===============+====================================================+\n| 3     Ascend910           | OK            | 950.7       85                0    / 0             |\n| 0     6                   | 0000:91:00.0  | 91          0    / 0          60454/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 3     Ascend910           | OK            | -           85                0    / 0             |\n| 1     7                   | 0000:93:00.0  | 90          0    / 0          60172/ 65536         |\n+===========================+===============+====================================================+\n| 4     Ascend910           | OK            | 942.8       74                0    / 0             |\n| 0     8                   | 0000:8D:00.0  | 90          0    / 0          60381/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 4     Ascend910           | OK            | -           74                0    / 0             |\n| 1     9                   | 0000:8F:00.0  | 89          0    / 0          60083/ 65536         |\n+===========================+===============+====================================================+\n| 5     Ascend910           | OK            | 944.7       71                0    / 0             |\n| 0     10                  | 0000:89:00.0  | 89          0    / 0          60378/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 5     Ascend910           | OK            | -           74                0    / 0             |\n| 1     11                  | 0000:8B:00.0  | 89          0    / 0          60084/ 65536         |\n+===========================+===============+====================================================+\n| 6     Ascend910           | OK            | 936.0       89                0    / 0             |\n| 0     12                  | 0000:85:00.0  | 90          0    / 0          60376/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 6     Ascend910           | OK            | -           83                0    / 0             |\n| 1     13                  | 0000:87:00.0  | 90          0    / 0          60084/ 65536         |\n+===========================+===============+====================================================+\n| 7     Ascend910           | OK            | 937.4       86                0    / 0             |\n| 0     14                  | 0000:81:00.0  | 91          0    / 0          60367/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 7     Ascend910           | OK            | -           84                0    / 0             |\n| 1     15                  | 0000:83:00.0  | 90          0    / 0          60095/ 65536         |\n+===========================+===============+====================================================+\n+---------------------------+---------------+----------------------------------------------------+\n| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |\n+===========================+===============+====================================================+\n| 0       0                 | 1280692       | python                   | 2805                    |\n+===========================+===============+====================================================+\n| No running processes found in NPU 1                                                            |\n+===========================+===============+====================================================+\n| 2       0                 | 1277996       | python3                  | 291                     |\n| 2       1                 | 1277997       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 3       0                 | 1277998       | python3                  | 291                     |\n| 3       1                 | 1277999       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 4       0                 | 1278000       | python3                  | 291                     |\n| 4       1                 | 1278001       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 5       0                 | 1278002       | python3                  | 291                     |\n| 5       1                 | 1278003       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 6       0                 | 1278004       | python3                  | 291                     |\n| 6       1                 | 1278005       | python3                  | 291                     |\n+===========================+===============+====================================================+\n| 7       0                 | 1278006       | python3                  | 291                     |\n| 7       1                 | 1278007       | python3                  | 291                     |\n+===========================+===============+====================================================+\n",
+              "stderr": ""
+            },
+            "runtime_mem": {
+              "free_mib": 2577.859375,
+              "total_mib": 62740.0,
+              "used_mib": 60162.140625
+            }
+          }
+        ]
+      },
+      "speedup": {
+        "e2e_mean": 264.40811342758326,
+        "forward_mean": 274.6098822029211,
+        "throughput": 264.40811342758326
+      },
+      "profiling": {
+        "metadata": {
+          "model": "ya9919/sharp-421m-3rounds",
+          "revision": "fa5e89a1de123ae8e064bdc836eecd6d7b631fc5",
+          "device": "npu:0",
+          "precision": "BF16 autocast",
+          "mode": "Eager",
+          "compile": false,
+          "fast": false,
+          "mha_fastpath": false,
+          "warmup": 3,
+          "active_steps": 1,
+          "activities": [
+            "CPU",
+            "NPU"
+          ],
+          "profiler_level": "L1",
+          "record_shapes": true,
+          "profile_memory": false,
+          "model_loading_time_ms": 7092.285570222884,
+          "warmup_total_ms": 535.374270286411,
+          "profiler_init_ms": 1.7723599448800087,
+          "profiler_start_ms": 110.11995002627373,
+          "active_request_wall_ms": 85.31756000593305,
+          "profiler_step_ms": 5762.817170005292,
+          "profiler_stop_export_ms": 0.07524015381932259,
+          "profiling_session_wall_ms": 5960.110010113567,
+          "timing_note": "active_request_wall_ms is synchronized request interval; profiling_session_wall_ms includes profiler init/start/step/stop/export and must not be used as benchmark latency",
+          "output": {
+            "model": "laya-rl-agent",
+            "answers": {
+              "decision01": {
+                "type": "choice",
+                "choice": "1",
+                "probabilities": {
+                  "1": 0.3874,
+                  "2": 0.3342,
+                  "3": 0.2784
+                },
+                "confidence": 0.0082,
+                "answer_confidence": 0.3874,
+                "action": {
+                  "act_probability": 1.0
+                }
+              }
+            },
+            "usage": {
+              "input_tokens": 81,
+              "output_tokens": 0,
+              "state_tokens": 32,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          "parameter_devices": [
+            "npu:0"
+          ],
+          "parameter_dtype": "torch.float32"
+        },
+        "analysis": {
+          "profile_root": "models/sharp-421m-3rounds/adaptation/benchmark/profiling",
+          "files": [
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/analyse.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/api_statistic.csv",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_0.db",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/op_statistic.csv",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/operator_details.csv",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/step_trace_time.csv",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/task_time.csv",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/trace_view.json",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/FRAMEWORK/torch.op_mark",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/FRAMEWORK/torch.op_range",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/data/all_file.complete",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/data/ffts_profile.data.0.slice_0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/data/ffts_profile.data.0.slice_0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/data/lpmInfoConv.data.0.slice_0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/data/lpmInfoConv.data.0.slice_0.complete",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/data/lpmInfoConv.data.0.slice_0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/data/stars_soc.data.0.slice_0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/data/stars_soc.data.0.slice_0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/dev_start.log.0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/dev_start.log.0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/end_info.0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/end_info.0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/host_start.log.0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/host_start.log.0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/info.json.0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/info.json.0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/sample.json",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/sample.json.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/start_info.0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/device_0/start_info.0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.additional.context_id_info.slice_0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.additional.context_id_info.slice_0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.additional.context_id_info.slice_1",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.additional.context_id_info.slice_1.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.additional.tensor_info.slice_0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.additional.tensor_info.slice_0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.additional.tensor_info.slice_1",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.additional.tensor_info.slice_1.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.api_event.data.slice_0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.api_event.data.slice_0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.api_event.data.slice_1",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.api_event.data.slice_1.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.compact.node_basic_info.slice_0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.compact.node_basic_info.slice_0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.compact.node_basic_info.slice_1",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.compact.node_basic_info.slice_1.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.compact.task_track.slice_0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.compact.task_track.slice_0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.compact.task_track.slice_1",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/aging.compact.task_track.slice_1.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/all_file.complete",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.hash_dic.slice_0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.hash_dic.slice_0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.hash_dic.slice_1",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.hash_dic.slice_1.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.type_info_dic.slice_0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.type_info_dic.slice_0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.type_info_dic.slice_1",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.type_info_dic.slice_1.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.type_info_dic.slice_2",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.type_info_dic.slice_2.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.type_info_dic.slice_3",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.type_info_dic.slice_3.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.type_info_dic.slice_4",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.type_info_dic.slice_4.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.type_info_dic.slice_5",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.additional.type_info_dic.slice_5.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.compact.expand_stream_spec.slice_0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.compact.expand_stream_spec.slice_0.complete",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.compact.expand_stream_spec.slice_0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.compact.stream_sq_info.slice_0",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/data/unaging.compact.stream_sq_info.slice_0.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/end_info",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/end_info.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/host_start.log",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/host_start.log.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/info.json",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/info.json.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/sample.json",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/sample.json.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/start_info",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/PROF_000001_20261030142105090_01283574ODCHQEII/host/start_info.done",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/logs/profiler_20261030142105_1284108_ProfilingParser.log",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/logs/profiler_20261030142106_1284117_CANNExportParser.log",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/logs/profiler_20261030142106_1284130_TracePreParser.log",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/logs/profiler_20261030142108_1284363_CANNAnalyzeParser.log",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/logs/profiler_20261030142108_1284373_TraceViewParser.log",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/logs/profiler_20261030142108_1284377_OperatorViewParser.log",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/logs/profiler_20261030142108_1284379_TraceStepTimeParser.log",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/logs/profiler_20261030142109_1284382_MemoryViewParser.log",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/logs/profiler_20261030142109_1284384_IntegrateParser.log",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/logs/profiler_20261030142109_1284386_KernelViewParser.log",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/logs/profiler_20261030142109_1284392_CommunicationParser.log",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/profiler_info_0.json",
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/profiler_metadata.json"
+          ],
+          "kernel_details": {
+            "rows": 2175,
+            "unique_names": 61,
+            "total_duration_us": 19196.760000000002,
+            "top_by_total": [
+              {
+                "name": "aclnnInplaceCopy_CastAiCore_Cast",
+                "count": 468,
+                "total_us": 3722.7200000000025,
+                "mean_us": 7.95452991452992
+              },
+              {
+                "name": "aclnnCat_TransposeAiCore_Transpose",
+                "count": 112,
+                "total_us": 1682.2200000000007,
+                "mean_us": 15.019821428571435
+              },
+              {
+                "name": "aclnnAdd_AddAiCore_Add",
+                "count": 145,
+                "total_us": 1215.3000000000002,
+                "mean_us": 8.381379310344828
+              },
+              {
+                "name": "aclnnLayerNormWithImplMode_LayerNormV3WithImplMode_LayerNormV3",
+                "count": 62,
+                "total_us": 1095.82,
+                "mean_us": 17.674516129032256
+              },
+              {
+                "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+                "count": 58,
+                "total_us": 1090.16,
+                "mean_us": 18.79586206896552
+              },
+              {
+                "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+                "count": 112,
+                "total_us": 1050.7800000000002,
+                "mean_us": 9.381964285714288
+              },
+              {
+                "name": "aclnnMul_MulAiCore_Mul",
+                "count": 141,
+                "total_us": 1040.0599999999995,
+                "mean_us": 7.376312056737585
+              },
+              {
+                "name": "aclnnNeg_TransposeAiCore_Transpose",
+                "count": 56,
+                "total_us": 952.3,
+                "mean_us": 17.005357142857143
+              },
+              {
+                "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+                "count": 30,
+                "total_us": 839.3399999999998,
+                "mean_us": 27.977999999999994
+              },
+              {
+                "name": "aclnnSWhere_SelectV2AiCore_SelectV2",
+                "count": 28,
+                "total_us": 588.08,
+                "mean_us": 21.002857142857145
+              },
+              {
+                "name": "aclnnMatmul_TransposeAiCore_Transpose",
+                "count": 28,
+                "total_us": 582.5,
+                "mean_us": 20.803571428571427
+              },
+              {
+                "name": "aclnnMuls_MulAiCore_Mul",
+                "count": 112,
+                "total_us": 498.16000000000014,
+                "mean_us": 4.447857142857144
+              },
+              {
+                "name": "aclnnNeg_NegAiCore_Neg",
+                "count": 57,
+                "total_us": 467.0999999999999,
+                "mean_us": 8.19473684210526
+              },
+              {
+                "name": "aclnnMuls_TransposeAiCore_Transpose",
+                "count": 28,
+                "total_us": 459.94000000000005,
+                "mean_us": 16.426428571428573
+              },
+              {
+                "name": "aclnnAll_ReduceAll_ReduceAll",
+                "count": 28,
+                "total_us": 419.97999999999996,
+                "mean_us": 14.999285714285714
+              },
+              {
+                "name": "aclnnMatmul_BatchMatMulNd_BatchMatMulV2",
+                "count": 56,
+                "total_us": 367.8400000000001,
+                "mean_us": 6.56857142857143
+              },
+              {
+                "name": "aclnnMul_AsStridedAiCore_AsStrided",
+                "count": 56,
+                "total_us": 341.82000000000005,
+                "mean_us": 6.103928571428573
+              },
+              {
+                "name": "aclnnMatmul_MulAiCore_Mul",
+                "count": 28,
+                "total_us": 300.47999999999996,
+                "mean_us": 10.73142857142857
+              },
+              {
+                "name": "aclnnCat_ConcatD_ConcatD",
+                "count": 85,
+                "total_us": 285.94,
+                "mean_us": 3.364
+              },
+              {
+                "name": "aclnnGelu_Gelu_Gelu",
+                "count": 30,
+                "total_us": 263.40000000000003,
+                "mean_us": 8.780000000000001
+              }
+            ]
+          },
+          "step_trace": {
+            "rows": 1,
+            "rows_sample": [
+              {
+                "Device_id": "0",
+                "Step": "0",
+                "Computing": "19196.760000000013",
+                "Communication(Not Overlapped)": "0",
+                "Overlapped": "0",
+                "Communication": "0",
+                "Free": "63587.75999999954",
+                "Stage": "82784.5",
+                "Bubble": "0",
+                "Communication(Not Overlapped and Exclude Receive)": "0",
+                "Preparing": "3260.5"
+              }
+            ]
+          },
+          "task_time": {
+            "rows": 2186,
+            "task_type_counts": {
+              "<unknown>": 2186
+            }
+          },
+          "trace": {
+            "error": "AttributeError(\"'list' object has no attribute 'get'\")"
+          },
+          "sqlite": [
+            {
+              "path": "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db",
+              "tables": [
+                "StepTraceTime"
+              ]
+            },
+            {
+              "path": "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/ascend_pytorch_profiler_0.db",
+              "tables": [
+                "HOST_INFO",
+                "COMPUTE_TASK_INFO",
+                "META_DATA",
+                "AICORE_FREQ",
+                "ENUM_MSTX_EVENT_TYPE",
+                "TASK_PMU_INFO",
+                "NPU_INFO",
+                "RANK_DEVICE_MAP",
+                "OVERLAP_ANALYSIS",
+                "ENUM_HCCL_RDMA_TYPE",
+                "ENUM_HCCL_TRANSPORT_TYPE",
+                "ENUM_HCCL_LINK_TYPE",
+                "CANN_API",
+                "SESSION_TIME_INFO",
+                "ENUM_MEMCPY_OPERATION",
+                "ENUM_HCCL_DATA_TYPE",
+                "ENUM_MODULE",
+                "ENUM_OVERLAP_ANALYSIS_TYPE",
+                "TASK",
+                "ENUM_API_TYPE",
+                "STRING_IDS",
+                "PYTORCH_API",
+                "CONNECTION_IDS",
+                "STEP_TIME"
+              ]
+            }
+          ]
+        },
+        "benchmark_tool": {
+          "source_dir": "models/sharp-421m-3rounds/adaptation/benchmark/profiling",
+          "detected_files": [
+            "notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db"
+          ],
+          "missing_inputs": [
+            "api_statistic.csv",
+            "step_trace_time.csv"
+          ],
+          "step_summary": {
+            "step_count": 0
+          },
+          "api_summary": {
+            "row_count": 0,
+            "total_api_calls": 0,
+            "top_by_total_time": []
+          },
+          "op_summary": {
+            "row_count": 0,
+            "total_api_calls": 0,
+            "top_by_total_time": []
+          },
+          "kernel_summary": {
+            "row_count": 0,
+            "top_by_total_time": []
+          },
+          "cluster_db": {
+            "db_path": "models/sharp-421m-3rounds/adaptation/benchmark/profiling/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db",
+            "tables": [
+              "StepTraceTime"
+            ],
+            "npu_op_summary": {
+              "row_count": 0,
+              "total_calls": 0,
+              "top_by_total_time": []
+            },
+            "warnings": [
+              "Could not find operator table in analysis.db. Tables: StepTraceTime"
+            ]
+          },
+          "warnings": [
+            "api_statistic.csv missing",
+            "step_trace_time.csv missing",
+            "Could not find operator table in analysis.db. Tables: StepTraceTime"
+          ],
+          "_source_dir": "models/sharp-421m-3rounds/adaptation/benchmark/profiling"
+        },
+        "trace_analysis": {
+          "total_events": 38525,
+          "cpu_op_types": 79,
+          "npu_op_types": 101,
+          "d2h_count": 0,
+          "h2d_count": 3,
+          "fallback_ops": [],
+          "suspected_fallback_ops": [],
+          "fallback_evidence": {},
+          "compute_on_npu": [
+            "abs",
+            "add",
+            "addmm",
+            "all",
+            "as_strided",
+            "bitwise_not",
+            "cat",
+            "chunk",
+            "clamp",
+            "clamp_min",
+            "copy",
+            "cos",
+            "div",
+            "dropout",
+            "embedding",
+            "empty_like",
+            "empty_strided",
+            "eq",
+            "fill",
+            "flatten",
+            "gather",
+            "gelu",
+            "is_pinned",
+            "isneginf",
+            "layernorm",
+            "le",
+            "lift_fresh",
+            "local_scalar_dense",
+            "log",
+            "logical_not",
+            "masked_fill",
+            "matmul",
+            "mul",
+            "neg",
+            "numpy_t",
+            "pin_memory",
+            "relu",
+            "resize",
+            "resolve_conj",
+            "resolve_neg",
+            "safe_softmax",
+            "scalar_tensor",
+            "scaled_dot_product_attention_math",
+            "set",
+            "sin",
+            "softmax",
+            "split",
+            "stack",
+            "sub",
+            "sum",
+            "t",
+            "to_copy",
+            "topk",
+            "unbind",
+            "unflatten",
+            "unsafe_view",
+            "where",
+            "zero",
+            "zeros_like"
+          ],
+          "dispatch_on_cpu": [
+            "linear",
+            "scaled_dot_product_attention"
+          ],
+          "lightweight_on_cpu": [
+            "arange",
+            "clone",
+            "contiguous",
+            "detach",
+            "empty",
+            "expand",
+            "full",
+            "item",
+            "narrow",
+            "permute",
+            "select",
+            "slice",
+            "squeeze",
+            "to",
+            "transpose",
+            "unsqueeze",
+            "view",
+            "zeros"
+          ],
+          "has_fallback": false,
+          "fallback_confidence": "none",
+          "fallback_applicable": false,
+          "has_data_transfer": true,
+          "npu_ops": 3765,
+          "cpu_ops": 6016,
+          "fallback_ratio": 0.0,
+          "fallback_invocations": 0,
+          "top_cpu_ops": [
+            [
+              "as_strided",
+              716
+            ],
+            [
+              "to",
+              599
+            ],
+            [
+              "copy",
+              516
+            ],
+            [
+              "empty_strided",
+              480
+            ],
+            [
+              "to_copy",
+              478
+            ],
+            [
+              "linear",
+              256
+            ],
+            [
+              "mul",
+              253
+            ],
+            [
+              "transpose",
+              248
+            ],
+            [
+              "matmul",
+              196
+            ],
+            [
+              "layernorm",
+              186
+            ]
+          ],
+          "_file": "models/sharp-421m-3rounds/adaptation/benchmark/profiling/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1283574_20261030142105064_ascend_pt/ASCEND_PROFILER_OUTPUT/trace_view.json"
+        },
+        "profile_size_bytes": 16206455
+      },
+      "history_six_rounds": {
+        "model": "SHARP-421M（六轮）",
+        "cpu_e2e_mean_ms": 9370.36,
+        "npu_e2e_mean_ms": 29.27,
+        "cpu_fast_e2e_mean_ms": 9417.44,
+        "npu_speedup_reported": 320.17,
+        "source": "models/sharp-421m/reports/benchmark_20261027.md",
+        "precision": "FP32",
+        "warmup": 10,
+        "formal": 100
+      },
+      "environment_lock": {
+        "uv_sync_attempt": "failed_due_to_no_space_while_resolving_new_torch_npu_cuda_dependencies",
+        "used_runtime": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/.venvs/sharp-laya-npu/bin/python",
+        "uv_lock": "/home/naie/.local/share/ascendbridge/repo/adaptations/sharp_421m_3rounds/uv.lock"
+      }
+    },
+    "sharp_421m_mlx_fp32": {
+      "model": "SHARP-421M-MLX",
+      "date_utc": "2026-10-27",
+      "benchmark_protocol": {
+        "warmup": 10,
+        "formal_repeats": 100,
+        "precision": "FP32 runtime compute from FP16 MLX source",
+        "mode": "Eager",
+        "fast": false,
+        "compile": false,
+        "mha_fastpath_enabled": false,
+        "cpu_threads": 4,
+        "request_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/example_request.json",
+        "benchmark_processes": "one Agent load per device process; warmup excluded"
+      },
+      "devices": {
+        "cpu": "cpu",
+        "npu": "npu:0"
+      },
+      "model_loading_time_ms": {
+        "cpu": 26344.854149967432,
+        "npu": 3118.945309892297
+      },
+      "phase_metrics_ms": {
+        "cpu": {
+          "preprocess_ms": {
+            "mean_ms": 2.794604585506022,
+            "std_ms": 1.410294787905541,
+            "p50_ms": 2.229844918474555,
+            "p95_ms": 6.692784326151013,
+            "min_ms": 1.8151002004742622,
+            "max_ms": 7.958429865539074
+          },
+          "forward_ms": {
+            "mean_ms": 9635.245960014872,
+            "std_ms": 443.7902155437012,
+            "p50_ms": 9505.083105061203,
+            "p95_ms": 10578.443995676935,
+            "min_ms": 9048.084519803524,
+            "max_ms": 11364.925330039114
+          },
+          "postprocess_ms": {
+            "mean_ms": 0.9859956055879593,
+            "std_ms": 0.7133906387405566,
+            "p50_ms": 0.6835802923887968,
+            "p95_ms": 2.66487959306687,
+            "min_ms": 0.49351993948221207,
+            "max_ms": 3.5925297997891903
+          },
+          "e2e_ms": {
+            "mean_ms": 9639.04066469986,
+            "std_ms": 443.84599194616356,
+            "p50_ms": 9507.97902001068,
+            "p95_ms": 10585.676965792663,
+            "min_ms": 9051.067089661956,
+            "max_ms": 11367.768770083785
+          }
+        },
+        "npu": {
+          "preprocess_ms": {
+            "mean_ms": 0.7548244064673781,
+            "std_ms": 0.03868242633407268,
+            "p50_ms": 0.7655199151486158,
+            "p95_ms": 0.7946072146296501,
+            "min_ms": 0.7069096900522709,
+            "max_ms": 1.0031498968601227
+          },
+          "forward_ms": {
+            "mean_ms": 26.667250636965036,
+            "std_ms": 0.5782594229477095,
+            "p50_ms": 26.884860126301646,
+            "p95_ms": 27.24786081817001,
+            "min_ms": 25.77571989968419,
+            "max_ms": 28.40914996340871
+          },
+          "postprocess_ms": {
+            "mean_ms": 0.29866200406104326,
+            "std_ms": 0.030887519171520186,
+            "p50_ms": 0.2965349704027176,
+            "p95_ms": 0.32341466285288334,
+            "min_ms": 0.271419994533062,
+            "max_ms": 0.5455799400806427
+          },
+          "e2e_ms": {
+            "mean_ms": 27.793113505467772,
+            "std_ms": 0.622377482417699,
+            "p50_ms": 28.015054995194077,
+            "p95_ms": 28.412563866004348,
+            "min_ms": 26.840969920158386,
+            "max_ms": 29.560660012066364
+          }
+        }
+      },
+      "throughput_req_per_s": {
+        "cpu_e2e": 0.10374476410937913,
+        "npu_e2e": 35.98013586362927
+      },
+      "speedup_cpu_over_npu": {
+        "e2e_mean": 346.81399271094836,
+        "forward_mean": 361.3138111305293,
+        "preprocess_mean": 3.7023240922811875,
+        "postprocess_mean": 3.3013761113932407
+      },
+      "correctness": {
+        "cpu": {
+          "all_result_finite": true,
+          "all_logits_finite": true,
+          "all_act_finite": true,
+          "outputs_identical": true
+        },
+        "npu": {
+          "all_result_finite": true,
+          "all_logits_finite": true,
+          "all_act_finite": true,
+          "outputs_identical": true
+        },
+        "cpu_output": {
+          "model": "laya-rl-agent",
+          "answers": {
+            "decision01": {
+              "type": "choice",
+              "choice": "3",
+              "probabilities": {
+                "1": 0.2513,
+                "2": 0.3389,
+                "3": 0.4097
+              },
+              "confidence": 0.0175,
+              "answer_confidence": 0.4097,
+              "action": {
+                "act_probability": 1.0
+              }
+            }
+          },
+          "usage": {
+            "input_tokens": 81,
+            "output_tokens": 0,
+            "state_tokens": 32,
+            "state_tokens_dropped": 0,
+            "truncated": false,
+            "truncated_questions": []
+          }
+        },
+        "npu_output": {
+          "model": "laya-rl-agent",
+          "answers": {
+            "decision01": {
+              "type": "choice",
+              "choice": "3",
+              "probabilities": {
+                "1": 0.2512,
+                "2": 0.3389,
+                "3": 0.4098
+              },
+              "confidence": 0.0176,
+              "answer_confidence": 0.4098,
+              "action": {
+                "act_probability": 1.0
+              }
+            }
+          },
+          "usage": {
+            "input_tokens": 81,
+            "output_tokens": 0,
+            "state_tokens": 32,
+            "state_tokens_dropped": 0,
+            "truncated": false,
+            "truncated_questions": []
+          }
+        },
+        "max_probability_abs_diff": 0.0001000000000000445
+      },
+      "resource_evidence": {
+        "benchmark_npu_runtime_before": {
+          "free_mib": 5270.375,
+          "total_mib": 62740.0,
+          "used_mib": 57469.625
+        },
+        "benchmark_npu_runtime_after": {
+          "free_mib": 3363.82421875,
+          "total_mib": 62740.0,
+          "used_mib": 59376.17578125
+        },
+        "benchmark_monitor_samples": 1,
+        "benchmark_smi_before": "| 0     Ascend910           | OK            | 186.0       40                0    / 0             |",
+        "benchmark_smi_after": "| 0     Ascend910           | OK            | 187.4       40                0    / 0             |",
+        "profile_resource_snapshots": {
+          "before": {
+            "smi": {
+              "returncode": 0,
+              "raw": "+------------------------------------------------------------------------------------------------+\n| npu-smi 25.5.2                   Version: 25.5.2                                               |\n+---------------------------+---------------+----------------------------------------------------+\n| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|\n| Chip  Phy-ID              | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |\n+===========================+===============+====================================================+\n| 0     Ascend910           | OK            | 186.9       40                0    / 0             |\n| 0     0                   | 0000:9D:00.0  | 0           0    / 0          60265/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 0     Ascend910           | OK            | -           40                0    / 0             |\n| 1     1                   | 0000:9F:00.0  | 0           0    / 0          59944/ 65536         |\n+===========================+===============+====================================================+\n| 1     Ascend910           | OK            | 174.8       39                0    / 0             |\n| 0     2                   | 0000:99:00.0  | 0           0    / 0          60226/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 1     Ascend910           | OK            | -           40                0    / 0             |\n| 1     3                   | 0000:9B:00.0  | 0           0    / 0          59934/ 65536         |\n+===========================+===============+====================================================+\n| 2     Ascend910           | OK            | 162.8       44                0    / 0             |\n| 0     4                   | 0000:95:00.0  | 0           0    / 0          60213/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 2     Ascend910           | OK            | -           41                0    / 0             |\n| 1     5                   | 0000:97:00.0  | 0           0    / 0          59941/ 65536         |\n+===========================+===============+====================================================+\n| 3     Ascend910           | OK            | 163.6       42                0    / 0             |\n| 0     6                   | 0000:91:00.0  | 0           0    / 0          60214/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 3     Ascend910           | OK            | -           42                0    / 0             |\n| 1     7                   | 0000:93:00.0  | 0           0    / 0          59938/ 65536         |\n+===========================+===============+====================================================+\n| 4     Ascend910           | OK            | 172.7       41                0    / 0             |\n| 0     8                   | 0000:8D:00.0  | 0           0    / 0          60140/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 4     Ascend910           | OK            | -           40                0    / 0             |\n| 1     9                   | 0000:8F:00.0  | 0           0    / 0          59848/ 65536         |\n+===========================+===============+====================================================+\n| 5     Ascend910           | OK            | 172.5       39                0    / 0             |\n| 0     10                  | 0000:89:00.0  | 0           0    / 0          60139/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 5     Ascend910           | OK            | -           40                0    / 0             |\n| 1     11                  | 0000:8B:00.0  | 0           0    / 0          59850/ 65536         |\n+===========================+===============+====================================================+\n| 6     Ascend910           | OK            | 166.4       41                0    / 0             |\n| 0     12                  | 0000:85:00.0  | 0           0    / 0          60137/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 6     Ascend910           | OK            | -           43                0    / 0             |\n| 1     13                  | 0000:87:00.0  | 0           0    / 0          59850/ 65536         |\n+===========================+===============+====================================================+\n| 7     Ascend910           | OK            | 159.7       42                0    / 0             |\n| 0     14                  | 0000:81:00.0  | 0           0    / 0          60128/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 7     Ascend910           | OK            | -           42                0    / 0             |\n| 1     15                  | 0000:83:00.0  | 0           0    / 0          59861/ 65536         |\n+===========================+===============+====================================================+\n+---------------------------+---------------+----------------------------------------------------+\n| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |\n+===========================+===============+====================================================+\n| 0       0                 | 1829437       | python                   | 113                     |\n+===========================+===============+====================================================+\n| No running processes found in NPU 1                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 2                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 3                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 4                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 5                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 6                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 7                                                            |\n+===========================+===============+====================================================+\n"
+            },
+            "disk": {
+              "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/benchmark/profiling",
+              "free_gib": 599370.1758117676,
+              "used_bytes": 455942801948672,
+              "free_bytes": 643568825827328,
+              "total_bytes": 1099511627776000
+            }
+          },
+          "after": {
+            "smi": {
+              "returncode": 0,
+              "raw": "+------------------------------------------------------------------------------------------------+\n| npu-smi 25.5.2                   Version: 25.5.2                                               |\n+---------------------------+---------------+----------------------------------------------------+\n| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|\n| Chip  Phy-ID              | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |\n+===========================+===============+====================================================+\n| 0     Ascend910           | OK            | 172.2       40                0    / 0             |\n| 0     0                   | 0000:9D:00.0  | 0           0    / 0          62141/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 0     Ascend910           | OK            | -           39                0    / 0             |\n| 1     1                   | 0000:9F:00.0  | 0           0    / 0          59944/ 65536         |\n+===========================+===============+====================================================+\n| 1     Ascend910           | OK            | 175.1       39                0    / 0             |\n| 0     2                   | 0000:99:00.0  | 0           0    / 0          60225/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 1     Ascend910           | OK            | -           41                0    / 0             |\n| 1     3                   | 0000:9B:00.0  | 0           0    / 0          59934/ 65536         |\n+===========================+===============+====================================================+\n| 2     Ascend910           | OK            | 162.8       44                0    / 0             |\n| 0     4                   | 0000:95:00.0  | 0           0    / 0          60214/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 2     Ascend910           | OK            | -           41                0    / 0             |\n| 1     5                   | 0000:97:00.0  | 0           0    / 0          59941/ 65536         |\n+===========================+===============+====================================================+\n| 3     Ascend910           | OK            | 163.0       42                0    / 0             |\n| 0     6                   | 0000:91:00.0  | 0           0    / 0          60215/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 3     Ascend910           | OK            | -           42                0    / 0             |\n| 1     7                   | 0000:93:00.0  | 0           0    / 0          59938/ 65536         |\n+===========================+===============+====================================================+\n| 4     Ascend910           | OK            | 172.6       40                0    / 0             |\n| 0     8                   | 0000:8D:00.0  | 0           0    / 0          60140/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 4     Ascend910           | OK            | -           40                0    / 0             |\n| 1     9                   | 0000:8F:00.0  | 0           0    / 0          59848/ 65536         |\n+===========================+===============+====================================================+\n| 5     Ascend910           | OK            | 172.1       39                0    / 0             |\n| 0     10                  | 0000:89:00.0  | 0           0    / 0          60139/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 5     Ascend910           | OK            | -           40                0    / 0             |\n| 1     11                  | 0000:8B:00.0  | 0           0    / 0          59850/ 65536         |\n+===========================+===============+====================================================+\n| 6     Ascend910           | OK            | 166.3       41                0    / 0             |\n| 0     12                  | 0000:85:00.0  | 0           0    / 0          60138/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 6     Ascend910           | OK            | -           43                0    / 0             |\n| 1     13                  | 0000:87:00.0  | 0           0    / 0          59850/ 65536         |\n+===========================+===============+====================================================+\n| 7     Ascend910           | OK            | 160.3       42                0    / 0             |\n| 0     14                  | 0000:81:00.0  | 0           0    / 0          60128/ 65536         |\n+------------------------------------------------------------------------------------------------+\n| 7     Ascend910           | OK            | -           42                0    / 0             |\n| 1     15                  | 0000:83:00.0  | 0           0    / 0          59861/ 65536         |\n+===========================+===============+====================================================+\n+---------------------------+---------------+----------------------------------------------------+\n| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |\n+===========================+===============+====================================================+\n| 0       0                 | 1829437       | python                   | 1989                    |\n+===========================+===============+====================================================+\n| No running processes found in NPU 1                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 2                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 3                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 4                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 5                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 6                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 7                                                            |\n+===========================+===============+====================================================+\n"
+            },
+            "disk": {
+              "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/benchmark/profiling",
+              "free_gib": 599370.1758117676,
+              "used_bytes": 455942801948672,
+              "free_bytes": 643568825827328,
+              "total_bytes": 1099511627776000
+            }
+          }
+        },
+        "profile_directory_bytes": 11958374,
+        "benchmark_disk_before": {
+          "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/benchmark",
+          "total_bytes": 1099511627776000,
+          "used_bytes": 456034687279104,
+          "free_bytes": 643476940496896,
+          "free_gib": 599284.6009292603
+        },
+        "benchmark_disk_after": {
+          "path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/benchmark",
+          "total_bytes": 1099511627776000,
+          "used_bytes": 456034687279104,
+          "free_bytes": 643476940496896,
+          "free_gib": 599284.6009292603
+        }
+      },
+      "profiling": {
+        "metadata": "profiling/profile_metadata.json",
+        "ascendbridge_analysis": "profiling_analysis.json",
+        "trace_analysis": "trace_analysis.json",
+        "manual_summary": "profiling_manual_summary.json",
+        "profile_level": "L1",
+        "step_summary": {
+          "step_count": 1,
+          "total_time_ms": 39.2625,
+          "avg_time_ms": 39.2625,
+          "compute_time_ms": 15.367,
+          "communication_time_ms": 0.0
+        },
+        "api_calls": 5698,
+        "kernel_rows": 1667,
+        "operator_rows": 37,
+        "fallback": {
+          "has_fallback": false,
+          "fallback_confidence": "none",
+          "fallback_ops": [],
+          "suspected_fallback_ops": [],
+          "h2d_count": 3,
+          "d2h_count": 0
+        },
+        "top_kernels": [
+          {
+            "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+            "count": 112,
+            "total_us": 2549.48,
+            "mean_us": 22.763,
+            "min_us": 13.52,
+            "max_us": 35.0,
+            "type": "MatMulV2",
+            "accelerator_core": "AI_CORE"
+          },
+          {
+            "name": "aclnnCat_TransposeAiCore_Transpose",
+            "count": 112,
+            "total_us": 1648.0,
+            "mean_us": 14.714,
+            "min_us": 11.72,
+            "max_us": 18.68,
+            "type": "Transpose",
+            "accelerator_core": "AI_VECTOR_CORE"
+          },
+          {
+            "name": "aclnnAdd_AddAiCore_Add",
+            "count": 145,
+            "total_us": 1035.48,
+            "mean_us": 7.141,
+            "min_us": 2.88,
+            "max_us": 14.8,
+            "type": "Add",
+            "accelerator_core": "AI_VECTOR_CORE"
+          },
+          {
+            "name": "aclnnLayerNormWithImplMode_LayerNormV3WithImplMode_LayerNormV3",
+            "count": 62,
+            "total_us": 975.12,
+            "mean_us": 15.728,
+            "min_us": 5.96,
+            "max_us": 26.46,
+            "type": "LayerNormV3",
+            "accelerator_core": "AI_VECTOR_CORE"
+          },
+          {
+            "name": "aclnnNeg_TransposeAiCore_Transpose",
+            "count": 56,
+            "total_us": 936.64,
+            "mean_us": 16.726,
+            "min_us": 13.26,
+            "max_us": 21.38,
+            "type": "Transpose",
+            "accelerator_core": "AI_VECTOR_CORE"
+          },
+          {
+            "name": "aclnnMul_MulAiCore_Mul",
+            "count": 141,
+            "total_us": 877.56,
+            "mean_us": 6.224,
+            "min_us": 1.3,
+            "max_us": 11.76,
+            "type": "Mul",
+            "accelerator_core": "AI_VECTOR_CORE"
+          },
+          {
+            "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+            "count": 30,
+            "total_us": 712.06,
+            "mean_us": 23.735,
+            "min_us": 2.78,
+            "max_us": 27.28,
+            "type": "SoftmaxV2",
+            "accelerator_core": "AI_VECTOR_CORE"
+          },
+          {
+            "name": "aclnnSWhere_SelectV2AiCore_SelectV2",
+            "count": 28,
+            "total_us": 615.96,
+            "mean_us": 21.999,
+            "min_us": 20.06,
+            "max_us": 28.28,
+            "type": "SelectV2",
+            "accelerator_core": "AI_VECTOR_CORE"
+          },
+          {
+            "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+            "count": 30,
+            "total_us": 535.46,
+            "mean_us": 17.849,
+            "min_us": 14.78,
+            "max_us": 25.02,
+            "type": "Transpose",
+            "accelerator_core": "AI_VECTOR_CORE"
+          },
+          {
+            "name": "aclnnMuls_MulAiCore_Mul",
+            "count": 112,
+            "total_us": 490.5,
+            "mean_us": 4.379,
+            "min_us": 1.78,
+            "max_us": 7.16,
+            "type": "Mul",
+            "accelerator_core": "AI_VECTOR_CORE"
+          }
+        ],
+        "task_type_summary": [
+          {
+            "kernel_type": "AI_VECTOR_CORE",
+            "count": 1449,
+            "total_us": 11636.72,
+            "mean_us": 8.031
+          },
+          {
+            "kernel_type": "AI_CORE",
+            "count": 184,
+            "total_us": 3249.62,
+            "mean_us": 17.661
+          },
+          {
+            "kernel_type": "MIX_AIV",
+            "count": 32,
+            "total_us": 417.76,
+            "mean_us": 13.055
+          },
+          {
+            "kernel_type": "EVENT_WAIT",
+            "count": 2,
+            "total_us": 94.76,
+            "mean_us": 47.38
+          },
+          {
+            "kernel_type": "MIX_AIC",
+            "count": 2,
+            "total_us": 62.86,
+            "mean_us": 31.43
+          },
+          {
+            "kernel_type": "MEMCPY_ASYNC",
+            "count": 4,
+            "total_us": 4.72,
+            "mean_us": 1.18
+          },
+          {
+            "kernel_type": "EVENT_RECORD",
+            "count": 3,
+            "total_us": 0.02,
+            "mean_us": 0.007
+          },
+          {
+            "kernel_type": "PROFILING_DISABLE",
+            "count": 1,
+            "total_us": 0.02,
+            "mean_us": 0.02
+          },
+          {
+            "kernel_type": "PROFILING_ENABLE",
+            "count": 1,
+            "total_us": 0.0,
+            "mean_us": 0.0
+          }
+        ],
+        "trace_category_summary": [
+          {
+            "category": "cpu_op",
+            "count": 6551,
+            "total_us": 105118.71,
+            "mean_us": 16.046
+          },
+          {
+            "category": "<none>",
+            "count": 10755,
+            "total_us": 87514.9,
+            "mean_us": 8.137
+          },
+          {
+            "category": "dequeue",
+            "count": 1150,
+            "total_us": 15174.19,
+            "mean_us": 13.195
+          },
+          {
+            "category": "enqueue",
+            "count": 1150,
+            "total_us": 2604.52,
+            "mean_us": 2.265
+          },
+          {
+            "category": "async_task_queue",
+            "count": 2300,
+            "total_us": 0.0,
+            "mean_us": 0.0
+          },
+          {
+            "category": "HostToDevice",
+            "count": 3352,
+            "total_us": 0.0,
+            "mean_us": 0.0
+          },
+          {
+            "category": "async_npu",
+            "count": 3352,
+            "total_us": 0.0,
+            "mean_us": 0.0
+          }
+        ]
+      },
+      "comparison_native": {
+        "SHARP-421M": {
+          "cpu_slow_mean_ms": 9370.36,
+          "cpu_fast_mean_ms": 9417.44,
+          "npu_mean_ms": 29.27,
+          "cpu_slow_npu_speedup": 320.17,
+          "protocol": "10 warmup + 100 formal; FP32 Eager; single fixed request; MHA Fast Path off for NPU"
+        },
+        "SHARP-322M": {
+          "cpu_slow_mean_ms": 7645.03,
+          "cpu_fast_mean_ms": 7759.84,
+          "npu_mean_ms": 23.19,
+          "cpu_slow_npu_speedup": 329.62,
+          "protocol": "10 warmup + 100 formal; FP32 Eager; single fixed request; MHA Fast Path off for NPU"
+        },
+        "same_protocol_cross_model_comparison": true
+      }
+    },
+    "sharp_421m_fp32": {
+      "cpu": 9370.36,
+      "npu": 29.27,
+      "speedup": 320.17,
+      "precision": "FP32",
+      "source": "models/sharp-421m/reports/benchmark_20261027.md"
+    }
+  },
+  "limits": [
+    "MLX runtime was not used on Ascend; benchmark uses converted PyTorch checkpoint.",
+    "No model-level numerical acceptance threshold was available; measured errors remain unjudged.",
+    "Historical timings were collected under different resource load and precision where stated."
+  ]
+}

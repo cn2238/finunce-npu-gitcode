@@ -1,0 +1,660 @@
+{
+  "model": "ya9919/sharp-421m-compat",
+  "reused_from": "models/sharp-421m-mlx/adaptation/benchmark",
+  "reason": "model.safetensors byte-identical and encoder/config.json identical; only rl_agent_config.model_name metadata differs",
+  "profiling_repeated": false,
+  "trace_analysis": {
+    "total_events": 28610,
+    "cpu_op_types": 79,
+    "npu_op_types": 99,
+    "d2h_count": 0,
+    "h2d_count": 3,
+    "fallback_ops": [],
+    "suspected_fallback_ops": [],
+    "fallback_evidence": {},
+    "compute_on_npu": [
+      "abs",
+      "add",
+      "addmm",
+      "all",
+      "as_strided",
+      "bitwise_not",
+      "cat",
+      "chunk",
+      "clamp",
+      "clamp_min",
+      "copy",
+      "cos",
+      "div",
+      "dropout",
+      "embedding",
+      "empty_like",
+      "empty_strided",
+      "eq",
+      "fill",
+      "flatten",
+      "gather",
+      "gelu",
+      "is_pinned",
+      "isneginf",
+      "layernorm",
+      "le",
+      "lift_fresh",
+      "local_scalar_dense",
+      "log",
+      "logical_not",
+      "masked_fill",
+      "matmul",
+      "mul",
+      "neg",
+      "numpy_t",
+      "pin_memory",
+      "relu",
+      "resize",
+      "resolve_conj",
+      "resolve_neg",
+      "safe_softmax",
+      "scalar_tensor",
+      "scaled_dot_product_attention_math",
+      "set",
+      "sin",
+      "softmax",
+      "split",
+      "stack",
+      "sub",
+      "sum",
+      "t",
+      "to_copy",
+      "topk",
+      "unbind",
+      "unflatten",
+      "unsafe_view",
+      "where",
+      "zero",
+      "zeros_like"
+    ],
+    "dispatch_on_cpu": [
+      "linear",
+      "scaled_dot_product_attention"
+    ],
+    "lightweight_on_cpu": [
+      "arange",
+      "clone",
+      "contiguous",
+      "detach",
+      "empty",
+      "expand",
+      "full",
+      "item",
+      "narrow",
+      "permute",
+      "select",
+      "slice",
+      "squeeze",
+      "to",
+      "transpose",
+      "unsqueeze",
+      "view",
+      "zeros"
+    ],
+    "has_fallback": false,
+    "fallback_confidence": "none",
+    "fallback_applicable": false,
+    "has_data_transfer": true,
+    "npu_ops": 2821,
+    "cpu_ops": 4161,
+    "fallback_ratio": 0.0,
+    "fallback_invocations": 0,
+    "top_cpu_ops": [
+      [
+        "as_strided",
+        716
+      ],
+      [
+        "to",
+        278
+      ],
+      [
+        "mul",
+        253
+      ],
+      [
+        "transpose",
+        248
+      ],
+      [
+        "matmul",
+        196
+      ],
+      [
+        "slice",
+        181
+      ],
+      [
+        "unsqueeze",
+        152
+      ],
+      [
+        "add",
+        145
+      ],
+      [
+        "t",
+        128
+      ],
+      [
+        "linear",
+        128
+      ]
+    ],
+    "_file": "models/sharp-421m-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1829437_20261027162424492_ascend_pt/ASCEND_PROFILER_OUTPUT/trace_view.json"
+  },
+  "profiling_analysis": {
+    "source_dir": "models/sharp-421m-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1829437_20261027162424492_ascend_pt/ASCEND_PROFILER_OUTPUT",
+    "detected_files": [
+      "api_statistic.csv",
+      "step_trace_time.csv",
+      "op_statistic.csv",
+      "kernel_details.csv",
+      "trace_view.json",
+      "analysis.db"
+    ],
+    "missing_inputs": [],
+    "step_summary": {
+      "step_count": 1,
+      "total_time_ms": 39.2625,
+      "avg_time_ms": 39.2625,
+      "compute_time_ms": 15.367,
+      "communication_time_ms": 0.0
+    },
+    "api_summary": {
+      "row_count": 54,
+      "total_api_calls": 5698,
+      "top_by_total_time": [
+        {
+          "name": "launch",
+          "count": 1667,
+          "total_time_ms": 9.9538,
+          "avg_time_ms": 0.006
+        },
+        {
+          "name": "aclrtLaunchKernelWithHostArgs",
+          "count": 1667,
+          "total_time_ms": 8.5282,
+          "avg_time_ms": 0.0051
+        },
+        {
+          "name": "aclnnCat",
+          "count": 85,
+          "total_time_ms": 1.8694,
+          "avg_time_ms": 0.022
+        },
+        {
+          "name": "aclnnMatmul",
+          "count": 196,
+          "total_time_ms": 1.8256,
+          "avg_time_ms": 0.0093
+        },
+        {
+          "name": "aclnnMul",
+          "count": 141,
+          "total_time_ms": 1.5955,
+          "avg_time_ms": 0.0113
+        },
+        {
+          "name": "aclnnNeg",
+          "count": 57,
+          "total_time_ms": 1.3899,
+          "avg_time_ms": 0.0244
+        },
+        {
+          "name": "aclnnMuls",
+          "count": 112,
+          "total_time_ms": 1.0802,
+          "avg_time_ms": 0.0096
+        },
+        {
+          "name": "aclnnAdd",
+          "count": 117,
+          "total_time_ms": 0.9848,
+          "avg_time_ms": 0.0084
+        },
+        {
+          "name": "aclnnLayerNorm",
+          "count": 62,
+          "total_time_ms": 0.7962,
+          "avg_time_ms": 0.0128
+        },
+        {
+          "name": "aclnnInplaceCopy",
+          "count": 65,
+          "total_time_ms": 0.7549,
+          "avg_time_ms": 0.0116
+        }
+      ]
+    },
+    "op_summary": {
+      "row_count": 37,
+      "total_api_calls": 1667,
+      "top_by_total_time": [
+        {
+          "name": "Transpose",
+          "count": 235,
+          "total_time_ms": 3.7491,
+          "avg_time_ms": 0.016
+        },
+        {
+          "name": "MatMulV2",
+          "count": 128,
+          "total_time_ms": 2.8792,
+          "avg_time_ms": 0.0225
+        },
+        {
+          "name": "Mul",
+          "count": 281,
+          "total_time_ms": 1.6359,
+          "avg_time_ms": 0.0058
+        },
+        {
+          "name": "Add",
+          "count": 145,
+          "total_time_ms": 1.0355,
+          "avg_time_ms": 0.0071
+        },
+        {
+          "name": "LayerNormV3",
+          "count": 62,
+          "total_time_ms": 0.9751,
+          "avg_time_ms": 0.0157
+        },
+        {
+          "name": "SoftmaxV2",
+          "count": 30,
+          "total_time_ms": 0.7121,
+          "avg_time_ms": 0.0237
+        },
+        {
+          "name": "Slice",
+          "count": 168,
+          "total_time_ms": 0.6519,
+          "avg_time_ms": 0.0039
+        },
+        {
+          "name": "SelectV2",
+          "count": 28,
+          "total_time_ms": 0.616,
+          "avg_time_ms": 0.022
+        },
+        {
+          "name": "AsStrided",
+          "count": 84,
+          "total_time_ms": 0.5596,
+          "avg_time_ms": 0.0067
+        },
+        {
+          "name": "ReduceAll",
+          "count": 28,
+          "total_time_ms": 0.4051,
+          "avg_time_ms": 0.0145
+        }
+      ]
+    },
+    "kernel_summary": {
+      "row_count": 1667,
+      "top_by_total_time": [
+        {
+          "name": "aclnnAddmm_MatMulCommon_MatMulV2",
+          "step": "0",
+          "input_shape": "\"81,4096;1024,4096;1024\"",
+          "total_time_ms": 0.0548
+        },
+        {
+          "name": "aclnnAddmm_MatMulCommon_MatMulV2",
+          "step": "0",
+          "input_shape": "\"81,4096;1024,4096;1024\"",
+          "total_time_ms": 0.0547
+        },
+        {
+          "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+          "step": "0",
+          "input_shape": "\"81,2624;1024,2624\"",
+          "total_time_ms": 0.035
+        },
+        {
+          "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+          "step": "0",
+          "input_shape": "\"81,2624;1024,2624\"",
+          "total_time_ms": 0.035
+        },
+        {
+          "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+          "step": "0",
+          "input_shape": "\"81,2624;1024,2624\"",
+          "total_time_ms": 0.0349
+        },
+        {
+          "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+          "step": "0",
+          "input_shape": "\"81,2624;1024,2624\"",
+          "total_time_ms": 0.0349
+        },
+        {
+          "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+          "step": "0",
+          "input_shape": "\"81,2624;1024,2624\"",
+          "total_time_ms": 0.0348
+        },
+        {
+          "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+          "step": "0",
+          "input_shape": "\"81,2624;1024,2624\"",
+          "total_time_ms": 0.0348
+        },
+        {
+          "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+          "step": "0",
+          "input_shape": "\"81,2624;1024,2624\"",
+          "total_time_ms": 0.0348
+        },
+        {
+          "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+          "step": "0",
+          "input_shape": "\"81,2624;1024,2624\"",
+          "total_time_ms": 0.0348
+        }
+      ]
+    },
+    "cluster_db": {
+      "db_path": "models/sharp-421m-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1829437_20261027162424492_ascend_pt/ASCEND_PROFILER_OUTPUT/analysis.db",
+      "tables": [
+        "StepTraceTime"
+      ],
+      "npu_op_summary": {
+        "row_count": 0,
+        "total_calls": 0,
+        "top_by_total_time": []
+      },
+      "warnings": [
+        "Could not find operator table in analysis.db. Tables: StepTraceTime"
+      ]
+    },
+    "warnings": [
+      "Could not find operator table in analysis.db. Tables: StepTraceTime"
+    ],
+    "_source_dir": "models/sharp-421m-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1829437_20261027162424492_ascend_pt/ASCEND_PROFILER_OUTPUT"
+  },
+  "manual_summary": {
+    "profile_output": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/adaptation/benchmark/profiling/l1_profile/notebook-fenfenzh-b3698bdb-86d6f6bc6b-p26ts_1829437_20261027162424492_ascend_pt/ASCEND_PROFILER_OUTPUT",
+    "kernel_rows": 1667,
+    "top_kernels": [
+      {
+        "name": "aclnnMatmul_MatMulCommon_MatMulV2",
+        "count": 112,
+        "total_us": 2549.48,
+        "mean_us": 22.763,
+        "min_us": 13.52,
+        "max_us": 35.0,
+        "type": "MatMulV2",
+        "accelerator_core": "AI_CORE"
+      },
+      {
+        "name": "aclnnCat_TransposeAiCore_Transpose",
+        "count": 112,
+        "total_us": 1648.0,
+        "mean_us": 14.714,
+        "min_us": 11.72,
+        "max_us": 18.68,
+        "type": "Transpose",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnAdd_AddAiCore_Add",
+        "count": 145,
+        "total_us": 1035.48,
+        "mean_us": 7.141,
+        "min_us": 2.88,
+        "max_us": 14.8,
+        "type": "Add",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnLayerNormWithImplMode_LayerNormV3WithImplMode_LayerNormV3",
+        "count": 62,
+        "total_us": 975.12,
+        "mean_us": 15.728,
+        "min_us": 5.96,
+        "max_us": 26.46,
+        "type": "LayerNormV3",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnNeg_TransposeAiCore_Transpose",
+        "count": 56,
+        "total_us": 936.64,
+        "mean_us": 16.726,
+        "min_us": 13.26,
+        "max_us": 21.38,
+        "type": "Transpose",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnMul_MulAiCore_Mul",
+        "count": 141,
+        "total_us": 877.56,
+        "mean_us": 6.224,
+        "min_us": 1.3,
+        "max_us": 11.76,
+        "type": "Mul",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnSoftmax_SoftmaxAiCore_SoftmaxV2",
+        "count": 30,
+        "total_us": 712.06,
+        "mean_us": 23.735,
+        "min_us": 2.78,
+        "max_us": 27.28,
+        "type": "SoftmaxV2",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnSWhere_SelectV2AiCore_SelectV2",
+        "count": 28,
+        "total_us": 615.96,
+        "mean_us": 21.999,
+        "min_us": 20.06,
+        "max_us": 28.28,
+        "type": "SelectV2",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnInplaceCopy_TransposeAiCore_Transpose",
+        "count": 30,
+        "total_us": 535.46,
+        "mean_us": 17.849,
+        "min_us": 14.78,
+        "max_us": 25.02,
+        "type": "Transpose",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnMuls_MulAiCore_Mul",
+        "count": 112,
+        "total_us": 490.5,
+        "mean_us": 4.379,
+        "min_us": 1.78,
+        "max_us": 7.16,
+        "type": "Mul",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnMuls_TransposeAiCore_Transpose",
+        "count": 28,
+        "total_us": 471.28,
+        "mean_us": 16.831,
+        "min_us": 14.6,
+        "max_us": 20.98,
+        "type": "Transpose",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnAll_ReduceAll_ReduceAll",
+        "count": 28,
+        "total_us": 405.12,
+        "mean_us": 14.469,
+        "min_us": 13.26,
+        "max_us": 15.34,
+        "type": "ReduceAll",
+        "accelerator_core": "MIX_AIV"
+      },
+      {
+        "name": "aclnnMul_AsStridedAiCore_AsStrided",
+        "count": 56,
+        "total_us": 373.7,
+        "mean_us": 6.673,
+        "min_us": 6.32,
+        "max_us": 7.22,
+        "type": "AsStrided",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnMatmul_BatchMatMulNd_BatchMatMulV2",
+        "count": 56,
+        "total_us": 370.4,
+        "mean_us": 6.614,
+        "min_us": 5.52,
+        "max_us": 10.74,
+        "type": "BatchMatMulV2",
+        "accelerator_core": "AI_CORE"
+      },
+      {
+        "name": "aclnnAddmm_MatMulCommon_MatMulV2",
+        "count": 16,
+        "total_us": 329.74,
+        "mean_us": 20.609,
+        "min_us": 3.12,
+        "max_us": 54.78,
+        "type": "MatMulV2",
+        "accelerator_core": "AI_CORE"
+      },
+      {
+        "name": "aclnnNeg_NegAiCore_Neg",
+        "count": 57,
+        "total_us": 305.78,
+        "mean_us": 5.365,
+        "min_us": 1.14,
+        "max_us": 8.66,
+        "type": "Neg",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnCat_ConcatD_ConcatD",
+        "count": 85,
+        "total_us": 295.9,
+        "mean_us": 3.481,
+        "min_us": 1.92,
+        "max_us": 4.08,
+        "type": "ConcatD",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnGelu_Gelu_Gelu",
+        "count": 30,
+        "total_us": 280.82,
+        "mean_us": 9.361,
+        "min_us": 1.34,
+        "max_us": 14.66,
+        "type": "Gelu",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnMatmul_MulAiCore_Mul",
+        "count": 28,
+        "total_us": 267.8,
+        "mean_us": 9.564,
+        "min_us": 8.96,
+        "max_us": 9.82,
+        "type": "Mul",
+        "accelerator_core": "AI_VECTOR_CORE"
+      },
+      {
+        "name": "aclnnIsNegInf_IsNegInfAiCore_IsNegInf",
+        "count": 28,
+        "total_us": 267.02,
+        "mean_us": 9.536,
+        "min_us": 9.1,
+        "max_us": 16.0,
+        "type": "IsNegInf",
+        "accelerator_core": "AI_VECTOR_CORE"
+      }
+    ],
+    "task_type_summary": [
+      {
+        "kernel_type": "AI_VECTOR_CORE",
+        "count": 1449,
+        "total_us": 11636.72,
+        "mean_us": 8.031
+      },
+      {
+        "kernel_type": "AI_CORE",
+        "count": 184,
+        "total_us": 3249.62,
+        "mean_us": 17.661
+      },
+      {
+        "kernel_type": "MIX_AIV",
+        "count": 32,
+        "total_us": 417.76,
+        "mean_us": 13.055
+      },
+      {
+        "kernel_type": "EVENT_WAIT",
+        "count": 2,
+        "total_us": 94.76,
+        "mean_us": 47.38
+      },
+      {
+        "kernel_type": "MIX_AIC",
+        "count": 2,
+        "total_us": 62.86,
+        "mean_us": 31.43
+      },
+      {
+        "kernel_type": "MEMCPY_ASYNC",
+        "count": 4,
+        "total_us": 4.72,
+        "mean_us": 1.18
+      },
+      {
+        "kernel_type": "EVENT_RECORD",
+        "count": 3,
+        "total_us": 0.02,
+        "mean_us": 0.007
+      },
+      {
+        "kernel_type": "PROFILING_DISABLE",
+        "count": 1,
+        "total_us": 0.02,
+        "mean_us": 0.02
+      },
+      {
+        "kernel_type": "PROFILING_ENABLE",
+        "count": 1,
+        "total_us": 0.0,
+        "mean_us": 0.0
+      }
+    ],
+    "total_api_calls": 5698,
+    "api_rows": 54
+  },
+  "fallback_evidence": {
+    "fallback_ops": [],
+    "suspected_fallback_ops": [],
+    "fallback_confidence": "none",
+    "has_fallback": false,
+    "has_data_transfer": true,
+    "h2d_count": 3,
+    "d2h_count": 0,
+    "interpretation": "reused graph-equivalent evidence; no new profiling run was mixed into this compatibility validation"
+  }
+}

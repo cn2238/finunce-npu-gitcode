@@ -1,0 +1,81 @@
+{
+  "model": "SHARP-322M",
+  "precision": "FP32",
+  "mode": "Eager",
+  "warmup": 10,
+  "formal_runs": 100,
+  "request": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-322m/example_request.json",
+  "results": [
+    {
+      "name": "cpu_slow",
+      "device": "cpu",
+      "transformer_fast_path": false,
+      "model_loading_time_ms": 3917.6655602641404,
+      "mean_latency_ms": 7645.03033129964,
+      "p50_latency_ms": 7643.022494856268,
+      "p95_latency_ms": 7806.115965452045,
+      "min_latency_ms": 7447.681379970163,
+      "max_latency_ms": 8001.492930110544,
+      "throughput_requests_per_s": 0.13080392839069377,
+      "outputs_identical": true,
+      "parameter_devices": [
+        "cpu"
+      ],
+      "parameter_dtype": "torch.float32"
+    },
+    {
+      "name": "cpu_fast",
+      "device": "cpu",
+      "transformer_fast_path": true,
+      "model_loading_time_ms": 5746.915679890662,
+      "mean_latency_ms": 7759.843407990411,
+      "p50_latency_ms": 7739.641384920105,
+      "p95_latency_ms": 7977.686529583298,
+      "min_latency_ms": 7502.502010203898,
+      "max_latency_ms": 8832.41371018812,
+      "throughput_requests_per_s": 0.1288685798698318,
+      "outputs_identical": true,
+      "parameter_devices": [
+        "cpu"
+      ],
+      "parameter_dtype": "torch.float32"
+    },
+    {
+      "name": "npu_slow",
+      "device": "npu:0",
+      "transformer_fast_path": false,
+      "model_loading_time_ms": 5073.585900012404,
+      "mean_latency_ms": 23.193438011221588,
+      "p50_latency_ms": 22.964529925957322,
+      "p95_latency_ms": 25.035755895078182,
+      "min_latency_ms": 21.676329895853996,
+      "max_latency_ms": 27.855200227349997,
+      "throughput_requests_per_s": 43.115643291700614,
+      "outputs_identical": true,
+      "parameter_devices": [
+        "npu:0"
+      ],
+      "parameter_dtype": "torch.float32"
+    }
+  ],
+  "speedup_cpu_slow_over_npu": 329.62040071854705,
+  "speedup_cpu_fast_over_npu": 334.570640378369,
+  "output_comparison": {
+    "choice_cpu": "A",
+    "choice_npu": "A",
+    "max_abs_probability_diff": 9.999999999998899e-05,
+    "probability_abs_diffs": {
+      "A": 0.0,
+      "B": 9.999999999998899e-05,
+      "C": 9.999999999998899e-05
+    },
+    "confidence_abs_diff": 0.0,
+    "answer_confidence_abs_diff": 0.0
+  },
+  "npu_hbm_after": {
+    "free_mib": 3912.15234375,
+    "total_mib": 62740.0,
+    "used_mib": 58827.84765625
+  },
+  "npu_monitor_samples": 2
+}
