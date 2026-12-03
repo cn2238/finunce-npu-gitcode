@@ -1,0 +1,1277 @@
+{
+  "generated_from": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu",
+  "collection": "ya9919/s-mas-models-sharp",
+  "model_count": 17,
+  "model_order": [
+    "sharp-421m-mlx",
+    "sharp-322m",
+    "sharp-322m-mlx",
+    "sharp-421m",
+    "sharp-421m-3rounds",
+    "sharp-421m-3rounds-mlx",
+    "sharp-4b-head-50k",
+    "sharp-4b-head-200k",
+    "sharp-4b-lora-50k",
+    "sharp-4b",
+    "sharp-9b",
+    "sharp-421m-sft-50k",
+    "sharp-421m-sft-200k",
+    "sharp-421m-rlcd-50k",
+    "sharp-421m-rlcd-200k",
+    "sharp-421m-ce-200k",
+    "sharp-421m-compat"
+  ],
+  "request_groups": {
+    "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f": [
+      "sharp-421m-mlx",
+      "sharp-421m",
+      "sharp-421m-3rounds",
+      "sharp-421m-3rounds-mlx",
+      "sharp-421m-sft-50k",
+      "sharp-421m-sft-200k",
+      "sharp-421m-rlcd-50k",
+      "sharp-421m-rlcd-200k",
+      "sharp-421m-ce-200k",
+      "sharp-421m-compat"
+    ],
+    "335b6e917f26b0e1f66e0930567e90ad512921af1927901294afd51cfc6b5de6": [
+      "sharp-322m",
+      "sharp-322m-mlx"
+    ],
+    "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258": [
+      "sharp-4b-head-50k",
+      "sharp-4b-head-200k",
+      "sharp-4b-lora-50k",
+      "sharp-4b",
+      "sharp-9b"
+    ]
+  },
+  "models": [
+    {
+      "model": "sharp-421m-mlx",
+      "model_card": {
+        "en": true,
+        "zh": true,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-421m-mlx/example_request.json",
+        "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "bytes": 520,
+        "summary": {
+          "valid": true,
+          "schema": "state_questions",
+          "question_count": 1,
+          "question_ids": [
+            "decision01"
+          ],
+          "question_keys": [
+            "criteria",
+            "instructions",
+            "type"
+          ],
+          "state_keys": [
+            "Available cash",
+            "Household",
+            "Monthly essential spending",
+            "Monthly income"
+          ]
+        }
+      },
+      "qa_examples": {
+        "path": null,
+        "sha256": null,
+        "exists": false,
+        "example_count": 0
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-421m-mlx/adaptation/benchmark/benchmark.py",
+          "models/sharp-421m-mlx/adaptation/predict_npu.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-421m-mlx/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-421m-mlx/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_421m_mlx",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-421m-mlx/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [
+        "models/sharp-421m-mlx/reports/PAPER_RESULTS.md",
+        "models/sharp-421m-mlx/reports/sharp421mmlx_ascend_adaptation_20261027.md"
+      ],
+      "request_group": [
+        "sharp-421m-mlx",
+        "sharp-421m",
+        "sharp-421m-3rounds",
+        "sharp-421m-3rounds-mlx",
+        "sharp-421m-sft-50k",
+        "sharp-421m-sft-200k",
+        "sharp-421m-rlcd-50k",
+        "sharp-421m-rlcd-200k",
+        "sharp-421m-ce-200k",
+        "sharp-421m-compat"
+      ]
+    },
+    {
+      "model": "sharp-322m",
+      "model_card": {
+        "en": true,
+        "zh": true,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-322m/example_request.json",
+        "sha256": "335b6e917f26b0e1f66e0930567e90ad512921af1927901294afd51cfc6b5de6",
+        "bytes": 600,
+        "summary": {
+          "valid": true,
+          "schema": "state_questions",
+          "question_count": 1,
+          "question_ids": [
+            "decision01"
+          ],
+          "question_keys": [
+            "criteria",
+            "instructions",
+            "type"
+          ],
+          "state_keys": [
+            "event",
+            "household"
+          ]
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-322m/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-322m/adaptation/predict_npu.py"
+        ],
+        "benchmark_scripts": [],
+        "benchmark_run_flags": {}
+      },
+      "ascendbridge": {
+        "entry": "sharp_322m",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-322m/benchmark/summary.json"
+      ],
+      "historical_reports": [
+        "models/sharp-322m/reports/benchmark_report.md",
+        "models/sharp-322m/reports/deployment_report.md",
+        "models/sharp-322m/reports/sharp322m_deployment_benchmark_20261027.md"
+      ],
+      "request_group": [
+        "sharp-322m",
+        "sharp-322m-mlx"
+      ]
+    },
+    {
+      "model": "sharp-322m-mlx",
+      "model_card": {
+        "en": true,
+        "zh": true,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-322m-mlx/example_request.json",
+        "sha256": "335b6e917f26b0e1f66e0930567e90ad512921af1927901294afd51cfc6b5de6",
+        "bytes": 600,
+        "summary": {
+          "valid": true,
+          "schema": "state_questions",
+          "question_count": 1,
+          "question_ids": [
+            "decision01"
+          ],
+          "question_keys": [
+            "criteria",
+            "instructions",
+            "type"
+          ],
+          "state_keys": [
+            "event",
+            "household"
+          ]
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-322m-mlx/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-322m-mlx/adaptation/benchmark/benchmark.py",
+          "models/sharp-322m-mlx/adaptation/predict_npu.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-322m-mlx/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-322m-mlx/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_322m_mlx",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-322m-mlx/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [],
+      "request_group": [
+        "sharp-322m",
+        "sharp-322m-mlx"
+      ]
+    },
+    {
+      "model": "sharp-421m",
+      "model_card": {
+        "en": true,
+        "zh": true,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-421m/example_request.json",
+        "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "bytes": 520,
+        "summary": {
+          "valid": true,
+          "schema": "state_questions",
+          "question_count": 1,
+          "question_ids": [
+            "decision01"
+          ],
+          "question_keys": [
+            "criteria",
+            "instructions",
+            "type"
+          ],
+          "state_keys": [
+            "Available cash",
+            "Household",
+            "Monthly essential spending",
+            "Monthly income"
+          ]
+        }
+      },
+      "qa_examples": {
+        "path": null,
+        "sha256": null,
+        "exists": false,
+        "example_count": 0
+      },
+      "local_adaptation": {
+        "files": [],
+        "benchmark_scripts": [],
+        "benchmark_run_flags": {}
+      },
+      "ascendbridge": {
+        "entry": "sharp_421m",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [],
+      "historical_reports": [
+        "models/sharp-421m/reports/PAPER_RESULTS.md",
+        "models/sharp-421m/reports/ascendbridge_verification.md",
+        "models/sharp-421m/reports/benchmark_20261027.md"
+      ],
+      "request_group": [
+        "sharp-421m-mlx",
+        "sharp-421m",
+        "sharp-421m-3rounds",
+        "sharp-421m-3rounds-mlx",
+        "sharp-421m-sft-50k",
+        "sharp-421m-sft-200k",
+        "sharp-421m-rlcd-50k",
+        "sharp-421m-rlcd-200k",
+        "sharp-421m-ce-200k",
+        "sharp-421m-compat"
+      ]
+    },
+    {
+      "model": "sharp-421m-3rounds",
+      "model_card": {
+        "en": true,
+        "zh": true,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-421m-3rounds/example_request.json",
+        "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "bytes": 520,
+        "summary": {
+          "valid": true,
+          "schema": "state_questions",
+          "question_count": 1,
+          "question_ids": [
+            "decision01"
+          ],
+          "question_keys": [
+            "criteria",
+            "instructions",
+            "type"
+          ],
+          "state_keys": [
+            "Available cash",
+            "Household",
+            "Monthly essential spending",
+            "Monthly income"
+          ]
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-421m-3rounds/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-421m-3rounds/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-421m-3rounds/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-421m-3rounds/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_421m_3rounds",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-421m-3rounds/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [],
+      "request_group": [
+        "sharp-421m-mlx",
+        "sharp-421m",
+        "sharp-421m-3rounds",
+        "sharp-421m-3rounds-mlx",
+        "sharp-421m-sft-50k",
+        "sharp-421m-sft-200k",
+        "sharp-421m-rlcd-50k",
+        "sharp-421m-rlcd-200k",
+        "sharp-421m-ce-200k",
+        "sharp-421m-compat"
+      ]
+    },
+    {
+      "model": "sharp-421m-3rounds-mlx",
+      "model_card": {
+        "en": true,
+        "zh": true,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-421m-3rounds-mlx/example_request.json",
+        "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "bytes": 520,
+        "summary": {
+          "valid": true,
+          "schema": "state_questions",
+          "question_count": 1,
+          "question_ids": [
+            "decision01"
+          ],
+          "question_keys": [
+            "criteria",
+            "instructions",
+            "type"
+          ],
+          "state_keys": [
+            "Available cash",
+            "Household",
+            "Monthly essential spending",
+            "Monthly income"
+          ]
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-421m-3rounds-mlx/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-421m-3rounds-mlx/adaptation/benchmark/benchmark.py",
+          "models/sharp-421m-3rounds-mlx/adaptation/predict_npu.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-421m-3rounds-mlx/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-421m-3rounds-mlx/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_421m_3rounds_mlx",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-421m-3rounds-mlx/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [],
+      "request_group": [
+        "sharp-421m-mlx",
+        "sharp-421m",
+        "sharp-421m-3rounds",
+        "sharp-421m-3rounds-mlx",
+        "sharp-421m-sft-50k",
+        "sharp-421m-sft-200k",
+        "sharp-421m-rlcd-50k",
+        "sharp-421m-rlcd-200k",
+        "sharp-421m-ce-200k",
+        "sharp-421m-compat"
+      ]
+    },
+    {
+      "model": "sharp-4b-head-50k",
+      "model_card": {
+        "en": false,
+        "zh": false,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-4b-head-50k/example_request.json",
+        "sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+        "bytes": 831,
+        "summary": {
+          "valid": true,
+          "schema": "functional_qid",
+          "qid": "synthetic_active_credit_card",
+          "candidate_count": 2,
+          "candidate_ids": [
+            "1",
+            "2"
+          ],
+          "reference_choice": null,
+          "source_note": "Constructed state for functional and performance testing only; qa_examples.json omits the original household state and cannot provide a valid label for this request.",
+          "question": "Does your household use credit cards? Exclude cards that have not been activated."
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-4b-head-50k/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-4b-head-50k/adaptation/benchmark/benchmark.py",
+          "models/sharp-4b-head-50k/adaptation/run_smoke.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-4b-head-50k/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-4b-head-50k/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_4b_head_50k",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-4b-head-50k/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [],
+      "request_group": [
+        "sharp-4b-head-50k",
+        "sharp-4b-head-200k",
+        "sharp-4b-lora-50k",
+        "sharp-4b",
+        "sharp-9b"
+      ]
+    },
+    {
+      "model": "sharp-4b-head-200k",
+      "model_card": {
+        "en": false,
+        "zh": false,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-4b-head-200k/example_request.json",
+        "sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+        "bytes": 831,
+        "summary": {
+          "valid": true,
+          "schema": "functional_qid",
+          "qid": "synthetic_active_credit_card",
+          "candidate_count": 2,
+          "candidate_ids": [
+            "1",
+            "2"
+          ],
+          "reference_choice": null,
+          "source_note": "Constructed state for functional and performance testing only; qa_examples.json omits the original household state and cannot provide a valid label for this request.",
+          "question": "Does your household use credit cards? Exclude cards that have not been activated."
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-4b-head-200k/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-4b-head-200k/adaptation/benchmark/benchmark.py",
+          "models/sharp-4b-head-200k/adaptation/functional_test.py",
+          "models/sharp-4b-head-200k/adaptation/run_smoke.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-4b-head-200k/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-4b-head-200k/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_4b_head_200k",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-4b-head-200k/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [],
+      "request_group": [
+        "sharp-4b-head-50k",
+        "sharp-4b-head-200k",
+        "sharp-4b-lora-50k",
+        "sharp-4b",
+        "sharp-9b"
+      ]
+    },
+    {
+      "model": "sharp-4b-lora-50k",
+      "model_card": {
+        "en": false,
+        "zh": false,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-4b-lora-50k/example_request.json",
+        "sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+        "bytes": 831,
+        "summary": {
+          "valid": true,
+          "schema": "functional_qid",
+          "qid": "synthetic_active_credit_card",
+          "candidate_count": 2,
+          "candidate_ids": [
+            "1",
+            "2"
+          ],
+          "reference_choice": null,
+          "source_note": "Constructed state for functional and performance testing only; qa_examples.json omits the original household state and cannot provide a valid label for this request.",
+          "question": "Does your household use credit cards? Exclude cards that have not been activated."
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-4b-lora-50k/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-4b-lora-50k/adaptation/benchmark/benchmark.py",
+          "models/sharp-4b-lora-50k/adaptation/functional_test.py",
+          "models/sharp-4b-lora-50k/adaptation/run_smoke.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-4b-lora-50k/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-4b-lora-50k/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_4b_lora_50k",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-4b-lora-50k/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [],
+      "request_group": [
+        "sharp-4b-head-50k",
+        "sharp-4b-head-200k",
+        "sharp-4b-lora-50k",
+        "sharp-4b",
+        "sharp-9b"
+      ]
+    },
+    {
+      "model": "sharp-4b",
+      "model_card": {
+        "en": true,
+        "zh": true,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-4b/example_request.json",
+        "sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+        "bytes": 831,
+        "summary": {
+          "valid": true,
+          "schema": "functional_qid",
+          "qid": "synthetic_active_credit_card",
+          "candidate_count": 2,
+          "candidate_ids": [
+            "1",
+            "2"
+          ],
+          "reference_choice": null,
+          "source_note": "Constructed state for functional and performance testing only; qa_examples.json omits the original household state and cannot provide a valid label for this request.",
+          "question": "Does your household use credit cards? Exclude cards that have not been activated."
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-4b/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-4b/adaptation/benchmark/benchmark.py",
+          "models/sharp-4b/adaptation/functional_test.py",
+          "models/sharp-4b/adaptation/run_smoke.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-4b/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-4b/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_4b",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-4b/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [],
+      "request_group": [
+        "sharp-4b-head-50k",
+        "sharp-4b-head-200k",
+        "sharp-4b-lora-50k",
+        "sharp-4b",
+        "sharp-9b"
+      ]
+    },
+    {
+      "model": "sharp-9b",
+      "model_card": {
+        "en": false,
+        "zh": false,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-9b/example_request.json",
+        "sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+        "bytes": 831,
+        "summary": {
+          "valid": true,
+          "schema": "functional_qid",
+          "qid": "synthetic_active_credit_card",
+          "candidate_count": 2,
+          "candidate_ids": [
+            "1",
+            "2"
+          ],
+          "reference_choice": null,
+          "source_note": "Constructed state for functional and performance testing only; qa_examples.json omits the original household state and cannot provide a valid label for this request.",
+          "question": "Does your household use credit cards? Exclude cards that have not been activated."
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-9b/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-9b/adaptation/benchmark/benchmark.py",
+          "models/sharp-9b/adaptation/functional_test.py",
+          "models/sharp-9b/adaptation/run_smoke.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-9b/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-9b/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_9b",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-9b/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [],
+      "request_group": [
+        "sharp-4b-head-50k",
+        "sharp-4b-head-200k",
+        "sharp-4b-lora-50k",
+        "sharp-4b",
+        "sharp-9b"
+      ]
+    },
+    {
+      "model": "sharp-421m-sft-50k",
+      "model_card": {
+        "en": false,
+        "zh": false,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-421m-sft-50k/example_request.json",
+        "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "bytes": 520,
+        "summary": {
+          "valid": true,
+          "schema": "state_questions",
+          "question_count": 1,
+          "question_ids": [
+            "decision01"
+          ],
+          "question_keys": [
+            "criteria",
+            "instructions",
+            "type"
+          ],
+          "state_keys": [
+            "Available cash",
+            "Household",
+            "Monthly essential spending",
+            "Monthly income"
+          ]
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-421m-sft-50k/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-421m-sft-50k/adaptation/benchmark/benchmark.py",
+          "models/sharp-421m-sft-50k/adaptation/predict_npu.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-421m-sft-50k/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-421m-sft-50k/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_421m_sft_50k",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-421m-sft-50k/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [
+        "models/sharp-421m-sft-50k/reports/sharp421m_sft50k_cpu_npu_benchmark_profiling_20261029.md"
+      ],
+      "request_group": [
+        "sharp-421m-mlx",
+        "sharp-421m",
+        "sharp-421m-3rounds",
+        "sharp-421m-3rounds-mlx",
+        "sharp-421m-sft-50k",
+        "sharp-421m-sft-200k",
+        "sharp-421m-rlcd-50k",
+        "sharp-421m-rlcd-200k",
+        "sharp-421m-ce-200k",
+        "sharp-421m-compat"
+      ]
+    },
+    {
+      "model": "sharp-421m-sft-200k",
+      "model_card": {
+        "en": false,
+        "zh": false,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-421m-sft-200k/example_request.json",
+        "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "bytes": 520,
+        "summary": {
+          "valid": true,
+          "schema": "state_questions",
+          "question_count": 1,
+          "question_ids": [
+            "decision01"
+          ],
+          "question_keys": [
+            "criteria",
+            "instructions",
+            "type"
+          ],
+          "state_keys": [
+            "Available cash",
+            "Household",
+            "Monthly essential spending",
+            "Monthly income"
+          ]
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-421m-sft-200k/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-421m-sft-200k/adaptation/benchmark/benchmark.py",
+          "models/sharp-421m-sft-200k/adaptation/demo.py",
+          "models/sharp-421m-sft-200k/adaptation/predict_npu.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-421m-sft-200k/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-421m-sft-200k/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_421m_sft_200k",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-421m-sft-200k/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [
+        "models/sharp-421m-sft-200k/reports/sharp421m_sft200k_cpu_npu_benchmark_profiling_20261029.md"
+      ],
+      "request_group": [
+        "sharp-421m-mlx",
+        "sharp-421m",
+        "sharp-421m-3rounds",
+        "sharp-421m-3rounds-mlx",
+        "sharp-421m-sft-50k",
+        "sharp-421m-sft-200k",
+        "sharp-421m-rlcd-50k",
+        "sharp-421m-rlcd-200k",
+        "sharp-421m-ce-200k",
+        "sharp-421m-compat"
+      ]
+    },
+    {
+      "model": "sharp-421m-rlcd-50k",
+      "model_card": {
+        "en": false,
+        "zh": false,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-421m-rlcd-50k/example_request.json",
+        "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "bytes": 520,
+        "summary": {
+          "valid": true,
+          "schema": "state_questions",
+          "question_count": 1,
+          "question_ids": [
+            "decision01"
+          ],
+          "question_keys": [
+            "criteria",
+            "instructions",
+            "type"
+          ],
+          "state_keys": [
+            "Available cash",
+            "Household",
+            "Monthly essential spending",
+            "Monthly income"
+          ]
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-421m-rlcd-50k/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-421m-rlcd-50k/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-421m-rlcd-50k/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-421m-rlcd-50k/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_421m_rlcd_50k",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-421m-rlcd-50k/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [
+        "models/sharp-421m-rlcd-50k/reports/sharp421m_rlcd50k_cpu_npu_benchmark_profiling_20261029.md"
+      ],
+      "request_group": [
+        "sharp-421m-mlx",
+        "sharp-421m",
+        "sharp-421m-3rounds",
+        "sharp-421m-3rounds-mlx",
+        "sharp-421m-sft-50k",
+        "sharp-421m-sft-200k",
+        "sharp-421m-rlcd-50k",
+        "sharp-421m-rlcd-200k",
+        "sharp-421m-ce-200k",
+        "sharp-421m-compat"
+      ]
+    },
+    {
+      "model": "sharp-421m-rlcd-200k",
+      "model_card": {
+        "en": false,
+        "zh": false,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-421m-rlcd-200k/example_request.json",
+        "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "bytes": 520,
+        "summary": {
+          "valid": true,
+          "schema": "state_questions",
+          "question_count": 1,
+          "question_ids": [
+            "decision01"
+          ],
+          "question_keys": [
+            "criteria",
+            "instructions",
+            "type"
+          ],
+          "state_keys": [
+            "Available cash",
+            "Household",
+            "Monthly essential spending",
+            "Monthly income"
+          ]
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-421m-rlcd-200k/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-421m-rlcd-200k/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-421m-rlcd-200k/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-421m-rlcd-200k/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_421m_rlcd_200k",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-421m-rlcd-200k/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [
+        "models/sharp-421m-rlcd-200k/reports/sharp421m_rlcd200k_cpu_npu_benchmark_profiling_20261030.md"
+      ],
+      "request_group": [
+        "sharp-421m-mlx",
+        "sharp-421m",
+        "sharp-421m-3rounds",
+        "sharp-421m-3rounds-mlx",
+        "sharp-421m-sft-50k",
+        "sharp-421m-sft-200k",
+        "sharp-421m-rlcd-50k",
+        "sharp-421m-rlcd-200k",
+        "sharp-421m-ce-200k",
+        "sharp-421m-compat"
+      ]
+    },
+    {
+      "model": "sharp-421m-ce-200k",
+      "model_card": {
+        "en": false,
+        "zh": false,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-421m-ce-200k/example_request.json",
+        "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "bytes": 520,
+        "summary": {
+          "valid": true,
+          "schema": "state_questions",
+          "question_count": 1,
+          "question_ids": [
+            "decision01"
+          ],
+          "question_keys": [
+            "criteria",
+            "instructions",
+            "type"
+          ],
+          "state_keys": [
+            "Available cash",
+            "Household",
+            "Monthly essential spending",
+            "Monthly income"
+          ]
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-421m-ce-200k/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [
+          "models/sharp-421m-ce-200k/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_scripts": [
+          "models/sharp-421m-ce-200k/adaptation/benchmark/benchmark.py"
+        ],
+        "benchmark_run_flags": {
+          "models/sharp-421m-ce-200k/adaptation/benchmark/benchmark.py": {
+            "warmup": true,
+            "repeats_or_iterations": true,
+            "output": true,
+            "request_reference": true
+          }
+        }
+      },
+      "ascendbridge": {
+        "entry": "sharp_421m_ce_200k",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [
+        "models/sharp-421m-ce-200k/adaptation/benchmark/summary.json"
+      ],
+      "historical_reports": [],
+      "request_group": [
+        "sharp-421m-mlx",
+        "sharp-421m",
+        "sharp-421m-3rounds",
+        "sharp-421m-3rounds-mlx",
+        "sharp-421m-sft-50k",
+        "sharp-421m-sft-200k",
+        "sharp-421m-rlcd-50k",
+        "sharp-421m-rlcd-200k",
+        "sharp-421m-ce-200k",
+        "sharp-421m-compat"
+      ]
+    },
+    {
+      "model": "sharp-421m-compat",
+      "model_card": {
+        "en": true,
+        "zh": true,
+        "readme": true
+      },
+      "request": {
+        "path": "models/sharp-421m-compat/example_request.json",
+        "sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "bytes": 520,
+        "summary": {
+          "valid": true,
+          "schema": "state_questions",
+          "question_count": 1,
+          "question_ids": [
+            "decision01"
+          ],
+          "question_keys": [
+            "criteria",
+            "instructions",
+            "type"
+          ],
+          "state_keys": [
+            "Available cash",
+            "Household",
+            "Monthly essential spending",
+            "Monthly income"
+          ]
+        }
+      },
+      "qa_examples": {
+        "path": "models/sharp-421m-compat/qa_examples.json",
+        "sha256": "de86923b662ac6259a555a1c013751dd7eb5cc461a02997462b77f3fe7cdaf29",
+        "exists": true,
+        "example_count": 4
+      },
+      "local_adaptation": {
+        "files": [],
+        "benchmark_scripts": [],
+        "benchmark_run_flags": {}
+      },
+      "ascendbridge": {
+        "entry": "sharp_421m_compat",
+        "demo": true,
+        "status_file": true,
+        "status": "completed"
+      },
+      "historical_summary": [],
+      "historical_reports": [
+        "models/sharp-421m-compat/reports/PAPER_RESULTS.md"
+      ],
+      "request_group": [
+        "sharp-421m-mlx",
+        "sharp-421m",
+        "sharp-421m-3rounds",
+        "sharp-421m-3rounds-mlx",
+        "sharp-421m-sft-50k",
+        "sharp-421m-sft-200k",
+        "sharp-421m-rlcd-50k",
+        "sharp-421m-rlcd-200k",
+        "sharp-421m-ce-200k",
+        "sharp-421m-compat"
+      ]
+    }
+  ],
+  "checks": {
+    "all_have_valid_example_request": true,
+    "all_have_benchmark_script_or_historical_summary": true,
+    "paired_421m_native_mlx_requests_identical": true,
+    "paired_322m_native_mlx_requests_identical": true,
+    "paired_421m_finetune_requests_identical": true,
+    "paired_4b_9b_requests_identical": true
+  }
+}

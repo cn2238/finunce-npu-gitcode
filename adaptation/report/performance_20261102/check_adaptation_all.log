@@ -1,0 +1,50 @@
+sharp_421m_mlx: rc=0
+[check] ✅ adaptations/sharp_421m_mlx
+
+sharp_322m: rc=0
+[check] ✅ adaptations/sharp_322m
+
+sharp_322m_mlx: rc=0
+[check] ✅ adaptations/sharp_322m_mlx
+
+sharp_421m: rc=0
+[check] ✅ adaptations/sharp_421m
+
+sharp_421m_3rounds: rc=0
+[check] ✅ adaptations/sharp_421m_3rounds
+
+sharp_421m_3rounds_mlx: rc=0
+[check] ✅ adaptations/sharp_421m_3rounds_mlx
+
+sharp_4b_head_50k: rc=0
+[check] ✅ adaptations/sharp_4b_head_50k
+
+sharp_4b_head_200k: rc=0
+[check] ✅ adaptations/sharp_4b_head_200k
+
+sharp_4b_lora_50k: rc=0
+[check] ✅ adaptations/sharp_4b_lora_50k
+
+sharp_4b: rc=0
+[check] ✅ adaptations/sharp_4b
+
+sharp_9b: rc=0
+[check] ✅ adaptations/sharp_9b
+
+sharp_421m_sft_50k: rc=0
+[check] ✅ adaptations/sharp_421m_sft_50k
+
+sharp_421m_sft_200k: rc=0
+[check] ✅ adaptations/sharp_421m_sft_200k
+
+sharp_421m_rlcd_50k: rc=0
+[check] ✅ adaptations/sharp_421m_rlcd_50k
+
+sharp_421m_rlcd_200k: rc=0
+[check] ✅ adaptations/sharp_421m_rlcd_200k
+
+sharp_421m_ce_200k: rc=0
+[check] ✅ adaptations/sharp_421m_ce_200k
+
+sharp_421m_compat: rc=0
+[check] ✅ adaptations/sharp_421m_compat

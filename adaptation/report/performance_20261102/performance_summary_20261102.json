@@ -1,0 +1,1201 @@
+{
+  "generated_utc": "2026-11-02",
+  "collection": "ya9919/s-mas-models-sharp",
+  "model_count": 17,
+  "protocol": {
+    "warmup": 10,
+    "formal": 60,
+    "timing": "end-to-end inference; model loading excluded",
+    "p95": "linear interpolation",
+    "input": "per-model example_request.json"
+  },
+  "models": [
+    {
+      "model": "sharp-421m-mlx",
+      "request_path": "models/sharp-421m-mlx/example_request.json",
+      "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-421m-mlx/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 9595.093763821447,
+          "p50_ms": 9472.48529503122,
+          "p95_ms": 10585.676965792663,
+          "min_ms": 9051.067089661956,
+          "max_ms": 11367.768770083785,
+          "throughput_req_per_s": 0.10421992995738366
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "3",
+        "precision": "FP32 runtime compute from FP16 MLX source",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-421m-mlx/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 27.535609675881762,
+          "p50_ms": 27.094775112345815,
+          "p95_ms": 28.35128498263657,
+          "min_ms": 26.840969920158386,
+          "max_ms": 29.07824981957674,
+          "throughput_req_per_s": 36.31661008312057
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "3",
+        "precision": "FP32 runtime compute from FP16 MLX source",
+        "topology": "npu:0",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "npu:0"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "speedup_cpu_mean_over_npu_mean": 348.4612789316853,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-421m-mlx:cpu": "models/sharp-421m-mlx/adaptation/benchmark/cpu.json",
+        "sharp-421m-mlx:npu": "models/sharp-421m-mlx/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-322m",
+      "request_path": "models/sharp-322m/example_request.json",
+      "request_sha256": "335b6e917f26b0e1f66e0930567e90ad512921af1927901294afd51cfc6b5de6",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-322m/benchmark/cpu_slowpath.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 7658.086409994091,
+          "p50_ms": 7650.83214500919,
+          "p95_ms": 7813.453894434497,
+          "min_ms": 7456.085219979286,
+          "max_ms": 8001.492930110544,
+          "throughput_req_per_s": 0.13058092406674368
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "A",
+        "precision": "FP32",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-322m/benchmark/npu_slowpath.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 23.35638669319451,
+          "p50_ms": 23.06685014627874,
+          "p95_ms": 25.00147910322994,
+          "min_ms": 21.835580002516508,
+          "max_ms": 27.855200227349997,
+          "throughput_req_per_s": 42.81484174482246
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "A",
+        "precision": "FP32",
+        "topology": "npu:0",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "npu:0"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "speedup_cpu_mean_over_npu_mean": 327.87975771207255,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-322m:cpu": "models/sharp-322m/benchmark/cpu_slowpath.json",
+        "sharp-322m:npu": "models/sharp-322m/benchmark/npu_slowpath.json"
+      }
+    },
+    {
+      "model": "sharp-322m-mlx",
+      "request_path": "models/sharp-322m-mlx/example_request.json",
+      "request_sha256": "335b6e917f26b0e1f66e0930567e90ad512921af1927901294afd51cfc6b5de6",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-322m-mlx/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 7977.855465180862,
+          "p50_ms": 7903.55724003166,
+          "p95_ms": 8621.05471121613,
+          "min_ms": 7417.652070056647,
+          "max_ms": 9024.69679992646,
+          "throughput_req_per_s": 0.12534696878935367
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "A",
+        "precision": "FP32 runtime compute from FP16 MLX source",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-322m-mlx/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 22.362468298524618,
+          "p50_ms": 22.224459797143936,
+          "p95_ms": 22.920062113553286,
+          "min_ms": 22.061179857701063,
+          "max_ms": 24.645919911563396,
+          "throughput_req_per_s": 44.71778278903031
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "A",
+        "precision": "FP32 runtime compute from FP16 MLX source",
+        "topology": "npu:0",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "npu:0"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "speedup_cpu_mean_over_npu_mean": 356.7520078142361,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-322m-mlx:cpu": "models/sharp-322m-mlx/adaptation/benchmark/cpu.json",
+        "sharp-322m-mlx:npu": "models/sharp-322m-mlx/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-421m",
+      "request_path": "models/sharp-421m/example_request.json",
+      "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+      "cpu": {
+        "status": "completed",
+        "source": "reports/performance_20261102/sharp-421m_cpu.json",
+        "source_kind": "fresh_10w60f",
+        "source_formal": 60,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 9899.343448807485,
+          "p50_ms": 10099.711304763332,
+          "p95_ms": 10419.326555216685,
+          "min_ms": 8918.929220177233,
+          "max_ms": 10574.343239888549,
+          "throughput_req_per_s": 0.10101680027279628
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "3",
+        "precision": "FP32",
+        "topology": "cpu",
+        "details": "Eager; compile=False; fast=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "reports/performance_20261102/sharp-421m_npu.json",
+        "source_kind": "fresh_10w60f",
+        "source_formal": 60,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 27.126129996031523,
+          "p50_ms": 27.081599924713373,
+          "p95_ms": 27.739475457929075,
+          "min_ms": 26.831199880689383,
+          "max_ms": 28.57948001474142,
+          "throughput_req_per_s": 36.864823701217134
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "3",
+        "precision": "FP32",
+        "topology": "npu:0",
+        "details": "Eager; compile=False; fast=False; MHA fast path off",
+        "parameter_devices": [
+          "npu:0"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "speedup_cpu_mean_over_npu_mean": 364.9375509980868,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-421m:cpu": "reports/performance_20261102/sharp-421m_cpu.json",
+        "sharp-421m:npu": "reports/performance_20261102/sharp-421m_npu.json"
+      }
+    },
+    {
+      "model": "sharp-421m-3rounds",
+      "request_path": "models/sharp-421m-3rounds/example_request.json",
+      "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-421m-3rounds/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 10597.546146507375,
+          "p50_ms": 10711.616545217112,
+          "p95_ms": 11082.417232822627,
+          "min_ms": 9791.604360099882,
+          "max_ms": 11221.257919911295,
+          "throughput_req_per_s": 0.0943614669070886
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-421m-3rounds/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 35.22715631406754,
+          "p50_ms": 32.68539486452937,
+          "p95_ms": 44.299094984307885,
+          "min_ms": 32.372110057622194,
+          "max_ms": 54.06166007742286,
+          "throughput_req_per_s": 28.387190583438095
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16",
+        "topology": "npu:0",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "npu:0"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "speedup_cpu_mean_over_npu_mean": 300.83456217768486,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-421m-3rounds:cpu": "models/sharp-421m-3rounds/adaptation/benchmark/cpu.json",
+        "sharp-421m-3rounds:npu": "models/sharp-421m-3rounds/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-421m-3rounds-mlx",
+      "request_path": "models/sharp-421m-3rounds-mlx/example_request.json",
+      "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 10296.52983052656,
+          "p50_ms": 10434.813830070198,
+          "p95_ms": 10976.598841045052,
+          "min_ms": 9418.57138974592,
+          "max_ms": 11153.73620018363,
+          "throughput_req_per_s": 0.09712009934019299
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16 autocast with FP32 runtime parameters from FP16 MLX source",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 33.17693417581419,
+          "p50_ms": 32.79987000860274,
+          "p95_ms": 37.17257229145616,
+          "min_ms": 32.43613010272384,
+          "max_ms": 38.65098021924496,
+          "throughput_req_per_s": 30.141422793942027
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16 autocast with FP32 runtime parameters from FP16 MLX source",
+        "topology": "npu:0",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "npu:0"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "speedup_cpu_mean_over_npu_mean": 310.3520589323373,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-421m-3rounds-mlx:cpu": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/cpu.json",
+        "sharp-421m-3rounds-mlx:npu": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-4b-head-50k",
+      "request_path": "models/sharp-4b-head-50k/example_request.json",
+      "request_sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-4b-head-50k/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 15086.521841655485,
+          "p50_ms": 15208.463755203411,
+          "p95_ms": 15854.620369314216,
+          "min_ms": 13845.614519901574,
+          "max_ms": 16038.45412004739,
+          "throughput_req_per_s": 0.06628433051009107
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "2",
+        "precision": "torch.bfloat16",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": "cpu",
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-4b-head-50k/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 1012.0490384986624,
+          "p50_ms": 1011.7962998338044,
+          "p95_ms": 1012.7358999103308,
+          "min_ms": 1010.1313795894384,
+          "max_ms": 1029.3812099844217,
+          "throughput_req_per_s": 0.9880944123848616
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "2",
+        "precision": "torch.bfloat16",
+        "topology": "npu:0,npu:1",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "meta",
+          "npu:0",
+          "npu:1"
+        ],
+        "head_device": "npu:1",
+        "offload": "meta/CPU offload"
+      },
+      "speedup_cpu_mean_over_npu_mean": 14.906907934061957,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-4b-head-50k:cpu": "models/sharp-4b-head-50k/adaptation/benchmark/cpu.json",
+        "sharp-4b-head-50k:npu": "models/sharp-4b-head-50k/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-4b-head-200k",
+      "request_path": "models/sharp-4b-head-200k/example_request.json",
+      "request_sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-4b-head-200k/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 14971.528627319882,
+          "p50_ms": 15071.327229961753,
+          "p95_ms": 15836.130095366389,
+          "min_ms": 13591.565859969705,
+          "max_ms": 15916.880080010742,
+          "throughput_req_per_s": 0.06679344674098348
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "2",
+        "precision": "torch.bfloat16",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": "cpu",
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-4b-head-200k/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 1014.3752388112867,
+          "p50_ms": 1014.2771899700165,
+          "p95_ms": 1015.3388720238581,
+          "min_ms": 1012.7916699275374,
+          "max_ms": 1021.4851601049304,
+          "throughput_req_per_s": 0.98582848017058
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "2",
+        "precision": "torch.bfloat16",
+        "topology": "npu:0,npu:1",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "meta",
+          "npu:0",
+          "npu:1"
+        ],
+        "head_device": "npu:1",
+        "offload": "meta/CPU offload"
+      },
+      "speedup_cpu_mean_over_npu_mean": 14.75935931250109,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-4b-head-200k:cpu": "models/sharp-4b-head-200k/adaptation/benchmark/cpu.json",
+        "sharp-4b-head-200k:npu": "models/sharp-4b-head-200k/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-4b-lora-50k",
+      "request_path": "models/sharp-4b-lora-50k/example_request.json",
+      "request_sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-4b-lora-50k/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 14639.313958150646,
+          "p50_ms": 14683.136319974437,
+          "p95_ms": 15868.561108899303,
+          "min_ms": 12285.528529901057,
+          "max_ms": 16088.938099797815,
+          "throughput_req_per_s": 0.0683092119520557
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "2",
+        "precision": "torch.bfloat16",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": "cpu",
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-4b-lora-50k/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 1615.4101755159597,
+          "p50_ms": 1606.3570999540389,
+          "p95_ms": 1666.2382728420198,
+          "min_ms": 1590.077260043472,
+          "max_ms": 1708.3716299384832,
+          "throughput_req_per_s": 0.6190378240502301
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "2",
+        "precision": "torch.bfloat16",
+        "topology": "npu:0,npu:1",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "meta",
+          "npu:0",
+          "npu:1"
+        ],
+        "head_device": "npu:1",
+        "offload": "meta/CPU offload"
+      },
+      "speedup_cpu_mean_over_npu_mean": 9.062289058241737,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-4b-lora-50k:cpu": "models/sharp-4b-lora-50k/adaptation/benchmark/cpu.json",
+        "sharp-4b-lora-50k:npu": "models/sharp-4b-lora-50k/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-4b",
+      "request_path": "models/sharp-4b/example_request.json",
+      "request_sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+      "cpu": {
+        "status": "historical_short",
+        "source": "models/sharp-4b/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w20f_fallback_cpu",
+        "source_formal": 20,
+        "warmup": 10,
+        "formal": 20,
+        "latency": {
+          "count": 20,
+          "mean_ms": 15391.671514045447,
+          "p50_ms": 15539.588375017047,
+          "p95_ms": 16003.70822607074,
+          "min_ms": 14088.003830052912,
+          "max_ms": 16030.815260019153,
+          "throughput_req_per_s": 0.06497020152018346
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "2",
+        "precision": "torch.bfloat16",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": "cpu",
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "reports/performance_20261102/sharp-4b_npu.json",
+        "source_kind": "fresh_10w60f",
+        "source_formal": 60,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 1421.16732064945,
+          "p50_ms": 1421.398675069213,
+          "p95_ms": 1448.71667989064,
+          "min_ms": 1391.5016702376306,
+          "max_ms": 1477.4324297904968,
+          "throughput_req_per_s": 0.7036469143851525
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "2",
+        "precision": "torch.bfloat16",
+        "topology": "npu:0,npu:1",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "meta",
+          "npu:0",
+          "npu:1"
+        ],
+        "head_device": "npu:1",
+        "offload": "meta/CPU offload"
+      },
+      "speedup_cpu_mean_over_npu_mean": 10.830302168087927,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-4b:cpu": "models/sharp-4b/adaptation/benchmark/cpu.json",
+        "sharp-4b:npu": "reports/performance_20261102/sharp-4b_npu.json"
+      }
+    },
+    {
+      "model": "sharp-9b",
+      "request_path": "models/sharp-9b/example_request.json",
+      "request_sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-9b/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 77474.4601208251,
+          "p50_ms": 77336.9347199332,
+          "p95_ms": 78663.1111622788,
+          "min_ms": 76371.03956984356,
+          "max_ms": 79843.24236027896,
+          "throughput_req_per_s": 0.01290747942535453
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "2",
+        "precision": "torch.bfloat16",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": "cpu",
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-9b/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 1659.0344900032505,
+          "p50_ms": 1657.4886650778353,
+          "p95_ms": 1722.782430332154,
+          "min_ms": 1533.45788968727,
+          "max_ms": 1768.653430044651,
+          "throughput_req_per_s": 0.6027602235068908
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "2",
+        "precision": "torch.bfloat16",
+        "topology": "npu:0,npu:1,npu:2,npu:3",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "meta",
+          "npu:0",
+          "npu:1",
+          "npu:2",
+          "npu:3"
+        ],
+        "head_device": "npu:3",
+        "offload": "meta/CPU offload"
+      },
+      "speedup_cpu_mean_over_npu_mean": 46.69852289850424,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-9b:cpu": "models/sharp-9b/adaptation/benchmark/cpu.json",
+        "sharp-9b:npu": "models/sharp-9b/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-421m-sft-50k",
+      "request_path": "models/sharp-421m-sft-50k/example_request.json",
+      "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-421m-sft-50k/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 9542.758897482418,
+          "p50_ms": 9532.934105023742,
+          "p95_ms": 9843.389716860838,
+          "min_ms": 9187.183200381696,
+          "max_ms": 9964.908790308982,
+          "throughput_req_per_s": 0.10479149800838217
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-421m-sft-50k/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 34.56028066575527,
+          "p50_ms": 34.31242983788252,
+          "p95_ms": 36.0623542452231,
+          "min_ms": 33.16503018140793,
+          "max_ms": 38.922369945794344,
+          "throughput_req_per_s": 28.934950201109608
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16",
+        "topology": "npu:0",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "npu:0"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "speedup_cpu_mean_over_npu_mean": 276.11925347984936,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-421m-sft-50k:cpu": "models/sharp-421m-sft-50k/adaptation/benchmark/cpu.json",
+        "sharp-421m-sft-50k:npu": "models/sharp-421m-sft-50k/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-421m-sft-200k",
+      "request_path": "models/sharp-421m-sft-200k/example_request.json",
+      "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-421m-sft-200k/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 9768.604767353585,
+          "p50_ms": 9725.024280138314,
+          "p95_ms": 10121.566988527775,
+          "min_ms": 9472.858930006623,
+          "max_ms": 10528.210829943419,
+          "throughput_req_per_s": 0.10236876440553447
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-421m-sft-200k/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 34.31722198923429,
+          "p50_ms": 33.49990490823984,
+          "p95_ms": 42.653253488242626,
+          "min_ms": 33.06384012103081,
+          "max_ms": 47.36815998330712,
+          "throughput_req_per_s": 29.139887847382038
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16",
+        "topology": "npu:0",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "npu:0"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "speedup_cpu_mean_over_npu_mean": 284.65604734608496,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-421m-sft-200k:cpu": "models/sharp-421m-sft-200k/adaptation/benchmark/cpu.json",
+        "sharp-421m-sft-200k:npu": "models/sharp-421m-sft-200k/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-421m-rlcd-50k",
+      "request_path": "models/sharp-421m-rlcd-50k/example_request.json",
+      "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-421m-rlcd-50k/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 9836.668961037261,
+          "p50_ms": 9795.883954968303,
+          "p95_ms": 10086.954749794677,
+          "min_ms": 9531.329249963164,
+          "max_ms": 10359.957769978791,
+          "throughput_req_per_s": 0.10166043037139592
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-421m-rlcd-50k/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 34.23671051083753,
+          "p50_ms": 34.0934949927032,
+          "p95_ms": 35.76196182984859,
+          "min_ms": 33.673129975795746,
+          "max_ms": 37.159580271691084,
+          "throughput_req_per_s": 29.208413573595305
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16",
+        "topology": "npu:0",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "npu:0"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "speedup_cpu_mean_over_npu_mean": 287.31349520052436,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-421m-rlcd-50k:cpu": "models/sharp-421m-rlcd-50k/adaptation/benchmark/cpu.json",
+        "sharp-421m-rlcd-50k:npu": "models/sharp-421m-rlcd-50k/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-421m-rlcd-200k",
+      "request_path": "models/sharp-421m-rlcd-200k/example_request.json",
+      "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-421m-rlcd-200k/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 9240.37558165534,
+          "p50_ms": 9240.170600125566,
+          "p95_ms": 9569.213342480361,
+          "min_ms": 8932.617709971964,
+          "max_ms": 9823.408979922533,
+          "throughput_req_per_s": 0.1082207093384031
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-421m-rlcd-200k/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 33.496359487374626,
+          "p50_ms": 33.221484860405326,
+          "p95_ms": 35.91801922302693,
+          "min_ms": 32.90484985336661,
+          "max_ms": 36.32372012361884,
+          "throughput_req_per_s": 29.85399056207639
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16",
+        "topology": "npu:0",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "npu:0"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "speedup_cpu_mean_over_npu_mean": 275.86208540477963,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-421m-rlcd-200k:cpu": "models/sharp-421m-rlcd-200k/adaptation/benchmark/cpu.json",
+        "sharp-421m-rlcd-200k:npu": "models/sharp-421m-rlcd-200k/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-421m-ce-200k",
+      "request_path": "models/sharp-421m-ce-200k/example_request.json",
+      "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+      "cpu": {
+        "status": "completed",
+        "source": "models/sharp-421m-ce-200k/adaptation/benchmark/cpu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 9702.969580337716,
+          "p50_ms": 9694.281000178307,
+          "p95_ms": 9857.17492918484,
+          "min_ms": 9447.058869991452,
+          "max_ms": 9964.36398010701,
+          "throughput_req_per_s": 0.10306123210222355
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16",
+        "topology": "cpu",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "models/sharp-421m-ce-200k/adaptation/benchmark/npu.json",
+        "source_kind": "historical_10w100f_slice_first60",
+        "source_formal": 100,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 34.3844660014535,
+          "p50_ms": 33.455099910497665,
+          "p95_ms": 37.91804297361523,
+          "min_ms": 32.623609993606806,
+          "max_ms": 47.728550154715776,
+          "throughput_req_per_s": 29.08290039920143
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "1",
+        "precision": "BF16",
+        "topology": "npu:0",
+        "details": "Eager; compile=False; MHA fast path off",
+        "parameter_devices": [
+          "npu:0"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "speedup_cpu_mean_over_npu_mean": 282.19049788144315,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-421m-ce-200k:cpu": "models/sharp-421m-ce-200k/adaptation/benchmark/cpu.json",
+        "sharp-421m-ce-200k:npu": "models/sharp-421m-ce-200k/adaptation/benchmark/npu.json"
+      }
+    },
+    {
+      "model": "sharp-421m-compat",
+      "request_path": "models/sharp-421m-compat/example_request.json",
+      "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+      "cpu": {
+        "status": "completed",
+        "source": "reports/performance_20261102/sharp-421m_cpu.json",
+        "source_kind": "reuse_sharp-421m_fresh",
+        "source_formal": 60,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 9899.343448807485,
+          "p50_ms": 10099.711304763332,
+          "p95_ms": 10419.326555216685,
+          "min_ms": 8918.929220177233,
+          "max_ms": 10574.343239888549,
+          "throughput_req_per_s": 0.10101680027279628
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "3",
+        "precision": "FP32",
+        "topology": "cpu",
+        "details": "Eager; compile=False; fast=False; MHA fast path off",
+        "parameter_devices": [
+          "cpu"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "npu": {
+        "status": "completed",
+        "source": "reports/performance_20261102/sharp-421m_npu.json",
+        "source_kind": "reuse_sharp-421m_fresh",
+        "source_formal": 60,
+        "warmup": 10,
+        "formal": 60,
+        "latency": {
+          "count": 60,
+          "mean_ms": 27.126129996031523,
+          "p50_ms": 27.081599924713373,
+          "p95_ms": 27.739475457929075,
+          "min_ms": 26.831199880689383,
+          "max_ms": 28.57948001474142,
+          "throughput_req_per_s": 36.864823701217134
+        },
+        "outputs_identical": true,
+        "all_finite": true,
+        "choice": "3",
+        "precision": "FP32",
+        "topology": "npu:0",
+        "details": "Eager; compile=False; fast=False; MHA fast path off",
+        "parameter_devices": [
+          "npu:0"
+        ],
+        "head_device": null,
+        "offload": null
+      },
+      "speedup_cpu_mean_over_npu_mean": 364.9375509980868,
+      "cpu_npu_choice_match": true,
+      "source_files": {
+        "sharp-421m-compat:cpu": "reports/performance_20261102/sharp-421m_cpu.json",
+        "sharp-421m-compat:npu": "reports/performance_20261102/sharp-421m_npu.json"
+      }
+    }
+  ],
+  "source_files": {
+    "sharp-421m-mlx:cpu": "models/sharp-421m-mlx/adaptation/benchmark/cpu.json",
+    "sharp-421m-mlx:npu": "models/sharp-421m-mlx/adaptation/benchmark/npu.json",
+    "sharp-322m:cpu": "models/sharp-322m/benchmark/cpu_slowpath.json",
+    "sharp-322m:npu": "models/sharp-322m/benchmark/npu_slowpath.json",
+    "sharp-322m-mlx:cpu": "models/sharp-322m-mlx/adaptation/benchmark/cpu.json",
+    "sharp-322m-mlx:npu": "models/sharp-322m-mlx/adaptation/benchmark/npu.json",
+    "sharp-421m:cpu": "reports/performance_20261102/sharp-421m_cpu.json",
+    "sharp-421m:npu": "reports/performance_20261102/sharp-421m_npu.json",
+    "sharp-421m-3rounds:cpu": "models/sharp-421m-3rounds/adaptation/benchmark/cpu.json",
+    "sharp-421m-3rounds:npu": "models/sharp-421m-3rounds/adaptation/benchmark/npu.json",
+    "sharp-421m-3rounds-mlx:cpu": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/cpu.json",
+    "sharp-421m-3rounds-mlx:npu": "models/sharp-421m-3rounds-mlx/adaptation/benchmark/npu.json",
+    "sharp-4b-head-50k:cpu": "models/sharp-4b-head-50k/adaptation/benchmark/cpu.json",
+    "sharp-4b-head-50k:npu": "models/sharp-4b-head-50k/adaptation/benchmark/npu.json",
+    "sharp-4b-head-200k:cpu": "models/sharp-4b-head-200k/adaptation/benchmark/cpu.json",
+    "sharp-4b-head-200k:npu": "models/sharp-4b-head-200k/adaptation/benchmark/npu.json",
+    "sharp-4b-lora-50k:cpu": "models/sharp-4b-lora-50k/adaptation/benchmark/cpu.json",
+    "sharp-4b-lora-50k:npu": "models/sharp-4b-lora-50k/adaptation/benchmark/npu.json",
+    "sharp-4b:cpu": "models/sharp-4b/adaptation/benchmark/cpu.json",
+    "sharp-4b:npu": "reports/performance_20261102/sharp-4b_npu.json",
+    "sharp-9b:cpu": "models/sharp-9b/adaptation/benchmark/cpu.json",
+    "sharp-9b:npu": "models/sharp-9b/adaptation/benchmark/npu.json",
+    "sharp-421m-sft-50k:cpu": "models/sharp-421m-sft-50k/adaptation/benchmark/cpu.json",
+    "sharp-421m-sft-50k:npu": "models/sharp-421m-sft-50k/adaptation/benchmark/npu.json",
+    "sharp-421m-sft-200k:cpu": "models/sharp-421m-sft-200k/adaptation/benchmark/cpu.json",
+    "sharp-421m-sft-200k:npu": "models/sharp-421m-sft-200k/adaptation/benchmark/npu.json",
+    "sharp-421m-rlcd-50k:cpu": "models/sharp-421m-rlcd-50k/adaptation/benchmark/cpu.json",
+    "sharp-421m-rlcd-50k:npu": "models/sharp-421m-rlcd-50k/adaptation/benchmark/npu.json",
+    "sharp-421m-rlcd-200k:cpu": "models/sharp-421m-rlcd-200k/adaptation/benchmark/cpu.json",
+    "sharp-421m-rlcd-200k:npu": "models/sharp-421m-rlcd-200k/adaptation/benchmark/npu.json",
+    "sharp-421m-ce-200k:cpu": "models/sharp-421m-ce-200k/adaptation/benchmark/cpu.json",
+    "sharp-421m-ce-200k:npu": "models/sharp-421m-ce-200k/adaptation/benchmark/npu.json",
+    "sharp-421m-compat:cpu": "reports/performance_20261102/sharp-421m_cpu.json",
+    "sharp-421m-compat:npu": "reports/performance_20261102/sharp-421m_npu.json"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "collection": "ya9919/s-mas-models-sharp-6ad68009810d66654272d854",
+  "count": 17,
+  "checked_at": "2026-10-30",
+  "models": [
+    {
+      "model_id": "ya9919/sharp-421m-mlx",
+      "local_model_dir": true,
+      "local_weight": true,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_421m_mlx",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-322m",
+      "local_model_dir": true,
+      "local_weight": true,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_322m",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-322m-mlx",
+      "local_model_dir": true,
+      "local_weight": true,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_322m_mlx",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-421m",
+      "local_model_dir": true,
+      "local_weight": true,
+      "adaptation_dir": false,
+      "ascendbridge_entry": null,
+      "ascendbridge_status": "missing",
+      "local_validation_report": true
+    },
+    {
+      "model_id": "ya9919/sharp-421m-3rounds",
+      "local_model_dir": true,
+      "local_weight": true,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_421m_3rounds",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-421m-3rounds-mlx",
+      "local_model_dir": true,
+      "local_weight": true,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_421m_3rounds_mlx",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-4b-head-50k",
+      "local_model_dir": true,
+      "local_weight": false,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_4b_head_50k",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-4b-head-200k",
+      "local_model_dir": true,
+      "local_weight": false,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_4b_head_200k",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-4b-lora-50k",
+      "local_model_dir": true,
+      "local_weight": false,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_4b_lora_50k",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-4b",
+      "local_model_dir": true,
+      "local_weight": false,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_4b_lora_200k",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-9b",
+      "local_model_dir": true,
+      "local_weight": false,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_9b",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-421m-sft-50k",
+      "local_model_dir": true,
+      "local_weight": true,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_421m_sft_50k",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-421m-sft-200k",
+      "local_model_dir": true,
+      "local_weight": true,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_421m_sft_200k",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-421m-rlcd-50k",
+      "local_model_dir": true,
+      "local_weight": true,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_421m_rlcd_50k",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-421m-rlcd-200k",
+      "local_model_dir": true,
+      "local_weight": true,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_421m_rlcd_200k",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-421m-ce-200k",
+      "local_model_dir": true,
+      "local_weight": true,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_421m_ce_200k",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    },
+    {
+      "model_id": "ya9919/sharp-421m-compat",
+      "local_model_dir": true,
+      "local_weight": true,
+      "adaptation_dir": true,
+      "ascendbridge_entry": "sharp_421m_compat",
+      "ascendbridge_status": "completed",
+      "local_validation_report": false
+    }
+  ]
+}

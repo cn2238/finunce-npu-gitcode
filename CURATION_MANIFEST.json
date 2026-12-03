@@ -17,6 +17,19 @@
     "shards/*/batch.json",
     "全量运行总结_性能与分片时间.md"
   ],
+  "retained_report_evidence": [
+    "adaptation/report/README.md",
+    "adaptation/report/ascendbridge_final_normalization_20261030.*",
+    "adaptation/report/request_mapping_20261102.*",
+    "adaptation/report/sharp_collection_adaptation_inventory_20261030.*",
+    "adaptation/report/sharp*_cpu_npu_benchmark_profiling_20261030.md",
+    "adaptation/report/performance_20261102/performance_summary_20261102.*",
+    "adaptation/report/performance_20261102/*_cpu.json",
+    "adaptation/report/performance_20261102/*_npu.json",
+    "adaptation/report/performance_20261102/environment.json",
+    "adaptation/report/performance_20261102/check_adaptation_all.log",
+    "adaptation/report/performance_20261102/{npu_smi,processes,disk}_*.txt"
+  ],
   "removed_file_count": 12191,
   "removed_bytes": 4044200540,
   "removed_directory_count": 56,

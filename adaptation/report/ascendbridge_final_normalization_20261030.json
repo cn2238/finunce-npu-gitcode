@@ -1,0 +1,1142 @@
+{
+  "project": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu",
+  "checked_at_utc": "2026-10-30",
+  "collection": "ya9919/s-mas-models-sharp",
+  "model_count": 17,
+  "normalization": {
+    "benchmark_rerun": false,
+    "profiling_rerun": false,
+    "original_weights_modified": false,
+    "other_processes_terminated": false
+  },
+  "models": [
+    {
+      "model_id": "ya9919/sharp-421m-mlx",
+      "local_revision": "948a723fc9fc49d557163a30dde07970f8c7bd3e",
+      "entry": "sharp_421m_mlx",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 26344.854149967432,
+          "e2e_mean_ms": 9639.04066469986,
+          "e2e_p50_ms": 9507.97902001068,
+          "e2e_p95_ms": 10585.676965792663,
+          "forward_mean_ms": 9635.245960014872,
+          "forward_p50_ms": 9505.083105061203,
+          "forward_p95_ms": 10578.443995676935,
+          "throughput_req_s": 0.10374476410937913,
+          "formal": 100,
+          "warmup": 10
+        },
+        "npu": {
+          "loading_ms": 3118.945309892297,
+          "e2e_mean_ms": 27.793113505467772,
+          "e2e_p50_ms": 28.015054995194077,
+          "e2e_p95_ms": 28.412563866004348,
+          "forward_mean_ms": 26.667250636965036,
+          "forward_p50_ms": 26.884860126301646,
+          "forward_p95_ms": 27.24786081817001,
+          "throughput_req_s": 35.98013586362927,
+          "formal": 100,
+          "warmup": 10
+        }
+      },
+      "speedup": {
+        "e2e_mean": 346.81399271094836,
+        "forward_mean": 361.3138111305293,
+        "preprocess_mean": 3.7023240922811875,
+        "postprocess_mean": 3.3013761113932407
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "1/1",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.0001000000000000445
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "none / not confirmed"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "warmup": 10,
+        "formal_repeats": 100,
+        "precision": "FP32 runtime compute from FP16 MLX source",
+        "mode": "Eager",
+        "fast": false,
+        "compile": false,
+        "mha_fastpath_enabled": false,
+        "cpu_threads": 4,
+        "request_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-421m-mlx/example_request.json",
+        "benchmark_processes": "one Agent load per device process; warmup excluded",
+        "npu_topology": "npu:0"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "~421M",
+      "weight_format": "safetensors; FP16 storage, FP32 runtime; MLX source converted to PyTorch"
+    },
+    {
+      "model_id": "ya9919/sharp-322m",
+      "local_revision": "43eb82d7fb912e7058da614cb546e0aeabde600b",
+      "entry": "sharp_322m",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 3917.6655602641404,
+          "e2e_mean_ms": 7645.03033129964,
+          "e2e_p50_ms": 7643.022494856268,
+          "e2e_p95_ms": 7806.115965452045,
+          "forward_mean_ms": null,
+          "forward_p50_ms": null,
+          "forward_p95_ms": null,
+          "throughput_req_s": 0.13080392839069377,
+          "formal": 100,
+          "warmup": 10,
+          "transformer_fast_path": false
+        },
+        "npu": {
+          "loading_ms": 5073.585900012404,
+          "e2e_mean_ms": 23.193438011221588,
+          "e2e_p50_ms": 22.964529925957322,
+          "e2e_p95_ms": 25.035755895078182,
+          "forward_mean_ms": null,
+          "forward_p50_ms": null,
+          "forward_p95_ms": null,
+          "throughput_req_s": 43.115643291700614,
+          "formal": 100,
+          "warmup": 10,
+          "transformer_fast_path": false
+        }
+      },
+      "speedup": {
+        "e2e_mean": 329.62040071854705
+      },
+      "correctness": {
+        "status": "passed (historical)",
+        "choice_match": "1/1",
+        "all_finite": true,
+        "max_probability_abs_diff": 9.999999999998899e-05
+      },
+      "profiling": {
+        "status": "passed (historical report)",
+        "level": "L1",
+        "fallback": "none / not confirmed"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "precision": "FP32",
+        "mode": "Eager",
+        "warmup": 10,
+        "formal": 100,
+        "fast": false,
+        "compile": false,
+        "mha_fastpath": false,
+        "npu_devices": "npu:0",
+        "request": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-322m/example_request.json",
+        "npu_synchronize_before_after": true,
+        "npu_topology": "npu:0"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "historical reuse",
+      "parameter_scale": "~322M",
+      "weight_format": "safetensors; FP16 storage, FP32 runtime"
+    },
+    {
+      "model_id": "ya9919/sharp-322m-mlx",
+      "local_revision": "4041e79626e0746071ae2f2a5246223f30963aa5",
+      "entry": "sharp_322m_mlx",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 3917.142830323428,
+          "e2e_mean_ms": 7993.195947417989,
+          "e2e_p50_ms": 7901.924295118079,
+          "e2e_p95_ms": 8802.768277563155,
+          "forward_mean_ms": 7989.961477336474,
+          "forward_p50_ms": 7896.346599794924,
+          "forward_p95_ms": 8799.682293483056,
+          "throughput_req_s": 0.1251064038187411,
+          "formal": null,
+          "warmup": null
+        },
+        "npu": {
+          "loading_ms": 16341.952260117978,
+          "e2e_mean_ms": 23.7062774784863,
+          "e2e_p50_ms": 22.320014890283346,
+          "e2e_p95_ms": 28.8268914911896,
+          "forward_mean_ms": 22.55057489965111,
+          "forward_p50_ms": 21.28915023058653,
+          "forward_p95_ms": 27.612594631500542,
+          "throughput_req_s": 42.182919731177144,
+          "formal": null,
+          "warmup": null
+        }
+      },
+      "speedup": {
+        "e2e_mean": 337.1763430455035,
+        "forward_mean": 354.3129837217627,
+        "preprocess_mean": 3.335311863453338,
+        "postprocess_mean": 2.149804266392399
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "1/1",
+        "all_finite": true,
+        "max_probability_abs_diff": null
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "not recorded"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "warmup": 10,
+        "formal_repeats": 100,
+        "precision": "FP32 runtime compute from FP16 MLX source",
+        "mode": "Eager",
+        "fast": false,
+        "compile": false,
+        "mha_fastpath_enabled": false,
+        "cpu_threads": 4,
+        "request_path": "/home/work/user-job-dir/app/slai/user-fenfenhzong/finance_npu/models/sharp-322m-mlx/example_request.json",
+        "separate_process_per_device": true,
+        "npu_synchronize_before_after": true,
+        "npu_topology": "npu:0"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "~322M",
+      "weight_format": "safetensors; FP16 storage, FP32 runtime; MLX source converted to PyTorch"
+    },
+    {
+      "model_id": "ya9919/sharp-421m",
+      "local_revision": "80d63fd2f628ef583b3da392d53aa8aa0697502b",
+      "entry": "sharp_421m",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 5450.74,
+          "e2e_mean_ms": 9370.36,
+          "e2e_p50_ms": 9363.25,
+          "e2e_p95_ms": 9621.46,
+          "forward_mean_ms": 9370.36,
+          "throughput_req_s": 0.1067,
+          "formal": 100,
+          "warmup": 10
+        },
+        "npu": {
+          "loading_ms": 5105.4,
+          "e2e_mean_ms": 29.27,
+          "e2e_p50_ms": 28.92,
+          "e2e_p95_ms": 33.44,
+          "forward_mean_ms": 29.27,
+          "throughput_req_s": 34.168,
+          "formal": 100,
+          "warmup": 10
+        }
+      },
+      "speedup": {
+        "e2e_mean": 320.17,
+        "forward_mean": 320.17
+      },
+      "correctness": {
+        "status": "passed (historical single sample)",
+        "choice_match": "1/1",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.0001
+      },
+      "profiling": {
+        "status": "passed (historical)",
+        "level": "L1",
+        "fallback": "none / not confirmed"
+      },
+      "evidence_scope": "historical independent run reused for normalization",
+      "protocol": {
+        "precision": "FP32",
+        "mode": "Eager",
+        "warmup": 10,
+        "formal": 100,
+        "fast": false,
+        "compile": false,
+        "mha_fastpath": false,
+        "npu_devices": "npu:0",
+        "benchmark_source": "reports/benchmark_20261027.md",
+        "npu_topology": "npu:0"
+      },
+      "benchmark_evidence": "historical reuse",
+      "profiling_evidence": "historical reuse",
+      "parameter_scale": "~421M",
+      "weight_format": "safetensors; FP16 storage, FP32 runtime"
+    },
+    {
+      "model_id": "ya9919/sharp-421m-3rounds",
+      "local_revision": "fa5e89a1de123ae8e064bdc836eecd6d7b631fc5",
+      "entry": "sharp_421m_3rounds",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 15614.125970285386,
+          "e2e_mean_ms": 10565.387637913227,
+          "e2e_p50_ms": 10690.677399979904,
+          "e2e_p95_ms": 11082.417232822627,
+          "forward_mean_ms": 10545.648610615171,
+          "forward_p50_ms": 10664.679480018094,
+          "forward_p95_ms": 11063.491096999496,
+          "throughput_req_s": 0.094648680604161,
+          "formal": 100,
+          "warmup": null
+        },
+        "npu": {
+          "loading_ms": 14241.049170028418,
+          "e2e_mean_ms": 39.95863629505038,
+          "e2e_p50_ms": 41.41338495537639,
+          "e2e_p95_ms": 49.23492218367754,
+          "forward_mean_ms": 38.40229101013392,
+          "forward_p50_ms": 39.85489998012781,
+          "forward_p95_ms": 47.32537744566797,
+          "throughput_req_s": 25.0258790769561,
+          "formal": 100,
+          "warmup": null
+        }
+      },
+      "speedup": {
+        "e2e_mean": 264.40811342758326,
+        "forward_mean": 274.6098822029211,
+        "throughput": 264.40811342758326
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "5/5",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.004400000000000015
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "not recorded"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "precision": "BF16 autocast",
+        "mode": "Eager",
+        "compile": false,
+        "fast": false,
+        "mha_fastpath": false,
+        "cpu_threads": 4,
+        "warmup": 10,
+        "formal": 100,
+        "npu": "npu:0",
+        "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "npu_topology": "npu:0"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "421,293,830 elements (~421M)",
+      "weight_format": "safetensors; FP16 storage, FP32 runtime"
+    },
+    {
+      "model_id": "ya9919/sharp-421m-3rounds-mlx",
+      "local_revision": "39ab3086ddf9069bc0cc1e06c767bb9cfa18870f",
+      "entry": "sharp_421m_3rounds_mlx",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 15173.88320993632,
+          "e2e_mean_ms": 10262.244243621826,
+          "e2e_p50_ms": 10395.362520124763,
+          "e2e_p95_ms": 10920.16587893013,
+          "forward_mean_ms": 10258.596853190102,
+          "forward_p50_ms": 10391.600179951638,
+          "forward_p95_ms": 10917.285466869362,
+          "throughput_req_s": 0.09744457218717226,
+          "formal": 100,
+          "warmup": null
+        },
+        "npu": {
+          "loading_ms": 4383.443760219961,
+          "e2e_mean_ms": 35.44210889842361,
+          "e2e_p50_ms": 33.282834803685546,
+          "e2e_p95_ms": 40.00576166436076,
+          "forward_mean_ms": 34.13799707777798,
+          "forward_p50_ms": 32.04873506911099,
+          "forward_p95_ms": 38.36006345227361,
+          "throughput_req_s": 28.21502532103776,
+          "formal": 100,
+          "warmup": null
+        }
+      },
+      "speedup": {
+        "e2e_mean": 289.54948118446384,
+        "forward_mean": 300.5037709100954,
+        "throughput_ratio": 289.54948118446384
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "5/5",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.004400000000000015
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "not recorded"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "precision": "BF16 autocast",
+        "mode": "Eager",
+        "fast": false,
+        "compile": false,
+        "mha_fastpath": false,
+        "cpu_threads": 4,
+        "warmup": 10,
+        "formal": 100,
+        "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "npu_topology": "npu:0"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "421,293,830 elements (~421M)",
+      "weight_format": "safetensors; FP16 storage, FP32 runtime; MLX source converted to PyTorch"
+    },
+    {
+      "model_id": "ya9919/sharp-4b-head-50k",
+      "local_revision": "2cbe4fb9231da78d1b9ae3c71a4c52add2b9b6f8",
+      "entry": "sharp_4b_head_50k",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 4388.596980366856,
+          "e2e_mean_ms": 15106.811583098024,
+          "e2e_p50_ms": 15220.532924868166,
+          "e2e_p95_ms": 15935.773944365792,
+          "forward_mean_ms": 15104.937726021744,
+          "forward_p50_ms": 15218.519584974274,
+          "forward_p95_ms": 15933.927459898405,
+          "throughput_req_s": 0.06619530497877073,
+          "formal": null,
+          "warmup": null
+        },
+        "npu": {
+          "loading_ms": 6773.198889568448,
+          "e2e_mean_ms": 1012.2161088883877,
+          "e2e_p50_ms": 1011.8203749880195,
+          "e2e_p95_ms": 1012.9124165512621,
+          "forward_mean_ms": 1009.9026954779401,
+          "forward_p50_ms": 1009.7536949906498,
+          "forward_p95_ms": 1010.6666492298245,
+          "throughput_req_s": 0.987931323379349,
+          "formal": null,
+          "warmup": null
+        }
+      },
+      "speedup": {
+        "preprocess_ms": 1.0680387887424116,
+        "forward_ms": 14.95682484427203,
+        "postprocess_ms": 0.24999425705095749,
+        "e2e_ms": 14.924492359332508
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "1/1",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.0005307197570800781
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "none / not confirmed"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "warmup": 10,
+        "formal_repeats": 100,
+        "precision": "BF16 backbone + FP32 decision head (official protocol)",
+        "mode": "Eager",
+        "fast": false,
+        "compile": false,
+        "mha_fastpath_enabled": false,
+        "cpu_threads": 4,
+        "npu_visible_devices": "0,1",
+        "npu_synchronize_before_after": true,
+        "candidate_count": 2,
+        "candidate_batch_size": 2,
+        "max_length": 2048,
+        "npu_topology": "npu:0,npu:1 (logical; two chips)"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "Qwen3.5-4B base + 2,560 head params",
+      "weight_format": "Qwen safetensors shards + head.pt"
+    },
+    {
+      "model_id": "ya9919/sharp-4b-head-200k",
+      "local_revision": "6cca82b31597b0cc56a1c4e0595d39794781ae95",
+      "entry": "sharp_4b_head_200k",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 5128.280019853264,
+          "e2e_mean_ms": 14966.016490287147,
+          "e2e_p50_ms": 15065.234675072134,
+          "e2e_p95_ms": 15832.300182571635,
+          "forward_mean_ms": 14964.155177692883,
+          "forward_p50_ms": 15063.443979946896,
+          "forward_p95_ms": 15830.253388406709,
+          "throughput_req_s": 0.06681804745096959,
+          "formal": 100,
+          "warmup": 10
+        },
+        "npu": {
+          "loading_ms": 6896.082540042698,
+          "e2e_mean_ms": 1014.5802410971373,
+          "e2e_p50_ms": 1014.3220901954919,
+          "e2e_p95_ms": 1015.4827546561137,
+          "forward_mean_ms": 1012.5840040203184,
+          "forward_p50_ms": 1012.3287900350988,
+          "forward_p95_ms": 1013.5605337796733,
+          "throughput_req_s": 0.9856292873579219,
+          "formal": 100,
+          "warmup": 10
+        }
+      },
+      "speedup": {
+        "preprocess_ms": 1.2189726755707464,
+        "forward_ms": 14.778186420365982,
+        "postprocess_ms": 0.28319807034124095,
+        "e2e_ms": 14.750944167908628
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "4/4",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.0008659064769744873
+      },
+      "profiling": {
+        "status": "passed (independent artifact)",
+        "level": "L1",
+        "fallback": "none confirmed"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "warmup": 10,
+        "formal": 100,
+        "input": "../example_request.json",
+        "candidate_count": 2,
+        "mode": "Eager",
+        "compile": false,
+        "mha_fastpath": false,
+        "cpu_threads": 4,
+        "npu_devices": "ASCEND_RT_VISIBLE_DEVICES=0,1; logical npu:0,npu:1; explicit sync on both",
+        "precision": "BF16 backbone + FP32 decision head"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "Qwen3.5-4B base + 2,560 head params",
+      "weight_format": "Qwen safetensors shards + head.pt"
+    },
+    {
+      "model_id": "ya9919/sharp-4b-lora-50k",
+      "local_revision": "6bfb141158ec46103a36ec1392ece592d571e157",
+      "entry": "sharp_4b_lora_50k",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 7937.877499964088,
+          "e2e_mean_ms": 14932.271014675498,
+          "e2e_p50_ms": 15016.410900047049,
+          "e2e_p95_ms": 16021.231034188531,
+          "forward_mean_ms": 14930.445788195357,
+          "forward_p50_ms": 15014.789399923757,
+          "forward_p95_ms": 16019.405898125842,
+          "throughput_req_s": 0.06696904971904112,
+          "formal": 100,
+          "warmup": 10
+        },
+        "npu": {
+          "loading_ms": 7333.345669787377,
+          "e2e_mean_ms": 1609.5110383955762,
+          "e2e_p50_ms": 1604.5569451525807,
+          "e2e_p95_ms": 1666.190419322811,
+          "forward_mean_ms": 1607.4651684705168,
+          "forward_p50_ms": 1602.6533900294453,
+          "forward_p95_ms": 1664.3705975497141,
+          "throughput_req_s": 0.6213067050455517,
+          "formal": 100,
+          "warmup": 10
+        }
+      },
+      "speedup": {
+        "forward_mean_cpu_div_npu": 9.288192416885456,
+        "e2e_mean_cpu_div_npu": 9.277520102975231
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "4/4",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.0018555521965026855
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "none / not confirmed"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "backbone": "BF16",
+        "decision_head": "FP32",
+        "normalized_feature": "FP32",
+        "attention": "SDPA",
+        "mode": "Eager",
+        "compile": false,
+        "mha_fastpath": false,
+        "warmup": 10,
+        "formal": 100,
+        "candidate_count": 2,
+        "row_batch_size": 1,
+        "candidate_batch_size": 2,
+        "request_sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+        "npu_topology": "ASCEND_RT_VISIBLE_DEVICES=0,1; logical npu:0,npu:1; explicit text layer map with selected CPU offload; visual CPU/meta offload"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "Qwen3.5-4B base + LoRA adapter + 2,560 head params",
+      "weight_format": "Qwen safetensors shards + adapter_model.safetensors + head.pt"
+    },
+    {
+      "model_id": "ya9919/sharp-4b",
+      "local_revision": "b193be50a410cf63cf606a8e5c3281057cce9d09",
+      "entry": "sharp_4b",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 7266.169599723071,
+          "e2e_mean_ms": 15391.671514045447,
+          "e2e_p50_ms": 15539.588375017047,
+          "e2e_p95_ms": 16003.70822607074,
+          "forward_mean_ms": 15389.858057512902,
+          "forward_p50_ms": 15537.846814841032,
+          "forward_p95_ms": 16001.875005220063,
+          "throughput_req_s": 0.06497020152018346,
+          "formal": 20,
+          "warmup": null
+        },
+        "npu": {
+          "loading_ms": 7629.9821198917925,
+          "e2e_mean_ms": 1380.0544844940305,
+          "e2e_p50_ms": 1382.1573499590158,
+          "e2e_p95_ms": 1407.0847055641934,
+          "forward_mean_ms": 1377.8249754570425,
+          "forward_p50_ms": 1379.8272099811584,
+          "forward_p95_ms": 1404.437025054358,
+          "throughput_req_s": 0.7246090724937068,
+          "formal": 20,
+          "warmup": null
+        }
+      },
+      "speedup": {
+        "forward_mean_cpu_div_npu": 11.169675634895416,
+        "e2e_mean_cpu_div_npu": 11.152944819920279,
+        "throughput_npu_div_cpu": 11.152944819920279
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "4/4",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.005942940711975098
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "none / not confirmed"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "backbone": "BF16",
+        "decision_head": "FP32",
+        "normalized_feature": "FP32",
+        "attention": "SDPA",
+        "mode": "Eager",
+        "compile": false,
+        "mha_fastpath": false,
+        "warmup": 10,
+        "formal": 20,
+        "request_sha256": "453ab3915f93a0624509ed71d36ac3467bcaede971e214ecba7f037d5aaa1258",
+        "candidate_count": 2,
+        "row_batch_size": 1,
+        "candidate_batch_size": 2,
+        "max_length": 2048,
+        "npu_topology": "ASCEND_RT_VISIBLE_DEVICES=0,1; logical npu:0,npu:1; text layers split with selected CPU offload; visual CPU/meta offload"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "Qwen3.5-4B base + LoRA adapter + 2,560 head params",
+      "weight_format": "Qwen safetensors shards + adapter_model.safetensors + head.pt"
+    },
+    {
+      "model_id": "ya9919/sharp-9b",
+      "local_revision": "13d2f1e13cf5d40f2aaaac7846db6cff1b67e9e0",
+      "entry": "sharp_9b",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 6281.669750344008,
+          "e2e_mean_ms": 77481.09933671542,
+          "e2e_p50_ms": 77443.61186027527,
+          "e2e_p95_ms": 78662.27421625517,
+          "forward_mean_ms": 77476.74191471189,
+          "forward_p50_ms": 77440.73450984433,
+          "forward_p95_ms": 78656.19581353385,
+          "throughput_req_s": 0.012906373406683675,
+          "formal": 100,
+          "warmup": 10
+        },
+        "npu": {
+          "loading_ms": 8402.892380021513,
+          "e2e_mean_ms": 1658.8177729025483,
+          "e2e_p50_ms": 1657.2965099476278,
+          "e2e_p95_ms": 1707.0475364802405,
+          "forward_mean_ms": 1656.7189524881542,
+          "forward_p50_ms": 1655.3160301409662,
+          "forward_p95_ms": 1705.2200883394107,
+          "throughput_req_s": 0.6028389714261566,
+          "formal": 100,
+          "warmup": 10
+        }
+      },
+      "speedup": {
+        "forward_mean_cpu_div_npu": 46.76516907007851,
+        "e2e_mean_cpu_div_npu": 46.708626229113385,
+        "throughput_npu_div_cpu": 46.708626229113385
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "4/4",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.006407678127288818
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "not recorded"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "backbone": "BF16",
+        "adapter": "PEFT default FP32, unmerged",
+        "normalized_feature": "FP32",
+        "decision_head": "FP32",
+        "attention": "SDPA",
+        "mode": "Eager",
+        "compile": false,
+        "mha_fastpath": false,
+        "use_cache": false,
+        "max_length": 2048,
+        "warmup": 10,
+        "formal": 100,
+        "row_batch_size": 1,
+        "candidate_batch_size": 2,
+        "candidate_count": 2,
+        "same_request": true,
+        "npu_topology": "npu:0,npu:1,npu:2,npu:3"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "Qwen3.5-9B base + 18,112,512 LoRA params + 4,096 head params",
+      "weight_format": "Qwen safetensors shards + adapter_model.safetensors + head.pt"
+    },
+    {
+      "model_id": "ya9919/sharp-421m-sft-50k",
+      "local_revision": "1e48f26b23b1142b316cc378e0b8254c7de7d341",
+      "entry": "sharp_421m_sft_50k",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 3154.0934601798654,
+          "e2e_mean_ms": 9549.163423185237,
+          "e2e_p50_ms": 9518.56167986989,
+          "e2e_p95_ms": 9843.389716860838,
+          "forward_mean_ms": 9530.503243803978,
+          "forward_p50_ms": 9503.33168497309,
+          "forward_p95_ms": 9830.901381443255,
+          "throughput_req_s": 0.10472121542836034,
+          "formal": 100,
+          "warmup": null
+        },
+        "npu": {
+          "loading_ms": 15551.82192986831,
+          "e2e_mean_ms": 34.42616420798004,
+          "e2e_p50_ms": 34.12058483809233,
+          "e2e_p95_ms": 35.78674022573978,
+          "forward_mean_ms": 33.03080988582224,
+          "forward_p50_ms": 32.80223486945033,
+          "forward_p95_ms": 34.39586088061333,
+          "throughput_req_s": 29.047674145706843,
+          "formal": 100,
+          "warmup": null
+        }
+      },
+      "speedup": {
+        "e2e_mean": 277.38098748078727,
+        "forward_mean": 288.5337440028905
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "5/5",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.01629999999999998
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "not recorded"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "precision": "BF16 autocast",
+        "mode": "Eager",
+        "compile": false,
+        "fast": false,
+        "mha_fastpath": false,
+        "cpu_threads": 4,
+        "warmup": 10,
+        "formal": 100,
+        "device": "CPU vs npu:0",
+        "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "npu_topology": "npu:0"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "421,293,830 elements (~421M)",
+      "weight_format": "safetensors; FP16 storage, FP32 runtime"
+    },
+    {
+      "model_id": "ya9919/sharp-421m-sft-200k",
+      "local_revision": "e911ddb292bf94fedfddf24af40a1f8192b714c2",
+      "entry": "sharp_421m_sft_200k",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 15895.303569734097,
+          "e2e_mean_ms": 9777.27289759554,
+          "e2e_p50_ms": 9742.63608478941,
+          "e2e_p95_ms": 10118.397049535997,
+          "forward_mean_ms": 9759.43835189566,
+          "forward_p50_ms": 9729.728205129504,
+          "forward_p95_ms": 10092.22202328965,
+          "throughput_req_s": 0.10227800844608964,
+          "formal": 100,
+          "warmup": null
+        },
+        "npu": {
+          "loading_ms": 12389.776960015297,
+          "e2e_mean_ms": 37.56930788978934,
+          "e2e_p50_ms": 33.85142493061721,
+          "e2e_p95_ms": 47.548804827965796,
+          "forward_mean_ms": 36.0597569309175,
+          "forward_p50_ms": 32.48674492351711,
+          "forward_p95_ms": 45.635053468868136,
+          "throughput_req_s": 26.617471978284218,
+          "formal": 100,
+          "warmup": null
+        }
+      },
+      "speedup": {
+        "forward_mean": 270.64626005639974,
+        "e2e_mean": 260.246287375787
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "4/4",
+        "all_finite": true,
+        "max_probability_abs_diff": null
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "not recorded"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "precision": "native BF16 via torch.autocast",
+        "mode": "Eager",
+        "compile": false,
+        "fast": false,
+        "mha_fastpath": false,
+        "cpu_threads": 4,
+        "warmup": 10,
+        "formal": 100,
+        "device": "CPU vs npu:0",
+        "request": "models/sharp-421m-sft-200k/example_request.json",
+        "npu_topology": "npu:0"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "~421M",
+      "weight_format": "safetensors; FP16 storage, FP32 runtime"
+    },
+    {
+      "model_id": "ya9919/sharp-421m-rlcd-50k",
+      "local_revision": "0b0a3a9ed8ecea6388f2f879ec9013739888c7df",
+      "entry": "sharp_421m_rlcd_50k",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 4857.377090025693,
+          "e2e_mean_ms": 9859.920210237615,
+          "e2e_p50_ms": 9811.048694886267,
+          "e2e_p95_ms": 10205.22644338198,
+          "forward_mean_ms": 9841.60394331906,
+          "forward_p50_ms": 9788.79516501911,
+          "forward_p95_ms": 10181.751208053902,
+          "throughput_req_s": 0.10142069901962228,
+          "formal": 100,
+          "warmup": null
+        },
+        "npu": {
+          "loading_ms": 11981.865709647536,
+          "e2e_mean_ms": 34.39024609979242,
+          "e2e_p50_ms": 34.185454715043306,
+          "e2e_p95_ms": 35.97954025026411,
+          "forward_mean_ms": 33.04761677980423,
+          "forward_p50_ms": 32.853085082024336,
+          "forward_p95_ms": 34.58242858760059,
+          "throughput_req_s": 29.078012326467068,
+          "formal": 100,
+          "warmup": null
+        }
+      },
+      "speedup": {
+        "e2e_mean": 286.7068814112711,
+        "forward_mean": 297.80071612708167
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "5/5",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.01050000000000001
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "not recorded"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "precision": "BF16 autocast",
+        "mode": "Eager",
+        "compile": false,
+        "fast": false,
+        "mha_fastpath": false,
+        "cpu_threads": 4,
+        "warmup": 10,
+        "formal": 100,
+        "device": "CPU vs npu:0",
+        "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "npu_topology": "npu:0"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "421,293,830 elements (~421M)",
+      "weight_format": "safetensors; FP16 storage, FP32 runtime"
+    },
+    {
+      "model_id": "ya9919/sharp-421m-rlcd-200k",
+      "local_revision": "77bea118927a359325b12d9da20deb339a628900",
+      "entry": "sharp_421m_rlcd_200k",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 13251.190240029246,
+          "e2e_mean_ms": 9266.18135098368,
+          "e2e_p50_ms": 9250.652194954455,
+          "e2e_p95_ms": 9569.213342480361,
+          "forward_mean_ms": 9249.368570102379,
+          "forward_p50_ms": 9234.838905045763,
+          "forward_p95_ms": 9546.087374421768,
+          "throughput_req_s": 0.10791932103658235,
+          "formal": 100,
+          "warmup": null
+        },
+        "npu": {
+          "loading_ms": 6076.328460127115,
+          "e2e_mean_ms": 34.51308228075504,
+          "e2e_p50_ms": 33.79685990512371,
+          "e2e_p95_ms": 36.3795829936862,
+          "forward_mean_ms": 33.12692218925804,
+          "forward_p50_ms": 32.41941495798528,
+          "forward_p95_ms": 34.93010415695608,
+          "throughput_req_s": 28.974520208460586,
+          "formal": 100,
+          "warmup": null
+        }
+      },
+      "speedup": {
+        "e2e_mean": 268.4831588093372,
+        "forward_mean": 279.2100188861385
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "5/5",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.009299999999999975
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "not recorded"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "precision": "BF16 autocast",
+        "mode": "Eager",
+        "compile": false,
+        "fast": false,
+        "mha_fastpath": false,
+        "cpu_threads": 4,
+        "warmup": 10,
+        "formal": 100,
+        "device": "CPU vs npu:0",
+        "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "npu_topology": "npu:0"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "421,293,830 elements (~421M)",
+      "weight_format": "safetensors; FP16 storage, FP32 runtime"
+    },
+    {
+      "model_id": "ya9919/sharp-421m-ce-200k",
+      "local_revision": "cac34f4da673f83ffd146ff30df605b27637a6f4",
+      "entry": "sharp_421m_ce_200k",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 5820.157479960471,
+          "e2e_mean_ms": 9695.057332995348,
+          "e2e_p50_ms": 9691.29155529663,
+          "e2e_p95_ms": 9872.651993506588,
+          "forward_mean_ms": 9678.092664703727,
+          "forward_p50_ms": 9674.810694996268,
+          "forward_p95_ms": 9860.007902910002,
+          "throughput_req_s": 0.10314534155426638,
+          "formal": 100,
+          "warmup": null
+        },
+        "npu": {
+          "loading_ms": 6870.7559001632035,
+          "e2e_mean_ms": 37.53855200484395,
+          "e2e_p50_ms": 35.84471996873617,
+          "e2e_p95_ms": 47.87322848569602,
+          "forward_mean_ms": 35.98760241176933,
+          "forward_p50_ms": 34.44381500594318,
+          "forward_p95_ms": 44.61739701218903,
+          "throughput_req_s": 26.639280062559703,
+          "formal": 100,
+          "warmup": null
+        }
+      },
+      "speedup": {
+        "e2e_mean": 258.2693475162362,
+        "forward_mean": 268.9285202711537
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "5/5",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.007700000000000012
+      },
+      "profiling": {
+        "status": "passed",
+        "level": "L1",
+        "fallback": "not recorded"
+      },
+      "evidence_scope": "independent benchmark/profiling artifact",
+      "protocol": {
+        "precision": "BF16 autocast",
+        "mode": "Eager",
+        "compile": false,
+        "fast": false,
+        "mha_fastpath": false,
+        "cpu_threads": 4,
+        "warmup": 10,
+        "formal": 100,
+        "device": "CPU vs npu:0",
+        "request_sha256": "3bb1451ad33e4039fb907c9bd6f0d6be21b46c4f2ef20669771f1367c127a42f",
+        "npu_topology": "npu:0"
+      },
+      "benchmark_evidence": "independent measured",
+      "profiling_evidence": "independent measured",
+      "parameter_scale": "421,293,830 elements (~421M)",
+      "weight_format": "safetensors; FP16 storage, FP32 runtime"
+    },
+    {
+      "model_id": "ya9919/sharp-421m-compat",
+      "local_revision": "efeafff28ec6c9ece32b995cfee8ba1522ad5622",
+      "entry": "sharp_421m_compat",
+      "adaptation_status": "completed",
+      "benchmark": {
+        "cpu": {
+          "loading_ms": 5450.74,
+          "e2e_mean_ms": 9370.36,
+          "e2e_p50_ms": 9363.25,
+          "e2e_p95_ms": 9621.46,
+          "forward_mean_ms": 9370.36,
+          "throughput_req_s": 0.1067,
+          "formal": 100,
+          "warmup": 10
+        },
+        "npu": {
+          "loading_ms": 5105.4,
+          "e2e_mean_ms": 29.27,
+          "e2e_p50_ms": 28.92,
+          "e2e_p95_ms": 33.44,
+          "forward_mean_ms": 29.27,
+          "throughput_req_s": 34.168,
+          "formal": 100,
+          "warmup": 10
+        }
+      },
+      "speedup": {
+        "e2e_mean": 320.17,
+        "forward_mean": 320.17
+      },
+      "correctness": {
+        "status": "passed",
+        "choice_match": "5/5",
+        "all_finite": true,
+        "max_probability_abs_diff": 0.0043
+      },
+      "profiling": {
+        "status": "reused",
+        "level": "L1",
+        "fallback": "none / not confirmed"
+      },
+      "evidence_scope": "historical reuse; byte-identical to sharp-421m",
+      "protocol": {
+        "precision": "FP32",
+        "mode": "Eager",
+        "warmup": 10,
+        "formal": 100,
+        "fast": false,
+        "compile": false,
+        "mha_fastpath": false,
+        "npu_devices": "npu:0",
+        "benchmark_source": "reused from ya9919/sharp-421m (byte-identical weights)",
+        "npu_topology": "npu:0"
+      },
+      "benchmark_evidence": "historical reuse",
+      "profiling_evidence": "historical reuse",
+      "parameter_scale": "~421M",
+      "weight_format": "safetensors; FP16 storage, FP32 runtime"
+    }
+  ],
+  "notes": [
+    "Revisions are local snapshot revisions from download metadata or existing manifests.",
+    "CPU/NPU values retain each model's original precision, request, formal count and topology; no cross-model ranking is valid across mismatched conditions.",
+    "sharp-421m-compat reuses sharp-421m benchmark/profiling because weights and architecture are byte-identical."
+  ]
+}
